@@ -1,11 +1,76 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "sweep": "2025-09-08 → 2026-11-28",
   "entries": [
     {
+      "uid": "4ba48180c502167ef93e78d56b114c5e47bb0476d77d922c673911d8c7443034",
+      "id": 1519,
+      "title": "Claude Max and Ultra plans include $100 and $200 of monthly API credit",
+      "theme": "💸 Token & infra economics",
+      "sources": [
+        {
+          "pub": "The Product Compass",
+          "date": "2026-11-28",
+          "time": "19:54",
+          "headline": "**4. Three Ways to Run Claude Agents: Messages API, Agent SDK, Managed Agents**",
+          "href": "newsletters/2026-11-28_newsletter_the_product_compass.md",
+          "anchor": "4-three-ways-to-run-claude-agents-messages-api-agent-sdk-managed-agent"
+        }
+      ],
+      "prose": [
+        "The post compares three ways to run Claude agents — Messages API, Agent SDK, managed agents — and notes Max and Ultra subscriptions already carry monthly API credit, enough to prototype. Messages API is the cheapest and hostable anywhere, and all three can call local tools, so it is a reasonable scaffold to test an agent loop before rebuilding it against Ollama."
+      ],
+      "links": []
+    },
+    {
+      "uid": "f98766298bda27a9c92e82abf55a4470defe56da66c6022f43a61f6a9766215d",
+      "id": 1518,
+      "title": "Guardrails that hold live in code, not in the system prompt",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "The Product Compass",
+          "date": "2026-11-28",
+          "time": "19:54",
+          "headline": "**2. Agent Guardrails: What Can Go Wrong and What Stops It**",
+          "href": "newsletters/2026-11-28_newsletter_the_product_compass.md",
+          "anchor": "2-agent-guardrails-what-can-go-wrong-and-what-stops-it"
+        }
+      ],
+      "prose": [
+        "The rules that matter get enforced outside the prompt: give each agent only the tools it needs, inject the authenticated identity in code so the agent cannot set it, and require a human click for anything that mutates state. That is the pattern for Hermes agents touching files or accounts, where text pulled from a fetched page can steer the prompt but cannot grant a tool."
+      ],
+      "links": []
+    },
+    {
+      "uid": "0f088e578230a0783d2d38b5bbcd46a020a6961bd2d2143b6c08aefb1c913712",
+      "id": 1517,
+      "title": "A free Claude skill drafts a scoped agent card before you write code",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Product Compass",
+          "date": "2026-11-28",
+          "time": "19:54",
+          "headline": "**3. The Agent Card: Specify Your Agent Before You Build It**",
+          "href": "newsletters/2026-11-28_newsletter_the_product_compass.md",
+          "anchor": "3-the-agent-card-specify-your-agent-before-you-build-it"
+        }
+      ],
+      "prose": [
+        "The embedded-agents skill generates an agent card covering job, who it talks to, tools and whether each reads or mutates, what it can never do, and per-run cost and rate limits. Worth running for each Hermes automation so scope and hard limits get reviewed before implementation rather than found in production."
+      ],
+      "links": [
+        {
+          "label": "Product Compass post",
+          "url": "https://www.productcompass.pm/p/build-ai-agents-with-claude"
+        }
+      ]
+    },
+    {
       "uid": "a0c36de620f28a8d407fc1175e5b31ed26d739f9bec8e60daad97bf9e7fd68e1",
-      "id": 1514,
+      "id": 1516,
       "title": "Speakey runs Mac dictation and voice commands fully on-device",
       "theme": "🗣️ Voice · TTS & STT",
       "sources": [
@@ -25,6 +90,56 @@
         {
           "label": "Speakey",
           "url": "https://getspeakey.com/"
+        }
+      ]
+    },
+    {
+      "uid": "5dd29d83bad4e08ad3a9fe3918d5f536a43a757697bdce7d7b44de07174ddaf4",
+      "id": 1515,
+      "title": "Google's Orchestrator lets a cheap model execute a stronger model's plan",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Batch",
+          "date": "2026-11-27",
+          "time": "23:09",
+          "headline": "",
+          "href": "newsletters/2026-11-27_newsletter_the_batch.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Antigravity's new Orchestrator keeps a single agent in one context window but swaps models behind it: a strong planner writes the plan, a cheaper model edits and tests code, then hands back after repeated failures. That planner/executor split with a concrete escalation trigger is worth prototyping in Hermes before spending 4090 time on one large model for every step."
+      ],
+      "links": [
+        {
+          "label": "Orchestrator docs",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVH97j6VXqx3W5ktcbw2Z6sbbW3Jh9SL5XTKGHN56dXhW3qgz0W7Y8-PT6lZ3q6N2fWfFqX7RkfN6l9mL9rm5nXW1nhDLv118n9WW966Hkm3wzsHvN1vtDdmPbdNxVl4TBB7vhp7vN6hTsD3Cmr3BW5QhjdH7PrLbCW5RF25p15wqwRW1qM_9y87gHQxN25-MZXdFysPW1zRC1M7_4lS3W6B_xCk2T0F6CW8w8DX65Cb5gkW3xvXzv6PgNBQW85JVvZ3gbr8lW6dBtBj5Z3YzSN9dPgnTMr044W99CFCM2BPdx-VxmyTF6RbJTqW4SrrwD4j_wdYN3vlJdpLpphbW8P2PLM7wz_kXW5y4wlg78hDpyW6pjyWy77GwxTW9lSM5v5lxbrvf87bBpq04"
+        }
+      ]
+    },
+    {
+      "uid": "395f5ae56a0ba2d326d441f19f888278e792fb65e6464bcab53ada82b60ab3f5",
+      "id": 1514,
+      "title": "llama.cpp hits 1.0 with a bundled OpenAI-compatible server",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Batch",
+          "date": "2026-11-27",
+          "time": "23:09",
+          "headline": "",
+          "href": "newsletters/2026-11-27_newsletter_the_batch.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "llama.cpp shipped 1.0.0 and ggml 1.0, adding Kimi-K3.1 Pro support, text-to-speech in its built-in server, and a redesigned chat UI. It is the engine underneath Ollama, so the two-4090 box inherits these upgrades directly, and the server's OpenAI-style API lets Hermes point at local models with no cloud round-trip."
+      ],
+      "links": [
+        {
+          "label": "llama.cpp v1.0.0 release",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVH97j6VXqx3W5ktcbw2Z6sbbW3Jh9SL5XTKGHN56dXhW3qgz0W7Y8-PT6lZ3l0W2kp8V42P_9PlW14hbnj9534ClW33mJZZ6Bk07NW1P9kkj4vRbsXW5jdM1d1w964HN8fkWldSFY1WW1X8rVg77W9JBW7-Rkv56pzJnzW69hHBm7SDfB2W3GS1YQ5zhqH4W7gZLM276FXFRW3cvlt46QT4TnW1Q-fw92QtD6sW42d1Jx2bhKQYW3kR0_37j0W6tW81RLZ_8VZSFcV981sz2QJD1KN5-mBzL7RPqGW5N_SHV91NCRPW8XPbX07SC4fxW2ZD-Fc6m69p2W4zQfdH7Ql1ZjW3NHXSN8HgRPxW4_3CQ36-N4k7W1gM8Zf2XdTC-W3_3RZv6RgTySf2PMPcK04"
         }
       ]
     },

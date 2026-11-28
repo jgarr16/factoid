@@ -1,19 +1,80 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-11-28"
-updated: "2026-11-28"
-sources: "Future Tools, Indicator, Lonely Octopus, DeepLearning.AI, Superhuman AI, The Code, The Frontier, Compound With AI, Product Hunt Weekly, The Batch, The Product Compass, The Economist, OpenRouter Team, Superhuman AI · Sunday Special"
+updated: "2026-11-29"
+sources: "The Product Compass, Future Tools, The Batch, Indicator, Lonely Octopus, DeepLearning.AI, Superhuman AI, The Code, The Frontier, Compound With AI, Product Hunt Weekly, The Economist, OpenRouter Team, Superhuman AI · Sunday Special"
 ---
 
 # Interesting tidbits
 
-**1514. Speakey runs Mac dictation and voice commands fully on-device**
+**1519. Claude Max and Ultra plans include $100 and $200 of monthly API credit**
+*💸 Token & infra economics*
+*🗞 The Product Compass · 2026-11-28 19:54 KST — ["**4. Three Ways to Run Claude Agents: Messages API, Agent SDK, Managed Agents**"](newsletters/2026-11-28_newsletter_the_product_compass.md#4-three-ways-to-run-claude-agents-messages-api-agent-sdk-managed-agent)*
+
+The post compares three ways to run Claude agents — Messages API, Agent SDK, managed agents — and notes Max and Ultra subscriptions already carry monthly API credit, enough to prototype. Messages API is the cheapest and hostable anywhere, and all three can call local tools, so it is a reasonable scaffold to test an agent loop before rebuilding it against Ollama.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1518. Guardrails that hold live in code, not in the system prompt**
+*🤖 AI security & agent risk*
+*🗞 The Product Compass · 2026-11-28 19:54 KST — ["**2. Agent Guardrails: What Can Go Wrong and What Stops It**"](newsletters/2026-11-28_newsletter_the_product_compass.md#2-agent-guardrails-what-can-go-wrong-and-what-stops-it)*
+
+The rules that matter get enforced outside the prompt: give each agent only the tools it needs, inject the authenticated identity in code so the agent cannot set it, and require a human click for anything that mutates state. That is the pattern for Hermes agents touching files or accounts, where text pulled from a fetched page can steer the prompt but cannot grant a tool.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1517. A free Claude skill drafts a scoped agent card before you write code**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Product Compass · 2026-11-28 19:54 KST — ["**3. The Agent Card: Specify Your Agent Before You Build It**"](newsletters/2026-11-28_newsletter_the_product_compass.md#3-the-agent-card-specify-your-agent-before-you-build-it)*
+
+The embedded-agents skill generates an agent card covering job, who it talks to, tools and whether each reads or mutates, what it can never do, and per-run cost and rate limits. Worth running for each Hermes automation so scope and hard limits get reviewed before implementation rather than found in production.
+
+- [Product Compass post](https://www.productcompass.pm/p/build-ai-agents-with-claude)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1516. Speakey runs Mac dictation and voice commands fully on-device**
 *🗣️ Voice · TTS & STT*
 *🗞 Future Tools · 2026-11-28 02:04 KST — ["**Control Your Mac With Your Voice**"](newsletters/2026-11-28_newsletter_future_tools.md#control-your-mac-with-your-voice)*
 
 Speakey is a Mac app that runs speech recognition locally on Apple's Neural Engine, so dictation never leaves the machine, and adds a voice agent that opens apps, arranges windows and runs multi-step browser tasks. That is a local STT front end you can test without audio crossing the network, and the agent half can attach to a subscription you already pay for.
 
 - [Speakey](https://getspeakey.com/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1515. Google's Orchestrator lets a cheap model execute a stronger model's plan**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [The Batch · 2026-11-27 23:09 KST](newsletters/2026-11-27_newsletter_the_batch.md)*
+
+Antigravity's new Orchestrator keeps a single agent in one context window but swaps models behind it: a strong planner writes the plan, a cheaper model edits and tests code, then hands back after repeated failures. That planner/executor split with a concrete escalation trigger is worth prototyping in Hermes before spending 4090 time on one large model for every step.
+
+- [Orchestrator docs](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVH97j6VXqx3W5ktcbw2Z6sbbW3Jh9SL5XTKGHN56dXhW3qgz0W7Y8-PT6lZ3q6N2fWfFqX7RkfN6l9mL9rm5nXW1nhDLv118n9WW966Hkm3wzsHvN1vtDdmPbdNxVl4TBB7vhp7vN6hTsD3Cmr3BW5QhjdH7PrLbCW5RF25p15wqwRW1qM_9y87gHQxN25-MZXdFysPW1zRC1M7_4lS3W6B_xCk2T0F6CW8w8DX65Cb5gkW3xvXzv6PgNBQW85JVvZ3gbr8lW6dBtBj5Z3YzSN9dPgnTMr044W99CFCM2BPdx-VxmyTF6RbJTqW4SrrwD4j_wdYN3vlJdpLpphbW8P2PLM7wz_kXW5y4wlg78hDpyW6pjyWy77GwxTW9lSM5v5lxbrvf87bBpq04)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1514. llama.cpp hits 1.0 with a bundled OpenAI-compatible server**
+*🧠 Open / efficient / local models*
+*🗞 [The Batch · 2026-11-27 23:09 KST](newsletters/2026-11-27_newsletter_the_batch.md)*
+
+llama.cpp shipped 1.0.0 and ggml 1.0, adding Kimi-K3.1 Pro support, text-to-speech in its built-in server, and a redesigned chat UI. It is the engine underneath Ollama, so the two-4090 box inherits these upgrades directly, and the server's OpenAI-style API lets Hermes point at local models with no cloud round-trip.
+
+- [llama.cpp v1.0.0 release](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVH97j6VXqx3W5ktcbw2Z6sbbW3Jh9SL5XTKGHN56dXhW3qgz0W7Y8-PT6lZ3l0W2kp8V42P_9PlW14hbnj9534ClW33mJZZ6Bk07NW1P9kkj4vRbsXW5jdM1d1w964HN8fkWldSFY1WW1X8rVg77W9JBW7-Rkv56pzJnzW69hHBm7SDfB2W3GS1YQ5zhqH4W7gZLM276FXFRW3cvlt46QT4TnW1Q-fw92QtD6sW42d1Jx2bhKQYW3kR0_37j0W6tW81RLZ_8VZSFcV981sz2QJD1KN5-mBzL7RPqGW5N_SHV91NCRPW8XPbX07SC4fxW2ZD-Fc6m69p2W4zQfdH7Ql1ZjW3NHXSN8HgRPxW4_3CQ36-N4k7W1gM8Zf2XdTC-W3_3RZv6RgTySf2PMPcK04)
 
 - [ ] 📌 remind me
 - [ ] 🙈 hide me

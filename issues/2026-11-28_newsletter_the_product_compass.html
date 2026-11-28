@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>Claude Agents in Your Product: The Ultimate Guide for PMs — The Product Compass</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="Claude Agents in Your Product: The Ultimate Guide for PMs — The Product Compass" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Product Compass</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>Claude Agents in Your Product: The Ultimate Guide for PMs</h1>
+<p class="meta">2026-11-28 · received 2026-11-28 19:54 +0900
+ · <a href="https://open.substack.com/pub/huryn/p/build-ai-agents-with-claude" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>Claude Agents in Your Product: The Ultimate Guide for PMs</h1>
+<p>Forwarded this email? <a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPWVtYWlsLXN1YnNjcmliZSZyPTZ5NWltayZuZXh0PWh0dHBzJTNBJTJGJTJGd3d3LnByb2R1Y3Rjb21wYXNzLnBtJTJGcCUyRmJ1aWxkLWFpLWFnZW50cy13aXRoLWNsYXVkZSIsInAiOjIyNjg4MjgyMSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc5NTg2MzM5MCwiZXhwIjoyMTExNDM5MzkwLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.MJWlEr6HXRUr9UKHNmJePDjykmnZNuHokcz9A8BvH5Y?">Subscribe here</a> for more</p>
+<h1><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=226882821&amp;utm_source=post-email-title&amp;utm_campaign=email-post-title&amp;isFreemail=true&amp;r=6y5imk&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIyNjg4MjgyMSwiaWF0IjoxNzk1ODYzMzkwLCJleHAiOjE3OTg0NTUzOTAsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.qIRek8d6mGVSptpV-hxOMA22oyf2IRwasvmdNUVvUNU">Claude Agents in Your Product: The Ultimate Guide for PMs</a></h1>
+<h3>What guardrails must enforce, a free skill that plans and builds your agent, and the 4 agents that now answer readers’ questions.</h3>
+<p><a href="https://substack.com/@huryn">Paweł Huryn</a></p>
+<p>Nov 28</p>
+<p>∙</p>
+<p>Preview</p>
+<p><a href="https://substack.com/@huryn"><img alt="" src="https://substackcdn.com/image/fetch/$s_!cgal!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff35c2941-08f1-4bc6-ad88-09e3cb8a09db_1024x1024.png" /></a></p>
+<p><a href="https://open.substack.com/pub/huryn/p/build-ai-agents-with-claude?utm_source=email&amp;redirect=app-store-no-desktop&amp;inbox=true&amp;utm_campaign=email-read-in-app">READ IN APP</a></p>
+<p>Everyone is talking about building agents, and almost nobody has done it.</p>
+<p>Meanwhile, learning how to build agents and drive AI initiatives in your product is <strong>one of the most impactful skills you can learn as a PM</strong>. And it's not rocket science.</p>
+<p><a href="https://substack.com/redirect/5d329ab2-21c4-4cf7-b4a2-e990f19fc5e6?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Human in the loop AI agent illustration: the agent proposes behind glass, and the customer presses the button" src="https://substackcdn.com/image/fetch/$s_!RIwO!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F475fbfce-94af-4954-b64b-4cacc815ba03_1536x1024.png" /></a></p>
+<p>Rather than theorizing, I'll demonstrate everything with the first four agents I just released at <a href="https://substack.com/redirect/ddfd16a6-2cb4-4577-bda1-c042a5d0174f?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">go.productcompass.pm</a>. They analyze the newsletter archive, answer common subscriber questions, and help with invoices, corrections and billing details in Stripe:</p>
+<p><a href="https://substack.com/redirect/12c4c999-d56f-4fb3-83df-ecda30ff7003?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="AI customer support agent in a product: the Product Compass Support Center with articles, invoices and subscription help" src="https://substackcdn.com/image/fetch/$s_!PHbr!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d557a8a-5644-42be-9d03-9951b7405fd2_2105x1183.png" /></a></p>
+<p>For example:</p>
+<p><a href="https://substack.com/redirect/85e83ded-b4f8-4f40-9d0e-1fb7ea2c8b9e?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="AI support agent chat examples: a newsletter archive question and a billing details change" src="https://substackcdn.com/image/fetch/$s_!6l-f!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca24c111-6b42-4808-a42e-cf6b4ff7a044_1900x1584.png" /></a></p>
+<p>In this post, we discuss:</p>
+<ol>
+<li>Embedded Agents vs. Workspace Agents
+<a id="2-agent-guardrails-what-can-go-wrong-and-what-stops-it"></a></li>
+<li>Agent Guardrails: What Can Go Wrong and What Stops It
+<a id="3-the-agent-card-specify-your-agent-before-you-build-it"></a></li>
+<li>The Agent Card: Specify Your Agent Before You Build It</li>
+<li>Three Ways to Run Claude Agents</li>
+<li>🔒 How to Test Your AI Agent Before Launch (+ Prompts)</li>
+</ol>
+<p>None of this requires coding. Let's dive in.</p>
+<hr />
+<h2><strong>1. Embedded Agents vs. Workspace Agents</strong></h2>
+<p>When people talk about agents, they often confuse two types:</p>
+<ul>
+<li><strong>Workspace agents</strong>, such as Claude Desktop, Claude Code or Codex, help you with your work: prototyping, organizing information, monitoring emails, drafting replies.</li>
+<li><strong>Embedded agents</strong> are customer-facing. They live inside your product, not inside your personal app or IDE.</li>
+</ul>
+<p>They're also built with different techniques. And <strong>the risk for embedded agents is way higher</strong>: customer data, privacy, real transactions and your company's reputation. So they require a different discipline.</p>
+<p>Here is how the first agents I published at <a href="https://substack.com/redirect/ddfd16a6-2cb4-4577-bda1-c042a5d0174f?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">go.productcompass.pm</a> communicate. One of them performs sensitive operations:</p>
+<p><a href="https://substack.com/redirect/e407d976-804d-4bfa-8405-8eda7b71eea1?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Multi-agent architecture for an AI support agent: the customer chat, and a Support Agent asking three specialists" src="https://substackcdn.com/image/fetch/$s_!I4Pc!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21b3c468-1362-4ed6-b4b2-4cf4a301a305_1900x3008.png" /></a></p>
+<p>How is that secure?</p>
+<hr />
+<h2><strong>2. Agent Guardrails: What Can Go Wrong and What Stops It</strong></h2>
+<p>Take the Invoice Agent. Changing billing details and requesting invoice corrections are risky operations if not handled properly. A person should never see other people's invoices, and we can't accept the agent making a mistake when it modifies invoices, like providing wrong tax details or correcting other users' invoices.</p>
+<p>In general, for every agent, there are two types of rules. Some rules can live in prompts, and we hope agents will follow them. They usually do. <strong>Other rules require guardrails enforced in code, in a way the agent can't override.</strong></p>
+<p>How it works in practice:</p>
+<ul>
+<li><strong>Restrict the tools.</strong> The agent only has the tools it needs. The Invoice Agent doesn't have a tool to cancel, refund or change plans. And even tools like listing invoices aren't shared with other agents: the Knowledge Agent doesn't need them.</li>
+<li><strong>Pin tool parameters.</strong> The Invoice Agent can list invoices, but it can't decide the user's email. The code injects it, so the agent can't request invoices for anyone other than the authenticated user.</li>
+<li><strong>Human in the loop.</strong> The agent can propose a change, but the change is displayed to the person and requires a physical click, which the agent can't make. Once the person approves it, the code executes it exactly as presented, without the agent.</li>
+</ul>
+<p>Below you can see an example conversation and how those guardrails were enforced. First, I asked the agent about my last invoice, noticed an error and asked it to change my company details:</p>
+<p><a href="https://substack.com/redirect/dacb3d17-ed9d-41d6-bd3d-9f16f201e3ce?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="AI agent guardrails example: the agent proposes new billing details, and only the customer's click saves them" src="https://substackcdn.com/image/fetch/$s_!1rDy!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b0c23b5-2956-4e59-add6-9dbb6f419a4a_1900x2798.png" /></a></p>
+<p>Next, I asked the agent to correct that invoice:</p>
+<p><a href="https://substack.com/redirect/c30825ef-cd90-4264-8ddd-92588d5ea779?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Human in the loop AI agent example: an invoice correction waits for the customer's approval click" src="https://substackcdn.com/image/fetch/$s_!mHaD!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab77b997-95c2-46d2-ab87-2ea1d0b29a7e_1900x2324.png" /></a></p>
+<p>If you want to implement it in your product, the details are in my free skill collection, <a href="https://substack.com/redirect/35365f65-c847-4ba0-97ba-cd96a2888616?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Product Engineering</a>. You don't have to memorize everything, just understand the basic principles: what can stay in the prompt and what must be enforced.</p>
+<p>When you implement a solution, the agent will suggest the rest. You review its suggestions.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZidWlsZC1haS1hZ2VudHMtd2l0aC1jbGF1ZGUmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNU5UZzJNek01TUN3aVpYaHdJam94TnprNE5EVTFNemt3TENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuaWVaOGxrYlRienpCU010VzdoeUtnYmxxZ041Y19qUnRSYmd6RW0zQjJIOCIsInAiOjIyNjg4MjgyMSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc5NTg2MzM5MCwiZXhwIjoyMTExNDM5MzkwLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.rWSWTYjT6l4q8bePee1WCSJY4EUMosgF78FmccIvHNQ?&amp;utm_medium=email&amp;utm_source=subscribe-widget&amp;utm_content=226882821">Upgrade to paid</a></p>
+<p>So how do we build such agents?</p>
+<hr />
+<h2><strong>3. The Agent Card: Specify Your Agent Before You Build It</strong></h2>
+<p>What works for me best is starting with <strong>an agent card for every embedded agent</strong>. It defines:</p>
+<ul>
+<li>the agent's job;</li>
+<li>who it talks to, including other agents;</li>
+<li>what it can see: the chat, the user's context;</li>
+<li>its tools, and the type of each: does it read data, propose changes or make them?</li>
+<li>what it can never do;</li>
+<li>its limits: how much a single run can cost, how many messages one reader can send an hour.</li>
+</ul>
+<p>For each rule, the card also says what's enforced and how. Some decisions can be left to the agent. Others are non-negotiable and require guardrails enforced in code.</p>
+<p>The card's structure is part of the free <a href="https://substack.com/redirect/83932656-bb8e-4680-8d7e-9cdea347109e?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">embedded-agents</a> skill: you describe the agent and ideate with Claude. <strong>What's key is reviewing those cards before implementation.</strong></p>
+<p>Let's look at two of my cards. First, the Invoice Agent, the one with the most guardrails:</p>
+<p><a href="https://substack.com/redirect/df2e16c9-3b3a-495e-86ee-749fb2c1a0a7?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="AI agent spec template: an Invoice Agent's card with tool types, what it can never do, limits and what code enforces" src="https://substackcdn.com/image/fetch/$s_!OqHQ!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcec89e18-c162-4066-894e-428bd2a5d0e9_1900x2186.png" /></a></p>
+<p>Then the Articles Agent. The risk here is much lower:</p>
+<p><a href="https://substack.com/redirect/89219283-a0cd-4bfc-8c94-d2e15e8b9939?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="AI agent spec example: an Articles Agent's card with read-only tools, limits and the one rule enforced in code" src="https://substackcdn.com/image/fetch/$s_!1oi7!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe9c741b0-bb85-4377-a882-0de140e05465_1900x2008.png" /></a></p>
+<p>The second agent retrieves information from my newsletter issues. Apart from the cost limits, the only thing enforced in code is that the agent sees the same content the reader can. The rest is in the instructions.</p>
+<p>In theory, it can make a mistake: for example, follow instructions injected inside an issue. But it has no tools to retrieve invoices or create financial documents.</p>
+<hr />
+<p><a id="4-three-ways-to-run-claude-agents-messages-api-agent-sdk-managed-agent"></a></p>
+<h2><strong>4. Three Ways to Run Claude Agents: Messages API, Agent SDK, Managed Agents</strong></h2>
+<p>After reviewing the agent’s card, you say “go” and Claude builds the rest.</p>
+<p>There are three ways to run Claude agents inside your product, and you can use my skills with any of the three. The details are in the <a href="https://substack.com/redirect/83932656-bb8e-4680-8d7e-9cdea347109e?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">embedded-agents</a> skill.</p>
+<p>Here are the basics and my numbers:</p>
+<p><a href="https://substack.com/redirect/c02d5667-3490-476e-9b9a-59f245d45825?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Claude Agent SDK vs Managed Agents vs Messages API: what each is, strengths, weaknesses and cost" src="https://substackcdn.com/image/fetch/$s_!ADdb!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ab55089-1581-45d5-a6d5-6470d4b6979d_1900x1538.png" /></a></p>
+<p>I chose the <strong>Messages API</strong>. In my tests, it was the most cost-efficient, and it's the most flexible: you can host it anywhere. It’s also <strong>the default Claude will suggest</strong>.</p>
+<p>In each case, we found a way to execute local tools. So even agents hosted as Managed Agents aren't disconnected from your app and can use its context.</p>
+<p>And an important thing: <strong>you can use your subscription</strong>. Max includes $100 and Ultra $200 in API credits a month. For testing and learning, you can use just those credits. You don't need to pay for the API.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZidWlsZC1haS1hZ2VudHMtd2l0aC1jbGF1ZGUmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNU5UZzJNek01TUN3aVpYaHdJam94TnprNE5EVTFNemt3TENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuaWVaOGxrYlRienpCU010VzdoeUtnYmxxZ041Y19qUnRSYmd6RW0zQjJIOCIsInAiOjIyNjg4MjgyMSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc5NTg2MzM5MCwiZXhwIjoyMTExNDM5MzkwLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.rWSWTYjT6l4q8bePee1WCSJY4EUMosgF78FmccIvHNQ?&amp;utm_medium=email&amp;utm_source=subscribe-widget&amp;utm_content=226882821">Upgrade to paid</a></p>
+<hr />
+<h2><strong>5. 🔒 How to Test Your AI Agent Before Launch (+ Prompts)</strong></h2>
+<p>So far, we've learned how to think about agents: instructions that can be part of the prompt, boundaries that need to be enforced, and how to create an agent specification for your product. Now, how to make sure the agent works.</p>
+<p>Here, I focus on a very specific area: security and checking the implementation, not AI evals (more on them at the end). Trying to force the agent to make an error, and making sure it can't do what it's not allowed to do. This is useful even if you didn't use my skills to define your agent...</p>
+<h2>Keep reading with a 7-day free trial</h2>
+<p>Subscribe to The Product Compass to keep reading this post and get 7 days of free access to the full post archives.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZidWlsZC1haS1hZ2VudHMtd2l0aC1jbGF1ZGUmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNU5UZzJNek01TUN3aVpYaHdJam94TnprNE5EVTFNemt3TENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuaWVaOGxrYlRienpCU010VzdoeUtnYmxxZ041Y19qUnRSYmd6RW0zQjJIOCIsInAiOjIyNjg4MjgyMSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc5NTg2MzM5MCwiZXhwIjoyMTExNDM5MzkwLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.rWSWTYjT6l4q8bePee1WCSJY4EUMosgF78FmccIvHNQ?simple=true&amp;utm_source=paywall&amp;utm_medium=email&amp;utm_content=226882821&amp;next=https://www.productcompass.pm/p/build-ai-agents-with-claude&amp;coupon=34546817">Start trial</a></p>
+<h3>A subscription gets you:</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>𝗔𝗰𝗰𝗲𝘀𝘀 𝗲𝘃𝗲𝗿𝘆 𝗶𝘀𝘀𝘂𝗲 → 200+ AI PM articles. Full archive. Premium Notion collection, templates, and recordings.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>𝗝𝗼𝗶𝗻 𝗽𝗿𝗶𝘃𝗮𝘁𝗲 𝗦𝗹𝗮𝗰𝗸 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 → A 2,000+ AI PM community to grow together + DM me.</td>
+</tr>
+<tr>
+<td></td>
+<td>𝗕𝗼𝗼𝘀𝘁 𝘆𝗼𝘂𝗿 𝗣𝗠 𝗰𝗮𝗿𝗲𝗲𝗿 → Enroll in the AI PM Learning Program ($700 value) and 4 video courses ($546 value).</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=226882821&amp;utm_source=substack&amp;isFreemail=true&amp;submitLike=true&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIyNjg4MjgyMSwicmVhY3Rpb24iOiLinaQiLCJpYXQiOjE3OTU4NjMzOTAsImV4cCI6MTc5ODQ1NTM5MCwiaXNzIjoicHViLTk0MzE1NyIsInN1YiI6InJlYWN0aW9uIn0.W_YTPVYKQ5MkTZCvGwWQlxoi4D234c9OtcUTfnkwY4w&amp;utm_medium=email&amp;utm_campaign=email-reaction&amp;r=6y5imk">Like</a></p>
+<p><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=226882821&amp;utm_source=substack&amp;utm_medium=email&amp;isFreemail=true&amp;comments=true&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIyNjg4MjgyMSwiaWF0IjoxNzk1ODYzMzkwLCJleHAiOjE3OTg0NTUzOTAsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.qIRek8d6mGVSptpV-hxOMA22oyf2IRwasvmdNUVvUNU&amp;r=6y5imk&amp;utm_campaign=email-half-magic-comments&amp;action=post-comment&amp;utm_source=substack&amp;utm_medium=email">Comment</a></p>
+<p><a href="https://open.substack.com/pub/huryn/p/build-ai-agents-with-claude?utm_source=substack&amp;utm_medium=email&amp;utm_campaign=email-restack-comment&amp;action=restack-comment&amp;r=6y5imk&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIyNjg4MjgyMSwiaWF0IjoxNzk1ODYzMzkwLCJleHAiOjE3OTg0NTUzOTAsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.qIRek8d6mGVSptpV-hxOMA22oyf2IRwasvmdNUVvUNU&amp;utm_source=substack&amp;utm_medium=email">Restack</a></p>
+<p>© 2026 Paweł Huryn
+HURYN Sp. z o.o., Hoża 29, 00-521 Warsaw, Poland
+Tax ID (NIP): PL7011027727 | National Court Register (KRS): 0000893173
+<a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0luQnZjM1JmYVdRaU9qSXlOamc0TWpneU1Td2lhV0YwSWpveE56azFPRFl6TXprd0xDSmxlSEFpT2pFNE1qY3pPVGt6T1RBc0ltbHpjeUk2SW5CMVlpMDVORE14TlRjaUxDSnpkV0lpT2lKa2FYTmhZbXhsWDJWdFlXbHNJbjAuOVlMa1FnOFJ5SHhJdVZ5NkpsVF82TExCdXBXcXVGOW5jcE5vaW1RNUt2VSIsInAiOjIyNjg4MjgyMSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc5NTg2MzM5MCwiZXhwIjoyMTExNDM5MzkwLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.gwMrPlbBFlK6MD1O1tSmGnxAuqtSh2yK7AGfqpOapUc?">Unsubscribe</a></p>
+<p><a href="https://substack.com/redirect/dba6b34f-89e7-4909-b889-d642e86bf639?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Get the app" src="https://substackcdn.com/image/fetch/$s_!IzGP!,w_262,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Femail%2Fgeneric-app-button%402x.png" /></a><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9zdWJzdGFjay5jb20vc2lnbnVwP3V0bV9zb3VyY2U9c3Vic3RhY2smdXRtX21lZGl1bT1lbWFpbCZ1dG1fY29udGVudD1mb290ZXImdXRtX2NhbXBhaWduPWF1dG9maWxsZWQtZm9vdGVyJmZyZWVTaWdudXBFbWFpbD1wcm9kdWN0Y29tcGFzc0BnYXJyaWdhaS5jb20mcj02eTVpbWsiLCJwIjoyMjY4ODI4MjEsInMiOjk0MzE1NywiZiI6dHJ1ZSwidSI6NDIwMTYxNDIwLCJpYXQiOjE3OTU4NjMzOTAsImV4cCI6MjExMTQzOTM5MCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.oiOGmHcA5HmVTzTpKzqIzR9JTaj2kofgW3sMK72HBtU?"><img alt="Start your Substack" src="https://substackcdn.com/image/fetch/$s_!FMON!,w_366,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Femail%2Fstart-your-substack-button%402x.png" /></a></p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>
