@@ -1,11 +1,63 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-11-28"
-updated: "2026-11-29"
-sources: "The Product Compass, Future Tools, The Batch, Indicator, Lonely Octopus, DeepLearning.AI, Superhuman AI, The Code, The Frontier, Compound With AI, Product Hunt Weekly, The Economist, OpenRouter Team, Superhuman AI · Sunday Special"
+sweep: "2025-09-08 → 2026-11-30"
+updated: "2026-11-30"
+sources: "Product Hunt Weekly, Lonely Octopus, The Product Compass, Future Tools, The Batch, Indicator, DeepLearning.AI, Superhuman AI, The Code, The Frontier, Compound With AI, The Economist, OpenRouter Team, Superhuman AI · Sunday Special"
 ---
 
 # Interesting tidbits
+
+**1523. Canva MCP exposes design assets to AI agents**
+*⚙️ LLM tooling & SDKs*
+*🗞 [Product Hunt Weekly · 2026-11-30 04:31 KST](newsletters/2026-11-30_newsletter_product_hunt_weekly.md)*
+
+Canva released an MCP server so agents can reach its design tooling directly. The interesting part is not Canva itself but another confirmed pattern: vendors shipping MCP endpoints first, which means Hermes can add capabilities by config rather than custom glue.
+
+- [Canva MCP launch](https://www.producthunt.com/products/canva/launches/canva-mcp-2?utm_campaign=58742_2026-11-29&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=editorial)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1522. Product Hunt MCP server lets an assistant search and submit launches**
+*⚙️ LLM tooling & SDKs*
+*🗞 [Product Hunt Weekly · 2026-11-30 04:31 KST](newsletters/2026-11-30_newsletter_product_hunt_weekly.md)*
+
+Product Hunt shipped an MCP server that connects Claude, ChatGPT or Cursor to its launch database for research and comparison. It is a working reference for wiring an MCP client into Hermes, and the research use case needs no account or API key beyond the tool itself.
+
+- [Install MCP](https://www.producthunt.com/mcp/install?ref=homepage_mcp_banner&utm_campaign=58742_2026-11-29&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=editorial)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1521. Hub runs 100 parallel Claude Code or Codex sessions like five**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [Product Hunt Weekly · 2026-11-30 04:31 KST](newsletters/2026-11-30_newsletter_product_hunt_weekly.md)*
+
+Hub is a launcher that lets you run many concurrent Claude Code or Codex sessions without losing track of them. For Hermes work, that pattern — queuing and supervising parallel agent runs — is the thing worth copying, though the two-4090 box would need local model support before it replaces anything.
+
+- [Hub on Product Hunt](https://www.producthunt.com/posts/hub-d3d2bb55-5f42-4355-98fe-d7e0b636a030?utm_campaign=58742_2026-11-29&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=featured)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1520. Hermes ships an LLM wiki skill that files your sources and answers questions**
+*⚡ Productivity & agent follow-through*
+*🗞 [Lonely Octopus · 2026-11-29 10:00 KST](newsletters/2026-11-29_newsletter_lonely_octopus.md)*
+
+The "LLM wiki" pattern Andrej Karpathy described — collect sources, let an agent summarize, cross-link and index them, then query the pile — is now a switchable skill in Hermes. Since you already run Hermes, you can point it at your own reading queue and get a self-maintaining local knowledge base with change logs and periodic health checks, no cloud note service required.
+
+- [Obsidian In 24 Minutes (video)](https://www.youtube.com/watch?v=4Hvkv_I8QDE)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1519. Claude Max and Ultra plans include $100 and $200 of monthly API credit**
 *💸 Token & infra economics*
