@@ -1,11 +1,63 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-11-30"
-updated: "2026-11-30"
-sources: "Product Hunt Weekly, Lonely Octopus, The Product Compass, Future Tools, The Batch, Indicator, DeepLearning.AI, Superhuman AI, The Code, The Frontier, Compound With AI, The Economist, OpenRouter Team, Superhuman AI · Sunday Special"
+updated: "2026-12-01"
+sources: "The Code, Product Hunt Weekly, Lonely Octopus, The Product Compass, Future Tools, The Batch, Indicator, DeepLearning.AI, Superhuman AI, The Frontier, Compound With AI, The Economist, OpenRouter Team, Superhuman AI · Sunday Special"
 ---
 
 # Interesting tidbits
+
+**1527. An a16z partner's list of agent failure modes to test before production**
+*🤖 AI security & agent risk*
+*🗞 The Code · 2026-11-30 22:03 KST — ["What’s trending on socials and headlines"](newsletters/2026-11-30_newsletter_the_code.md#whats-trending-on-socials-and-headlines)*
+
+The list covers the mundane breakages: agents forgetting context, misfiring schedules, and claiming work they never actually did. Each maps onto Hermes jobs, so it is a cheap starting point for a pre-flight test set before letting anything run unattended.
+
+- [Failure list](https://archive.codenewsletter.ai/2126750247309426780)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1526. '/be-delusional' rewrites agent prompts to 10-100x ambition with a pass/fail gate**
+*⚡ Productivity & agent follow-through*
+*🗞 [The Code · 2026-11-30 22:03 KST](newsletters/2026-11-30_newsletter_the_code.md)*
+
+A developer packaged a skill that inflates a coding prompt 10-100x, then pins it to a hard invariant and an objective pass/fail test so the agent cannot cheat its way to done. Worth testing against local models on your box, where the explicit gate matters more than the ambition.
+
+- [Original post](https://archive.codenewsletter.ai/2126853908005876195)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1525. Caestro's playbook gives business agents a semantic layer, private evals and guardrails**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-11-30 22:03 KST — ["How AI-native companies stop drowning in agent review work"](newsletters/2026-11-30_newsletter_the_code.md#how-ai-native-companies-stop-drowning-in-agent-review-work)*
+
+An agent platform argues review overload comes from delegating before defining what good looks like: link records across systems, agree on terms, write private evals, match model to task, convert repeated runs into code. That ordering is reusable for Hermes workflows, and the artifacts live in your infrastructure when you switch providers.
+
+- [Essay](https://caestro.ai/blogs/programmatic-firm)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1524. Cloudflare engineer's $0 tunnel setup gives home coding agents browser access**
+*🔒 Privacy & local tooling*
+*🗞 The Code · 2026-11-30 22:03 KST — ["Our most-clicked story from Friday"](newsletters/2026-11-30_newsletter_the_code.md#our-most-clicked-story-from-friday)*
+
+A Cloudflare engineer documented a one-hour setup that keeps AI coding agents running at home around the clock and reachable from any browser without opening ports. It is the same shape as your 4090 box: Hermes could be driven remotely through a tunnel with no inbound firewall holes and no VPS bill.
+
+- [Setup write-up](https://archive.codenewsletter.ai/2125497091518587270)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1523. Canva MCP exposes design assets to AI agents**
 *⚙️ LLM tooling & SDKs*

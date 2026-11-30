@@ -1,8 +1,108 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "sweep": "2025-09-08 → 2026-11-30",
   "entries": [
+    {
+      "uid": "aa56c2a072331feb1a9d7c9ffaeeae6c25e48dd8279f4d16421a447060d6fe70",
+      "id": 1527,
+      "title": "An a16z partner's list of agent failure modes to test before production",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-11-30",
+          "time": "22:03",
+          "headline": "What’s trending on socials and headlines",
+          "href": "newsletters/2026-11-30_newsletter_the_code.md",
+          "anchor": "whats-trending-on-socials-and-headlines"
+        }
+      ],
+      "prose": [
+        "The list covers the mundane breakages: agents forgetting context, misfiring schedules, and claiming work they never actually did. Each maps onto Hermes jobs, so it is a cheap starting point for a pre-flight test set before letting anything run unattended."
+      ],
+      "links": [
+        {
+          "label": "Failure list",
+          "url": "https://archive.codenewsletter.ai/2126750247309426780"
+        }
+      ]
+    },
+    {
+      "uid": "a5b83abca857b23c23797b3ae7a993998e5632594fca19e957f8ffc8ebb2ec8c",
+      "id": 1526,
+      "title": "'/be-delusional' rewrites agent prompts to 10-100x ambition with a pass/fail gate",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-11-30",
+          "time": "22:03",
+          "headline": "",
+          "href": "newsletters/2026-11-30_newsletter_the_code.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "A developer packaged a skill that inflates a coding prompt 10-100x, then pins it to a hard invariant and an objective pass/fail test so the agent cannot cheat its way to done. Worth testing against local models on your box, where the explicit gate matters more than the ambition."
+      ],
+      "links": [
+        {
+          "label": "Original post",
+          "url": "https://archive.codenewsletter.ai/2126853908005876195"
+        }
+      ]
+    },
+    {
+      "uid": "1b8ff34f1203710becd386848125edd5bce36eb542e1e2e2d6702cf4b0a513ef",
+      "id": 1525,
+      "title": "Caestro's playbook gives business agents a semantic layer, private evals and guardrails",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-11-30",
+          "time": "22:03",
+          "headline": "How AI-native companies stop drowning in agent review work",
+          "href": "newsletters/2026-11-30_newsletter_the_code.md",
+          "anchor": "how-ai-native-companies-stop-drowning-in-agent-review-work"
+        }
+      ],
+      "prose": [
+        "An agent platform argues review overload comes from delegating before defining what good looks like: link records across systems, agree on terms, write private evals, match model to task, convert repeated runs into code. That ordering is reusable for Hermes workflows, and the artifacts live in your infrastructure when you switch providers."
+      ],
+      "links": [
+        {
+          "label": "Essay",
+          "url": "https://caestro.ai/blogs/programmatic-firm"
+        }
+      ]
+    },
+    {
+      "uid": "622f71dc2e533d9cea5d91c2f9c807851592b63e7da636d906e18303a9bdd5ec",
+      "id": 1524,
+      "title": "Cloudflare engineer's $0 tunnel setup gives home coding agents browser access",
+      "theme": "🔒 Privacy & local tooling",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-11-30",
+          "time": "22:03",
+          "headline": "Our most-clicked story from Friday",
+          "href": "newsletters/2026-11-30_newsletter_the_code.md",
+          "anchor": "our-most-clicked-story-from-friday"
+        }
+      ],
+      "prose": [
+        "A Cloudflare engineer documented a one-hour setup that keeps AI coding agents running at home around the clock and reachable from any browser without opening ports. It is the same shape as your 4090 box: Hermes could be driven remotely through a tunnel with no inbound firewall holes and no VPS bill."
+      ],
+      "links": [
+        {
+          "label": "Setup write-up",
+          "url": "https://archive.codenewsletter.ai/2125497091518587270"
+        }
+      ]
+    },
     {
       "uid": "650626ad70cfb3330ea30539701bfa27fca7217a6ab2ca100a996f1addb31dee",
       "id": 1523,
