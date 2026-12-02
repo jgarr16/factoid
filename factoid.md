@@ -1,11 +1,102 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-11-30"
-updated: "2026-12-01"
-sources: "The Code, Product Hunt Weekly, Lonely Octopus, The Product Compass, Future Tools, The Batch, Indicator, DeepLearning.AI, Superhuman AI, The Frontier, Compound With AI, The Economist, OpenRouter Team, Superhuman AI · Sunday Special"
+sweep: "2025-09-08 → 2026-12-03"
+updated: "2026-12-03"
+sources: "Future Tools, Lonely Octopus, The Frontier, The Code, Product Hunt Weekly, The Product Compass, The Batch, Indicator, DeepLearning.AI, Superhuman AI, Compound With AI, The Economist, OpenRouter Team, Superhuman AI · Sunday Special"
 ---
 
 # Interesting tidbits
+
+**1534. Obvious gates AI coding agents behind a blueprint you approve before builds**
+*🛠️ Mac utilities worth a look*
+*🗞 Future Tools · 2026-12-03 02:04 KST — ["Build Software With AI Agents You Approve"](newsletters/2026-12-03_newsletter_future_tools.md#build-software-with-ai-agents-you-approve)*
+
+A Mac app that prototypes a feature, writes an architecture blueprint for your approval, then builds with parallel pull requests and QA evidence before sign-off. The approval gate is the transferable part for Hermes: nothing executes until a human reviews the plan. It's Mac-only and paid, so treat it as a design reference more than an install.
+
+- [Obvious](https://www.obvious.ai)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1533. Amazon releases Ergo, its first open-weight model for private inference**
+*🧠 Open / efficient / local models*
+*🗞 [Future Tools · 2026-12-03 02:04 KST](newsletters/2026-12-03_newsletter_future_tools.md)*
+
+Amazon's first open-weight model, pitched at keeping prompts and enterprise data off proprietary systems. If the weights are actually published, it's a candidate to pull into your two-4090 Ollama box for document and spreadsheet work. Check the licence before letting it near anything sensitive.
+
+- [TechCrunch report](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1532. AFFiNE bundles docs, whiteboards and databases in an open-source local-first workspace**
+*🔒 Privacy & local tooling*
+*🗞 Future Tools · 2026-12-03 02:04 KST — ["Bring Docs, Whiteboards, and Projects Together"](newsletters/2026-12-03_newsletter_future_tools.md#bring-docs-whiteboards-and-projects-together)*
+
+An open-source workspace that merges documents, whiteboards and structured databases, with optional AI assistance for writing and organizing. Because it's local-first and self-hostable, project notes and agent run logs can stay on your own hardware instead of a rented cloud. Worth standing up as a front end for Hermes work you'd rather not park in Notion or Google.
+
+- [AFFiNE](https://affine.pro/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1531. A six-section agent spec keeps autonomous runs from drifting generic**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [Lonely Octopus · 2026-12-02 10:00 KST](newsletters/2026-12-02_newsletter_lonely_octopus.md)*
+
+Tina lays out a reusable instruction manual for agents — role, task, input, output, constraints, capabilities — with a worked morning-brief example. It fits Hermes jobs that run unsupervised, where naming the tools, permissions and output format up front is cheaper than chasing drift afterward.
+
+- [Context Engineering Clearly Explained (video)](https://www.youtube.com/watch?v=jLuwLJBQkIs)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1530. Pax by Pydantic is a coding agent where every capability is a plugin**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Frontier · 2026-12-02 07:35 KST — ["The week in products"](newsletters/2026-12-02_newsletter_the_frontier.md#the-week-in-products)*
+
+A coding agent from the Pydantic team that treats even the coding loop as a swappable plugin. The plugin boundary is the interesting part for Hermes: it suggests a structure where file edits, shell calls and model backends are separable, so you can point it at Ollama and swap pieces without forking the agent.
+
+- [Product Hunt launch](https://www.producthunt.com/posts/pax-by-pydantic)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1529. Mistral Clipstral is a 1.2B open model for multimodal retrieval**
+*🧠 Open / efficient / local models*
+*🗞 The Frontier · 2026-12-02 07:35 KST — ["The week in products"](newsletters/2026-12-02_newsletter_the_frontier.md#the-week-in-products)*
+
+A small open embedding model built for searching across images and text together. Small enough to keep resident on your workstation, so you could give Hermes a fully local index over screenshots, PDFs and scanned documents without any query leaving the box.
+
+- [Product Hunt launch](https://www.producthunt.com/posts/mistral-clipstral)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1528. Xiaomi-Lens-0 is a 4B open model that points to objects at pixel level**
+*🧠 Open / efficient / local models*
+*🗞 The Frontier · 2026-12-02 07:35 KST — ["The week in products"](newsletters/2026-12-02_newsletter_the_frontier.md#the-week-in-products)*
+
+A 4B-parameter open vision model that returns pixel-level point annotations for objects rather than bounding boxes. At that size it should fit comfortably beside a resident LLM on your 4090s, which makes it a practical grounding layer for Hermes — letting an agent click or locate UI elements locally instead of shipping screenshots to a cloud vision API.
+
+- [Product Hunt launch](https://www.producthunt.com/posts/xiaomi-lens-0)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1527. An a16z partner's list of agent failure modes to test before production**
 *🤖 AI security & agent risk*

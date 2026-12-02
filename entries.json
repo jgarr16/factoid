@@ -1,8 +1,183 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
-  "sweep": "2025-09-08 → 2026-11-30",
+  "updated": "2026-12-03",
+  "sweep": "2025-09-08 → 2026-12-03",
   "entries": [
+    {
+      "uid": "cdba3b920013b5e0a4603b67f95f965e31cdd287c9b0e37219091030a27a2413",
+      "id": 1534,
+      "title": "Obvious gates AI coding agents behind a blueprint you approve before builds",
+      "theme": "🛠️ Mac utilities worth a look",
+      "sources": [
+        {
+          "pub": "Future Tools",
+          "date": "2026-12-03",
+          "time": "02:04",
+          "headline": "Build Software With AI Agents You Approve",
+          "href": "newsletters/2026-12-03_newsletter_future_tools.md",
+          "anchor": "build-software-with-ai-agents-you-approve"
+        }
+      ],
+      "prose": [
+        "A Mac app that prototypes a feature, writes an architecture blueprint for your approval, then builds with parallel pull requests and QA evidence before sign-off. The approval gate is the transferable part for Hermes: nothing executes until a human reviews the plan. It's Mac-only and paid, so treat it as a design reference more than an install."
+      ],
+      "links": [
+        {
+          "label": "Obvious",
+          "url": "https://www.obvious.ai"
+        }
+      ]
+    },
+    {
+      "uid": "99be5128503ca68d6c9e0c41853ef12ee9d5e804b3f880775cbd185916da59ad",
+      "id": 1533,
+      "title": "Amazon releases Ergo, its first open-weight model for private inference",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "Future Tools",
+          "date": "2026-12-03",
+          "time": "02:04",
+          "headline": "",
+          "href": "newsletters/2026-12-03_newsletter_future_tools.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Amazon's first open-weight model, pitched at keeping prompts and enterprise data off proprietary systems. If the weights are actually published, it's a candidate to pull into your two-4090 Ollama box for document and spreadsheet work. Check the licence before letting it near anything sensitive."
+      ],
+      "links": [
+        {
+          "label": "TechCrunch report",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ]
+    },
+    {
+      "uid": "74ea2a1c6a9e2094c2d2607a793bd522dd48de1b2d774629a8d695ac7562510f",
+      "id": 1532,
+      "title": "AFFiNE bundles docs, whiteboards and databases in an open-source local-first workspace",
+      "theme": "🔒 Privacy & local tooling",
+      "sources": [
+        {
+          "pub": "Future Tools",
+          "date": "2026-12-03",
+          "time": "02:04",
+          "headline": "Bring Docs, Whiteboards, and Projects Together",
+          "href": "newsletters/2026-12-03_newsletter_future_tools.md",
+          "anchor": "bring-docs-whiteboards-and-projects-together"
+        }
+      ],
+      "prose": [
+        "An open-source workspace that merges documents, whiteboards and structured databases, with optional AI assistance for writing and organizing. Because it's local-first and self-hostable, project notes and agent run logs can stay on your own hardware instead of a rented cloud. Worth standing up as a front end for Hermes work you'd rather not park in Notion or Google."
+      ],
+      "links": [
+        {
+          "label": "AFFiNE",
+          "url": "https://affine.pro/"
+        }
+      ]
+    },
+    {
+      "uid": "9c640f7c8e442bca0fc0f9bcbab43da959a04983314802dfa4e188a800db0943",
+      "id": 1531,
+      "title": "A six-section agent spec keeps autonomous runs from drifting generic",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "Lonely Octopus",
+          "date": "2026-12-02",
+          "time": "10:00",
+          "headline": "",
+          "href": "newsletters/2026-12-02_newsletter_lonely_octopus.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Tina lays out a reusable instruction manual for agents — role, task, input, output, constraints, capabilities — with a worked morning-brief example. It fits Hermes jobs that run unsupervised, where naming the tools, permissions and output format up front is cheaper than chasing drift afterward."
+      ],
+      "links": [
+        {
+          "label": "Context Engineering Clearly Explained (video)",
+          "url": "https://www.youtube.com/watch?v=jLuwLJBQkIs"
+        }
+      ]
+    },
+    {
+      "uid": "29f0e5231f0ea850dac0e5b76746c1fde2284873f8606adb4f1dc6c67f2ce15a",
+      "id": 1530,
+      "title": "Pax by Pydantic is a coding agent where every capability is a plugin",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Frontier",
+          "date": "2026-12-02",
+          "time": "07:35",
+          "headline": "The week in products",
+          "href": "newsletters/2026-12-02_newsletter_the_frontier.md",
+          "anchor": "the-week-in-products"
+        }
+      ],
+      "prose": [
+        "A coding agent from the Pydantic team that treats even the coding loop as a swappable plugin. The plugin boundary is the interesting part for Hermes: it suggests a structure where file edits, shell calls and model backends are separable, so you can point it at Ollama and swap pieces without forking the agent."
+      ],
+      "links": [
+        {
+          "label": "Product Hunt launch",
+          "url": "https://www.producthunt.com/posts/pax-by-pydantic"
+        }
+      ]
+    },
+    {
+      "uid": "e8861638ee3d834a6619d9935b4b164804e2e0ff9bc4eef7908ae509de2a08c6",
+      "id": 1529,
+      "title": "Mistral Clipstral is a 1.2B open model for multimodal retrieval",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Frontier",
+          "date": "2026-12-02",
+          "time": "07:35",
+          "headline": "The week in products",
+          "href": "newsletters/2026-12-02_newsletter_the_frontier.md",
+          "anchor": "the-week-in-products"
+        }
+      ],
+      "prose": [
+        "A small open embedding model built for searching across images and text together. Small enough to keep resident on your workstation, so you could give Hermes a fully local index over screenshots, PDFs and scanned documents without any query leaving the box."
+      ],
+      "links": [
+        {
+          "label": "Product Hunt launch",
+          "url": "https://www.producthunt.com/posts/mistral-clipstral"
+        }
+      ]
+    },
+    {
+      "uid": "edff07952c52521300f86f052be55382ded2437485d7877ecf4aee17a75a2e2f",
+      "id": 1528,
+      "title": "Xiaomi-Lens-0 is a 4B open model that points to objects at pixel level",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Frontier",
+          "date": "2026-12-02",
+          "time": "07:35",
+          "headline": "The week in products",
+          "href": "newsletters/2026-12-02_newsletter_the_frontier.md",
+          "anchor": "the-week-in-products"
+        }
+      ],
+      "prose": [
+        "A 4B-parameter open vision model that returns pixel-level point annotations for objects rather than bounding boxes. At that size it should fit comfortably beside a resident LLM on your 4090s, which makes it a practical grounding layer for Hermes — letting an agent click or locate UI elements locally instead of shipping screenshots to a cloud vision API."
+      ],
+      "links": [
+        {
+          "label": "Product Hunt launch",
+          "url": "https://www.producthunt.com/posts/xiaomi-lens-0"
+        }
+      ]
+    },
     {
       "uid": "aa56c2a072331feb1a9d7c9ffaeeae6c25e48dd8279f4d16421a447060d6fe70",
       "id": 1527,
