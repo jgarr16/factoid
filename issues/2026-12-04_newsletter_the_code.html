@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>📱 This AI runs offline on your phone — The Code</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="📱 This AI runs offline on your phone — The Code" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Code</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>📱 This AI runs offline on your phone</h1>
+<p class="meta">2026-12-04 · received 2026-12-04 23:06 +0900
+ · <a href="https://codenewsletter.ai/p/this-vision-model-beats-rivals-5x-its-size-in-airplane-mode" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>📱 This AI runs offline on your phone</h1>
+<p><a href="https://srv.buysellads.com/ads/long/x/THZ3VDZZTTTTTTHT6W4CNTTTTTTD3UT32KTTTTTTNDDEBBYTTTTTTAS52QZNVAS2GT7HVE7UVMU6WY7WQ3KIVWP6VJWE?cid=406311&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/005f89d4-0cd5-4b60-af8d-8dbaf61d5e1d/Group_Launch_Darkly.jpg?t=1796367326" /></a></p>
+<hr />
+<p><strong>Welcome back.</strong> There's a new vision model in town, and it runs right on your phone in airplane mode. Its maker claims it even beats rivals up to five times its size. Meanwhile, the US government agencies just put the entire internet on high alert. The encryption we’ve all relied on isn’t as airtight as we thought, and you’ll want to see what’s actually at risk.</p>
+<p><strong>Also:</strong> How to cut your security exposure in 3 steps, prompt sturdier backends with 23 terms, and why Nvidia's CEO told the Senate open models are safest.</p>
+<hr />
+<p><a id="todays-brief"></a></p>
+<h3><strong>Today’s Brief</strong></h3>
+<ul>
+<li>
+<p>How to learn when AI writes your code (insight)</p>
+</li>
+<li>
+<p>Prompt words that fix sloppy AI output (social)</p>
+</li>
+<li>
+<p>How a dev quit coding on a laptop (tutorial)</p>
+</li>
+<li>
+<p>Review massive AI PRs while staying sharp (cookbook)</p>
+</li>
+</ul>
+<hr />
+<h5><strong>TODAY IN PROGRAMMING</strong></h5>
+<p><a href="https://archive.codenewsletter.ai/2128489893164925229"><img alt="Click here to watch how it works." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cf4111d4-635a-44fc-a2d4-d189f15b34c6/Thumbnail__69_.jpg?t=1796369723" /></a>
+<em>Click here to watch how it works.</em></p>
+<hr />
+<p><strong>This vision model beats rivals 5x its size in airplane mode:</strong> Tether's AI research lab just dropped <a href="https://qvac.tether.io/models/visionpsy"><strong>VisionPsy2</strong></a>, an open-weight model that answers questions about photos right on your phone without an internet connection. According to the company, it outscored competitors up to 5.3 times its size across 26 benchmarks while using just 1.2 GB of memory. It's a solid option for engineering teams that want to add image features without sending user data to the cloud. <a href="https://huggingface.co/collections/qvac/visionpsy2">Get it here.</a></p>
+<p><strong>AI findings force a major encryption shift:</strong> Frontier AI labs <a href="https://archive.codenewsletter.ai/2128337212819357795">just briefed</a> the U.S. government on discoveries affecting some cryptography in use, though details remain under wraps. The NSA then urged an immediate move to <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">post-quantum standards</a>, with Amazon, Apple, Microsoft, and five others signing on. Cloudflare went further, moving its deadline up <a href="https://blog.cloudflare.com/project-quantum-leap/">two years</a>. While officials see no immediate threat, your RSA and elliptic curve keys need an exit plan. You can see if your site is <a href="https://ismywebsitepostquantum.vercel.app/">post-quantum ready</a>, run this <a href="https://archive.codenewsletter.ai/2128354526059266526"><strong>prompt</strong></a> in your coding agent, and watch the <a href="https://www.youtube.com/watch?v=yetJtXkN96M"><strong>breakdown</strong></a>.</p>
+<p><strong>Two Chinese models drop and make long context cheap:</strong> Tight chip supplies are pushing labs toward memory-efficient designs. MiniMax just shipped <a href="https://archive.codenewsletter.ai/2128508504067436763">M4</a>, which offloads most of its cache to SSDs to run on Huawei chips for $0.80 per million input tokens. Alibaba dropped <a href="https://archive.codenewsletter.ai/2128672205282435077">Qwen4-35B-A3B</a> under Apache 2.0, using lighter attention layers to fit on a single quantized GPU. Both support 1M-token context, giving coding agents room for more code.</p>
+<hr />
+<h5><strong>PRESENTED BY</strong> <strong>LAUNCHDARKLY</strong></h5>
+<h2><a href="https://srv.buysellads.com/ads/long/x/THZ3VDZZTTTTTTHT6W4CNTTTTTTD3UT32KTTTTTTNDDEBBYTTTTTTAS52QZNVAS2GT7HVE7UVMU6WY7WQ3KIVWP6VJWE?cid=406311&amp;tcad=1">Automate your AI software factory beyond deploy with LaunchDarkly</a></h2>
+<p><a href="https://srv.buysellads.com/ads/long/x/THZ3VDZZTTTTTTHT6W4CNTTTTTTD3UT32KTTTTTTNDDEBBYTTTTTTAS52QZNVAS2GT7HVE7UVMU6WY7WQ3KIVWP6VJWE?cid=406311&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6d166030-8b46-46f6-8bcd-c6fc4ebc7791/Ads_11-26_The_Code_Newsletter_Ad_1920x1080__3___1_.jpg?t=1796367574" /></a></p>
+<hr />
+<p>LaunchDarkly helps teams <a href="https://srv.buysellads.com/ads/long/x/THZ3VDZZTTTTTTHT6W4CNTTTTTTD3UT32KTTTTTTNDDEBBYTTTTTTAS52QZNVAS2GT7HVE7UVMU6WY7WQ3KIVWP6VJWE?cid=406311&amp;tcad=1">run a factory with agents</a> operating across the full SDLC— from code creation to controlled, automated release.</p>
+<p>The path to an automated factory starts with LaunchDarkly:</p>
+<ul>
+<li>
+<p>Learn what many factories are lacking, where the bottleneck is, and what automated release looks like.</p>
+</li>
+<li>
+<p>Get tips and lessons learned from engineers who have built one.</p>
+</li>
+<li>
+<p>See how the new <a href="https://srv.buysellads.com/ads/long/x/THZ3VDZZTTTTTTHT6W4CNTTTTTTD3UT32KTTTTTTNDDEBBYTTTTTTAS52QZNVAS2GT7HVE7UVMU6WY7WQ3KIVWP6VJWE?cid=406311&amp;tcad=1">Release Autopilot</a> helps agents safeguard changes all the way to production— with humans in control.</p>
+</li>
+</ul>
+<p><a href="https://srv.buysellads.com/ads/long/x/THZ3VDZZTTTTTTHT6W4CNTTTTTTD3UT32KTTTTTTNDDEBBYTTTTTTAS52QZNVAS2GT7HVE7UVMU6WY7WQ3KIVWP6VJWE?cid=406311&amp;tcad=1"><strong>Get your factory humming with LaunchDarkly</strong></a></p>
+<hr />
+<h5><strong>INSIGHT</strong></h5>
+<p><a id="how-do-developers-keep-learning-when-ai-writes-the-code-a-senior-staff"></a></p>
+<h2><strong>How do developers keep learning when AI writes the code? A senior staff engineer has an answer.</strong></h2>
+<p><img alt="Source: The Code, Superhuman" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d309adc8-d3a7-4655-9f13-5213aa50d197/superhumanteam_a_software_engineer_reading_a_thick_printout_o_86c05b54-3d97-4f49-857f-181353c03782_3.jpg?t=1796378177" />
+<em>Source: The Code, Superhuman</em></p>
+<hr />
+<p><strong>It started with a pager.</strong> Years ago, an on-call engineer noticed a pattern: some of the software he ran kept paging him, while other systems never did. Wanting to understand why, he started reading the code that actually worked. From that point on, studying working code replaced writing from scratch as his go-to way to learn.</p>
+<p><strong>That engineer now has an answer to a common fear.</strong> Pierre Zemb, a senior staff engineer at Clever Cloud, keeps hearing the same concern from colleagues: if an LLM writes the code, how does anyone actually learn? In his <a href="https://pierrezemb.fr/posts/how-do-we-still-learn/">new essay</a>, he argues that typing out the code was never what taught him.</p>
+<p><strong>The real lessons came from production.</strong> Devs already trust code they didn't write, from compilers to the Linux kernel, and Zemb views LLM output as just another layer. The real learning happens when a layer breaks: a 15-minute hung network call or a retry that double-charges a customer points straight to what you need to understand. That's why he still takes on-call shifts. The engineer who gets paged is the one who learns.</p>
+<p><strong>The practical takeaway is simple.</strong> You can hand off the glue code to the LLM and invest the saved time in what their system guarantees, how it fails, and how it is tested. On the testing side, <a href="https://trailofbits.com/skills/property-based-testing/">this skill</a> teaches Claude Code to write property-based tests, which generate hundreds of random inputs to catch the bugs nobody thought to check.</p>
+<hr />
+<h5><strong>PRESENTED BY GRANOLA</strong></h5>
+<h2><a href="http://go.granola.ai/thecode?tcad=1">Stop pasting context into every prompt</a></h2>
+<p><a href="http://go.granola.ai/thecode?tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/29e287fb-e230-434c-bade-df027178adac/Agent-Brief-Granola2.jpg?t=1796306515" /></a></p>
+<hr />
+<p>Granola is the AI notepad for engineers in back to back meetings. Its new <a href="http://go.granola.ai/thecode?tcad=1">Agent Brief</a> turns your standups, planning and design reviews into a brief for your agents: your priorities, projects, people and team jargon.</p>
+<p>It refreshes every night, so Claude, ChatGPT and the other agents you use start each day with your full context. Available on Business and Enterprise plans.</p>
+<p><a href="http://go.granola.ai/thecode?tcad=1"><strong>Use code THECODE for your first month on us.</strong></a></p>
+<hr />
+<h5><strong>IN THE KNOW</strong></h5>
+<h2><strong>W</strong><strong>hat’s trending on socials and headlines</strong></h2>
+<p><a href="https://archive.codenewsletter.ai/2128588585012257115"><img alt="Click here to watch our meme of the day." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0802c60d-9839-49ee-9cf6-dbbd8a0096c6/Untitled_Design__2_.jpg?t=1796368417" /></a>
+<em>Click here to watch our meme of the day.</em></p>
+<hr />
+<ul>
+<li>
+<p><strong>Lock It Down:</strong> A veteran engineer shares <a href="https://archive.codenewsletter.ai/2128282749194678638"><strong>3 security steps</strong></a> to reduce your exposure to fast-advancing threats. Your old SSH keys didn't make the cut (1M views).</p>
+</li>
+<li>
+<p><strong>Magic Words:</strong> After a SpaceXAI engineer's 12 prompting terms went viral yesterday, a Cognition engineer built on her list with <a href="https://archive.codenewsletter.ai/2128495811449491895"><strong>23 backend terms</strong></a> for sturdier systems (2.4K bookmarks).</p>
+</li>
+<li>
+<p><strong>Senate Pitch:</strong> Nvidia CEO Jensen Huang testified before the U.S. Senate this week. He argued open models are the safest path for AI, flipping the usual <a href="https://archive.codenewsletter.ai/2128537340813467805"><strong>closed-lab argument</strong></a> (8.1K likes).</p>
+</li>
+<li>
+<p><strong>Slop Fix:</strong> An engineer <a href="https://archive.codenewsletter.ai/2128536866387636702"><strong>collected the words</strong></a> that turn sloppy AI output into production code. Each card pairs a dumb prompt with the smart one that avoids the bug (4.9K bookmarks).</p>
+</li>
+<li>
+<p><strong>Quantum Sprint:</strong> The NSA's post-quantum advisory has one major company dropping other work. Coinbase's CEO shared <a href="https://archive.codenewsletter.ai/2128548577576104301"><strong>his internal memo</strong></a>, a rare look at how engineering teams reprioritize overnight (1.7K bookmarks).</p>
+</li>
+</ul>
+<hr />
+<h2><strong>Engineering podcasts you should watch</strong></h2>
+<ul>
+<li>
+<p><a href="https://www.youtube.com/watch?v=dx9WXeDSg7I"><strong>How Snowflake's best engineers stopped writing code:</strong> </a> Snowflake engineering leader Vivek Raghunathan tells Peter Yang why his top people now build software factories, and what that means across a 2,500-engineer org.</p>
+</li>
+<li>
+<p><a href="https://www.youtube.com/watch?v=hUCn9ZnXujQ"><strong>How to build a coding agent harness the way an IBM engineer does:</strong> </a> In this AI Engineer workshop, Tejas Kumar builds a harness from scratch, then reruns it on a local IBM Granite model to show which parts carry over.</p>
+</li>
+</ul>
+<p><strong>P.S.</strong> We'd love to know which stories you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h5><strong>TOP &amp; TRENDING RESOURCES</strong></h5>
+<p><a href="https://www.youtube.com/watch?v=KizdxBMZ6FE"><img alt="Click here to watch the tutorial." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b9ae85e2-ea56-4bf7-90fc-9025098674f3/Thumbnail__68_.jpg?t=1796368694" /></a>
+<em>Click here to watch the tutorial.</em></p>
+<hr />
+<h3><strong>Top Tutorial</strong></h3>
+<p><a href="https://www.youtube.com/watch?v=KizdxBMZ6FE"><strong>How a senior dev stopped programming on his laptop:</strong> </a> You'll learn how to move your coding setup from a local laptop to a remote server using Orca, Claude Code, Markdown project files, and automated goal loops. This tutorial shows you how to run long tasks safely, verify work against checklists, and get PRs automatically.</p>
+<hr />
+<p><a id="top-repo"></a></p>
+<h3><strong>Top Repo</strong></h3>
+<p><a href="https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/"><strong>agento11y:</strong> </a> An open-source CLI that logs what local coding agents like Claude Code, Cursor, and Codex do, tracks estimated costs, and catches risky actions before they run.</p>
+<hr />
+<h3><strong>Trending Cookbook</strong></h3>
+<p><a href="https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer"><strong>How to review 9,000-line agent PRs and stay an engineer:</strong> </a><strong> </strong>Reviewing massive AI PRs is draining. This guide shows how to build a custom review skill from your past reviews to flag issues and draft comments in your voice.</p>
+<hr />
+<p><strong>P.S.</strong> We'd love to know which resources you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h5><strong>IN CASE YOU MISSED IT</strong></h5>
+<h3><strong>Our most-clicked story from yesterday</strong></h3>
+<p>A SpaceX AI engineer says your prompts are limited by your vocabulary. <a href="https://archive.codenewsletter.ai/2128224903812006072">Her 12 terms</a> name things you've felt in great software but never knew to request.</p>
+<hr />
+<h3><strong>Whenever you're ready to dive deeper</strong></h3>
+<p>If you enjoyed this newsletter, you should definitely check out our IT and cybersecurity newsletters. Subscribe using the links below:</p>
+<ul>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/d2a465f5-6c1f-44f8-8380-5acad96cdaa7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Fthecode-cybersecurity.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The Code Cybersecurity</strong></a></p>
+</li>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/c8e380c2-717a-4ce2-8531-bf4e67c35ad7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Ftheitcode.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The IT Code</strong></a></p>
+</li>
+</ul>
+<p>We put together 20+ hands-on guides covering coding agents, agentic engineering, and leadership frameworks to help you level up your career. You can <a href="https://codenewsletter.ai/guides">get them here</a>.</p>
+<hr />
+<p><strong>Advertise with us:</strong> Join companies like Google, IBM, and Datadog. Showcase your product to our 350K+ engineers and 150K+ followers on socials. <a href="https://www.passionfroot.me/the-code?"><strong>Get in touch.</strong></a></p>
+<hr />
+<p>You can also reply directly to this email if you have suggestions, feedback, or questions.</p>
+<p>Until next time — The Code team</p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>

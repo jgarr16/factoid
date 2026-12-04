@@ -4,6 +4,209 @@
   "sweep": "2025-09-08 → 2026-12-04",
   "entries": [
     {
+      "uid": "8f0c31c248e19902c3567444e0dd6cfc3fcc70b6192b4d84c46e103dd0547bc8",
+      "id": 1646,
+      "title": "A digital security checklist written for people working with AI daily",
+      "theme": "🔒 Privacy & local tooling",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-04",
+          "time": "23:28",
+          "headline": "**What’s trending on socials and headlines this week**",
+          "href": "newsletters/2026-12-04_newsletter_superhuman_ai.md",
+          "anchor": "whats-trending-on-socials-and-headlines-this-week"
+        }
+      ],
+      "prose": [
+        "Girish Gupta's checklist collects concrete account, device and data-hygiene steps for people who use AI tools every day, rather than general advice. It is a reasonable audit pass over a self-hosted setup, and nothing on it requires trusting a vendor with your data."
+      ],
+      "links": [
+        {
+          "label": "Security checklist",
+          "url": "https://girishgupta.com/beyond-the-parrot/20260810-digital-security-checklist-for-the-age-of-ai/"
+        }
+      ]
+    },
+    {
+      "uid": "a1c3e7168d9223abcfc923019aa30ea203bd5e25d2dca3b41b51da99bc47d1e5",
+      "id": 1645,
+      "title": "Grok Bot routines fire on inbound email and hold drafts for approval",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-04",
+          "time": "23:28",
+          "headline": "**How to automate prospect replies the moment they arrive with Grok Bot**",
+          "href": "newsletters/2026-12-04_newsletter_superhuman_ai.md",
+          "anchor": "how-to-automate-prospect-replies-the-moment-they-arrive-with-grok-bot"
+        }
+      ],
+      "prose": [
+        "Grok Bot runs routines triggered by Gmail events: it filters senders and CRM stage, classifies the reply, drafts a response, then waits for your approval before anything sends. That trigger-filter-approve shape is the same one you would wire into Hermes with a local model, minus the cloud mailbox dependency."
+      ],
+      "links": [
+        {
+          "label": "Grok Bot announcement",
+          "url": "https://grok.com/news/introducing-grok-bot"
+        }
+      ]
+    },
+    {
+      "uid": "0e4e631fb441db944bbb0cca95f1cfddbdce751bf8400d31ec87cd7ea16e6a39",
+      "id": 1644,
+      "title": "FLUX 3.1 Image claims 1MP generation in three seconds",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-04",
+          "time": "23:28",
+          "headline": "**The biggest AI news and breakthroughs this week**",
+          "href": "newsletters/2026-12-04_newsletter_superhuman_ai.md",
+          "anchor": "the-biggest-ai-news-and-breakthroughs-this-week"
+        }
+      ],
+      "prose": [
+        "Black Forest Labs' FLUX 3.1 Image promises 1MP output in about three seconds, and the release notes pair eight sample images with the exact prompts behind them. Worth testing on the 4090 box if you want local image generation, and the prompt write-ups transfer to whatever model you settle on."
+      ],
+      "links": [
+        {
+          "label": "Prompt examples",
+          "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview#examples"
+        },
+        {
+          "label": "Image studio",
+          "url": "https://flux-tools.bfl.ai/image-studio"
+        }
+      ]
+    },
+    {
+      "uid": "00387ab6dccd109cc7f43d362888d1140b823d1cdb2069ce4459cece9c639b8e",
+      "id": 1643,
+      "title": "Amazon releases Ergo, an open model it rates at frontier level",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-04",
+          "time": "23:28",
+          "headline": "💥 **Other top news and releases from this week:**",
+          "href": "newsletters/2026-12-04_newsletter_superhuman_ai.md",
+          "anchor": "other-top-news-and-releases-from-this-week"
+        }
+      ],
+      "prose": [
+        "Amazon shipped Ergo, an open model it positions at frontier level, alongside a Quick Docs/Sheets/Slides suite. Open weights give you another candidate to pull into Ollama and benchmark on the two 4090s against Meta and Mistral releases already on disk."
+      ],
+      "links": [
+        {
+          "label": "Amazon announcement",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?utm_campaign=amodei-altman-sound-the-alarm&utm_medium=referral&utm_source=superhuman"
+        }
+      ]
+    },
+    {
+      "uid": "2c4ffff1a31e5cee0ab419fff789929ddab575087f772813784cb7fa2cb9ff12",
+      "id": 1642,
+      "title": "Trail of Bits ships a Claude Code skill that writes property-based tests",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-04",
+          "time": "23:06",
+          "headline": "**How do developers keep learning when AI writes the code? A senior staff engineer has an answer.**",
+          "href": "newsletters/2026-12-04_newsletter_the_code.md",
+          "anchor": "how-do-developers-keep-learning-when-ai-writes-the-code-a-senior-staff"
+        }
+      ],
+      "prose": [
+        "It is a packaged skill that steers Claude Code toward property-based tests with hundreds of randomized inputs instead of example cases. Useful as the verification step in Hermes: let the agent hand back glue code, then let these tests surface the edge cases you would otherwise catch by hand."
+      ],
+      "links": [
+        {
+          "label": "Property-based testing skill",
+          "url": "https://trailofbits.com/skills/property-based-testing/"
+        }
+      ]
+    },
+    {
+      "uid": "414db060b8775f20480faa30f1971108e261e5ecaede12a63ec72d8c01cbd4dd",
+      "id": 1641,
+      "title": "agento11y logs and gates what local coding agents do before they run",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-04",
+          "time": "23:06",
+          "headline": "**Top Repo**",
+          "href": "newsletters/2026-12-04_newsletter_the_code.md",
+          "anchor": "top-repo"
+        }
+      ],
+      "prose": [
+        "Grafana Labs published agento11y, an open-source CLI that records the actions of local coding agents, estimates cost, and catches risky commands before execution. That is a reasonable guardrail for Hermes running unattended on the workstation, and the logs stay on your own hardware."
+      ],
+      "links": [
+        {
+          "label": "Grafana Labs announcement",
+          "url": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/"
+        }
+      ]
+    },
+    {
+      "uid": "6f3285314265d69fd6c89722f7ccaca7fcf6421c46950f3a4b18d73118e77589",
+      "id": 1640,
+      "title": "Qwen4-35B-A3B ships Apache 2.0 with 1M context on one quantized GPU",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-04",
+          "time": "23:06",
+          "headline": "**Today’s Brief**",
+          "href": "newsletters/2026-12-04_newsletter_the_code.md",
+          "anchor": "todays-brief"
+        }
+      ],
+      "prose": [
+        "Alibaba released Qwen4-35B-A3B under Apache 2.0, a sparse model using lighter attention layers to fit a single quantized card with a 1M-token window. That is the size class your two-4090 box can actually serve, and the long context is what Hermes needs to work across a whole repo."
+      ],
+      "links": []
+    },
+    {
+      "uid": "24a123eb142aa914266a6bc7ef5ce3354e39242c87e271d6cfff9c9ffc6f6f4d",
+      "id": 1639,
+      "title": "VisionPsy2 is an open-weight vision model that runs offline in 1.2 GB",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-04",
+          "time": "23:06",
+          "headline": "**Today’s Brief**",
+          "href": "newsletters/2026-12-04_newsletter_the_code.md",
+          "anchor": "todays-brief"
+        }
+      ],
+      "prose": [
+        "Tether's research lab released VisionPsy2, an open-weight model that answers questions about photos on-device in airplane mode, claiming it beats rivals up to 5.3x larger on 26 benchmarks while using 1.2 GB of memory. Worth testing against your local stack for any image-handling step in Hermes, since no frame leaves the machine."
+      ],
+      "links": [
+        {
+          "label": "Model page",
+          "url": "https://qvac.tether.io/models/visionpsy"
+        },
+        {
+          "label": "Hugging Face collection",
+          "url": "https://huggingface.co/collections/qvac/visionpsy2"
+        }
+      ]
+    },
+    {
       "uid": "93f27ff5936b0f0e5309237b42723ab2a5d5c2cb60513f07a6b18a7d24211455",
       "id": 1638,
       "title": "OpenWorker Harness SDK is the open-source base behind DeepLearning.AI's harness course",

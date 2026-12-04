@@ -2,10 +2,114 @@
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-04"
 updated: "2026-12-04"
-sources: "The Batch, The Economist, The Code, Superhuman AI, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Product Compass, Indicator, DeepLearning.AI, Compound With AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
+sources: "Superhuman AI, The Code, The Batch, The Economist, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Product Compass, Indicator, DeepLearning.AI, Compound With AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1646. A digital security checklist written for people working with AI daily**
+*🔒 Privacy & local tooling*
+*🗞 Superhuman AI · 2026-12-04 23:28 KST — ["**What’s trending on socials and headlines this week**"](newsletters/2026-12-04_newsletter_superhuman_ai.md#whats-trending-on-socials-and-headlines-this-week)*
+
+Girish Gupta's checklist collects concrete account, device and data-hygiene steps for people who use AI tools every day, rather than general advice. It is a reasonable audit pass over a self-hosted setup, and nothing on it requires trusting a vendor with your data.
+
+- [Security checklist](https://girishgupta.com/beyond-the-parrot/20260810-digital-security-checklist-for-the-age-of-ai/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1645. Grok Bot routines fire on inbound email and hold drafts for approval**
+*⚡ Productivity & agent follow-through*
+*🗞 Superhuman AI · 2026-12-04 23:28 KST — ["**How to automate prospect replies the moment they arrive with Grok Bot**"](newsletters/2026-12-04_newsletter_superhuman_ai.md#how-to-automate-prospect-replies-the-moment-they-arrive-with-grok-bot)*
+
+Grok Bot runs routines triggered by Gmail events: it filters senders and CRM stage, classifies the reply, drafts a response, then waits for your approval before anything sends. That trigger-filter-approve shape is the same one you would wire into Hermes with a local model, minus the cloud mailbox dependency.
+
+- [Grok Bot announcement](https://grok.com/news/introducing-grok-bot)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1644. FLUX 3.1 Image claims 1MP generation in three seconds**
+*🧠 Open / efficient / local models*
+*🗞 Superhuman AI · 2026-12-04 23:28 KST — ["**The biggest AI news and breakthroughs this week**"](newsletters/2026-12-04_newsletter_superhuman_ai.md#the-biggest-ai-news-and-breakthroughs-this-week)*
+
+Black Forest Labs' FLUX 3.1 Image promises 1MP output in about three seconds, and the release notes pair eight sample images with the exact prompts behind them. Worth testing on the 4090 box if you want local image generation, and the prompt write-ups transfer to whatever model you settle on.
+
+- [Prompt examples](https://docs.bfl.ai/flux_3_1/flux31_image_overview#examples)
+- [Image studio](https://flux-tools.bfl.ai/image-studio)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1643. Amazon releases Ergo, an open model it rates at frontier level**
+*🧠 Open / efficient / local models*
+*🗞 Superhuman AI · 2026-12-04 23:28 KST — ["💥 **Other top news and releases from this week:**"](newsletters/2026-12-04_newsletter_superhuman_ai.md#other-top-news-and-releases-from-this-week)*
+
+Amazon shipped Ergo, an open model it positions at frontier level, alongside a Quick Docs/Sheets/Slides suite. Open weights give you another candidate to pull into Ollama and benchmark on the two 4090s against Meta and Mistral releases already on disk.
+
+- [Amazon announcement](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?utm_campaign=amodei-altman-sound-the-alarm&utm_medium=referral&utm_source=superhuman)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1642. Trail of Bits ships a Claude Code skill that writes property-based tests**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-04 23:06 KST — ["**How do developers keep learning when AI writes the code? A senior staff engineer has an answer.**"](newsletters/2026-12-04_newsletter_the_code.md#how-do-developers-keep-learning-when-ai-writes-the-code-a-senior-staff)*
+
+It is a packaged skill that steers Claude Code toward property-based tests with hundreds of randomized inputs instead of example cases. Useful as the verification step in Hermes: let the agent hand back glue code, then let these tests surface the edge cases you would otherwise catch by hand.
+
+- [Property-based testing skill](https://trailofbits.com/skills/property-based-testing/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1641. agento11y logs and gates what local coding agents do before they run**
+*🤖 AI security & agent risk*
+*🗞 The Code · 2026-12-04 23:06 KST — ["**Top Repo**"](newsletters/2026-12-04_newsletter_the_code.md#top-repo)*
+
+Grafana Labs published agento11y, an open-source CLI that records the actions of local coding agents, estimates cost, and catches risky commands before execution. That is a reasonable guardrail for Hermes running unattended on the workstation, and the logs stay on your own hardware.
+
+- [Grafana Labs announcement](https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1640. Qwen4-35B-A3B ships Apache 2.0 with 1M context on one quantized GPU**
+*🧠 Open / efficient / local models*
+*🗞 The Code · 2026-12-04 23:06 KST — ["**Today’s Brief**"](newsletters/2026-12-04_newsletter_the_code.md#todays-brief)*
+
+Alibaba released Qwen4-35B-A3B under Apache 2.0, a sparse model using lighter attention layers to fit a single quantized card with a 1M-token window. That is the size class your two-4090 box can actually serve, and the long context is what Hermes needs to work across a whole repo.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1639. VisionPsy2 is an open-weight vision model that runs offline in 1.2 GB**
+*🧠 Open / efficient / local models*
+*🗞 The Code · 2026-12-04 23:06 KST — ["**Today’s Brief**"](newsletters/2026-12-04_newsletter_the_code.md#todays-brief)*
+
+Tether's research lab released VisionPsy2, an open-weight model that answers questions about photos on-device in airplane mode, claiming it beats rivals up to 5.3x larger on 26 benchmarks while using 1.2 GB of memory. Worth testing against your local stack for any image-handling step in Hermes, since no frame leaves the machine.
+
+- [Model page](https://qvac.tether.io/models/visionpsy)
+- [Hugging Face collection](https://huggingface.co/collections/qvac/visionpsy2)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1638. OpenWorker Harness SDK is the open-source base behind DeepLearning.AI's harness course**
 *🏗️ Agent plumbing & production stacks*
