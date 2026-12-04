@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>👀 How to pick a decision model — The Code</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="👀 How to pick a decision model — The Code" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Code</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>👀 How to pick a decision model</h1>
+<p class="meta">2026-11-23 · received 2026-11-23 00:31 +0900
+ · <a href="https://codenewsletter.ai/p/how-devs-are-using-decision-models" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>👀 How to pick a decision model</h1>
+<p><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/19c25ccf-428f-4317-8865-bd0da7b9c121/Add_a_heading__9_.jpg?t=1793965482" /></p>
+<hr />
+<p><strong>Welcome back.</strong> Two months ago, a startup named TypeSafe went viral after dropping Jev, an AI model that cannot write a single word. Since then, OpenAI, Microsoft, Cloudflare, AWS, and Google have all shipped their own versions. Most of them make money every time you use an LLM, and now they’re racing to sell you something much cheaper.</p>
+<p>Today, you'll see what decision models are good for, then set up 3 workflows that put one to work. Let's get started:</p>
+<hr />
+<h3><strong>Today’s Brief</strong></h3>
+<ul>
+<li>
+<p>What decision models are and how they work</p>
+</li>
+<li>
+<p>Workflow #1: Catch breaking PRs before review</p>
+</li>
+<li>
+<p>Workflow #2: Replace a costly LLM the way Amazon did</p>
+</li>
+<li>
+<p>Workflow #3: Pick a decision model and build evals</p>
+</li>
+</ul>
+<hr />
+<h5><strong>DEEP DIVE</strong></h5>
+<p><a href="https://posthog.com/newsletter/decision-models"><img alt="Click here to see how PostHog runs decision models in production." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/155179d8-34ed-4f93-800f-a78f4cdcc04b/Thumbnail__47_.jpg?t=1795080940" /></a>
+<em>Click here to see how PostHog runs decision models in production.</em></p>
+<hr />
+<p><strong>What it is.</strong> A decision model answers a closed question about whatever you hand it, such as a diff, a log line, or an agent trace. It picks from the answers you allow and tells you how sure it is, so your code gets a value it can branch on.</p>
+<p><strong>How it works.</strong> Jev, Gemini Decision 1, and OpenAI's Decisions API all take the same three kinds of question, and each answer comes back with a probability:</p>
+<ul>
+<li>
+<p><strong>Yes/no.</strong> Does this PR change a public API? → Yes, 0.94</p>
+</li>
+<li>
+<p><strong>Choice.</strong> Which team should review it? → Payments, 0.88</p>
+</li>
+<li>
+<p><strong>Score.</strong> How risky is this change, from 1 to 5? → 4, 0.71</p>
+</li>
+</ul>
+<p><strong>Why the number matters.</strong> In a well-calibrated model, answers scored 0.8 are right about 80% of the time. So you set a cutoff. Above it, your code acts on the answer, and below it, the case goes to an LLM or a person. Not every model's scores are that honest, so test them on your own data before you trust them.</p>
+<p><strong>Where it fits.</strong> Use one for a narrow question with a clear answer, where an LLM is too slow or too expensive to ask every time. Skip it for anything that takes several steps of reasoning, and keep those jobs for an LLM.</p>
+<p>Here are 3 workflows worth trying out today:</p>
+<hr />
+<h5><strong>WORKFLOW #1: PR TRIAGE</strong></h5>
+<p><a id="how-to-catch-breaking-prs-before-review"></a></p>
+<h2><strong>How to catch breaking PRs before review</strong></h2>
+<p><a href="https://vercel.com/i/triage-github-pull-requests-openai-decisions-api"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/94f2a44a-c641-4581-92c0-a215e05cec5d/Thumbnail__50_.jpg?t=1795091527" /></a></p>
+<hr />
+<p>Engineers tend to review small PRs faster and with less scrutiny than large ones. If a diff is only ten lines and labeled "cleanup," it usually gets approved in thirty seconds.</p>
+<p>That speed creates a blind spot. Those few lines can change a default or a function's behavior and break another team's build.</p>
+<p>To catch this before code merges, a Vercel engineer <a href="https://vercel.com/i/triage-github-pull-requests-openai-decisions-api">built a script</a> that checks any PR you point it at. It asks OpenAI's Decisions API two simple questions: What kind of review does this change need? And will existing callers break?</p>
+<p>Here's how you can implement it:</p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> Install Node 22 or later.</p>
+</li>
+<li>
+<p><strong>Step 2:</strong> Set "OPENAI_API_KEY" and "GITHUB_TOKEN" in your terminal. The GitHub token only needs "Pull requests: read" access.</p>
+</li>
+<li>
+<p><strong>Step 3:</strong> Copy the script from <a href="https://vercel.com/i/triage-github-pull-requests-openai-decisions-api#:~:text=This%20script%20sends%20the%20selected%20PR%27s%20title%2C%20description%2C%20and%20text%20patches%20directly%20to%20OpenAI.">Vercel's guide</a> and save it as "triage-pr.mjs".</p>
+</li>
+<li>
+<p><strong>Step 4:</strong> Run this command on a real PR from your repo. It handles PRs with up to 100 changed text files:</p>
+</li>
+</ul>
+<pre><code>node triage-pr.mjs OWNER REPO PR_NUMBER
+</code></pre>
+<ul>
+<li>
+<p><strong>Step 5:</strong> Check the JSON it prints. Under "answers" you get "review_track" and "migration_needed", the probability that callers have to change.</p>
+</li>
+<li>
+<p><strong>Step 6:</strong> Show the suggested track to your reviewers and log where they disagree. Automate only after you've seen those cases.</p>
+</li>
+</ul>
+<hr />
+<h3><strong>Your opinion matters!</strong></h3>
+<p>This is our eighth <strong>Sunday Special</strong>. It’s a quick 5 min email designed to show how to use the latest and most relevant AI tools to code faster. Let us know what you think of this email in the poll at the bottom of this email (or by replying to this email).</p>
+<p>We’re writing this email just for you, so your feedback will shape what we write next!</p>
+<hr />
+<h5><strong>WORKFLOW #2: MODEL SWAP</strong></h5>
+<p><a id="how-amazon-saves-millions-with-its-own-decision-model"></a></p>
+<h2><strong>How Amazon saves millions with its own decision model</strong></h2>
+<p><a href="https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0779168c-1dce-4961-88d1-776205ede529/Thumbnail__51_.jpg?t=1795094959" /></a></p>
+<hr />
+<p>Two Amazon engineers, Carr Onstott and Mehul Jaiswal, were paying Claude Sonnet about two cents to label each ticket in one of the company's largest internal queues.</p>
+<p>They <a href="https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/">replaced it with Strands Decider</a>, a small decision model built at AWS. The cost per ticket dropped by 98%, and answers came back almost five times faster.</p>
+<p>The team made the swap carefully. Both models ran side by side on live traffic first, and switching back took about 45 seconds.</p>
+<p>Here's how you can implement it:</p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> Find an LLM call in your stack that only picks from a fixed list, like a label or a queue.</p>
+</li>
+<li>
+<p><strong>Step 2:</strong> Install <a href="https://github.com/strands-labs/strands-decider">Strands Decider</a> with "pip install strands-decider". The 2B model in its README runs on a GPU, an Apple-silicon Mac, or a CPU.</p>
+</li>
+<li>
+<p><strong>Step 3:</strong> Start its server with "strands-decider serve" and the model name. Your rules only work through the server, not through the one-line "ask" command.</p>
+</li>
+<li>
+<p><strong>Step 4:</strong> Rewrite each option as a one or two sentence rule, and add a "none" option. Amazon did this for its 20 labels.</p>
+</li>
+<li>
+<p><strong>Step 5:</strong> Add a switch with three settings: old model only, both models, and new model only. Run "both" on live traffic, and keep using the old model's answers.</p>
+</li>
+<li>
+<p><strong>Step 6:</strong> Review every case where the two disagree and fix your rules, then flip the switch. <a href="https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/#:~:text=you%20compare%20runs.-,Our%20lessons,-This%20worked%20because">Amazon's write-up</a> says this taught the team more than offline testing did.</p>
+</li>
+</ul>
+<hr />
+<h5><strong>WORKFLOW #3: EVALS</strong></h5>
+<p><a id="how-to-pick-a-decision-model-and-build-evals-around-it"></a></p>
+<h2><strong>How to pick a decision model and build evals around it</strong></h2>
+<p><a href="https://archive.codenewsletter.ai/2112588257104216294"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/df125695-9793-4a3c-aaa8-2bcee4c74176/CleanShot_2026-11-19_at_3.06.49_PM_2x.jpg?t=1795081039" /></a></p>
+<hr />
+<p>There are now more than a dozen decision models to choose from. The only way to know which one works for you is to test them on your own data.</p>
+<p>AI evals expert Hamel Husain ran that test on six of them, using 98 real conversations from an AI agent. Only three were reliable enough to catch the agent's mistakes.</p>
+<p>His guide shows how to run the <a href="https://hamel.dev/blog/posts/decision-model-evals/">same test yourself:</a></p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> Collect real conversations from your agent and label each one pass or fail. Hamel used 98.</p>
+</li>
+<li>
+<p><strong>Step 2:</strong> Write one pass/fail question for a single type of failure. Hamel's own judge prompt is in the appendix of <a href="https://hamel.dev/blog/posts/decision-model-evals/#:~:text=get%20revenge%20%F0%9F%99%82.-,Appendix%3A%20Evaluation%20prompt,-Perplexity%2C%20Liquid%20d1">his post</a>.</p>
+</li>
+<li>
+<p><strong>Step 3:</strong> Set your minimums before you compare models. Hamel required the judge to catch 80% of real failures and to be right on 80% of its flags.</p>
+</li>
+<li>
+<p><strong>Step 4:</strong> Run two or three decision models on the same conversations. Save each model's scores next to your labels.</p>
+</li>
+<li>
+<p><strong>Step 5:</strong> Paste the prompt under "Tuning the decision threshold" in <a href="https://hamel.dev/blog/posts/decision-model-evals/">his post</a> into your coding agent to find the best cutoff for each model. Drop any model that still misses your minimums.</p>
+</li>
+<li>
+<p><strong>Step 6:</strong> If you plan to treat a score as confidence, run his calibration prompt too. It sits in the same post.</p>
+</li>
+</ul>
+<hr />
+<h5><strong>MORE IDEAS TO TRY</strong></h5>
+<ul>
+<li>
+<p>Run only the end-to-end tests a PR can actually break (<a href="https://archive.codenewsletter.ai/2116237813582582072">link</a>).</p>
+</li>
+<li>
+<p>Stop prompt injections in GitHub issues from reaching your coding agent (<a href="https://archive.codenewsletter.ai/2122591275845112164">link</a>).</p>
+</li>
+<li>
+<p>Write UI tests that don't break when the wording changes (<a href="https://codecept.io/blog/jev-based-testing/">link</a>).</p>
+</li>
+<li>
+<p>Let a cheap model grade your evals and call Opus only when it's unsure (<a href="https://hightouch.com/blog/llm-judges-identity-resolution">link</a>).</p>
+</li>
+<li>
+<p>Match a PR's UI screenshot to the parts of your system it changed (<a href="https://archive.codenewsletter.ai/2111133240136462527">link</a>).</p>
+</li>
+<li>
+<p>Compare three decision models on your own video footage (<a href="https://archive.codenewsletter.ai/2121254759453671918">link</a>).</p>
+</li>
+<li>
+<p>Train your own decision model on 4GB of VRAM (<a href="https://archive.codenewsletter.ai/2107868866361930236">link</a>).</p>
+</li>
+</ul>
+<hr />
+<h5><strong>STARTING POINT</strong></h5>
+<p><strong>How to start today.</strong> Run the PR triage script on one real PR from your repo. Within ten minutes, you'll see how a decision model reads a diff. If you have the afternoon, label a batch of conversations from your own agent and turn your biggest failure type into one pass/fail question. By tonight, you'll know whether a decision model can be trusted with that call.</p>
+<hr />
+<h3><strong>Whenever you're ready to dive deeper</strong></h3>
+<p>If you enjoyed this newsletter, you should definitely check out our IT and cybersecurity newsletters. Subscribe using the links below:</p>
+<ul>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/d2a465f5-6c1f-44f8-8380-5acad96cdaa7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Fthecode-cybersecurity.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter">The Code Cybersecurity</a></p>
+</li>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/c8e380c2-717a-4ce2-8531-bf4e67c35ad7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Ftheitcode.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter">The IT Code</a></p>
+</li>
+</ul>
+<p>We put together 20+ hands-on guides covering coding agents, agentic engineering, and leadership frameworks to help you level up your career. You can <a href="https://codenewsletter.ai/guides">get them here</a>.</p>
+<hr />
+<p><strong>Advertise with us:</strong> Join companies like Google, IBM, and Datadog. Showcase your product to our 350K+ engineers and 150K+ followers on socials. <a href="https://www.passionfroot.me/the-code">Get in touch.</a></p>
+<hr />
+<p>You can also reply directly to this email if you have suggestions, feedback, or questions.</p>
+<p>Until next time — The Code team</p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>
