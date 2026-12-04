@@ -4,6 +4,26 @@
   "sweep": "2025-09-08 → 2026-12-04",
   "entries": [
     {
+      "uid": "93f27ff5936b0f0e5309237b42723ab2a5d5c2cb60513f07a6b18a7d24211455",
+      "id": 1582,
+      "title": "OpenWorker Harness SDK is the open-source base behind DeepLearning.AI's harness course",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Batch",
+          "date": "2026-12-04",
+          "time": "23:02",
+          "headline": "",
+          "href": "newsletters/2026-12-04_newsletter_the_batch.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "DeepLearning.AI's new agent-harness course uses OpenWorker Harness SDK to build a file-organizer agent with tools, guardrails, and preference memory. The SDK is the reusable piece; the course is a guided example. It is worth inspecting as a Hermes reference, especially how it separates tool access from secrets and persists user preferences."
+      ],
+      "links": []
+    },
+    {
       "uid": "f1c8f3db3ba6a6e99e1dace4b8011ff0d04e7900a3ae7c7798b4d7065521e822",
       "id": 1581,
       "title": "Big tech backs post-quantum cryptography and urges early adoption",

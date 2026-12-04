@@ -2,10 +2,21 @@
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-04"
 updated: "2026-12-04"
-sources: "The Economist, The Code, Superhuman AI, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Product Compass, The Batch, Indicator, DeepLearning.AI, Compound With AI, OpenRouter Team, Superhuman AI · Sunday Special"
+sources: "The Batch, The Economist, The Code, Superhuman AI, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Product Compass, Indicator, DeepLearning.AI, Compound With AI, OpenRouter Team, Superhuman AI · Sunday Special"
 ---
 
 # Interesting tidbits
+
+**1582. OpenWorker Harness SDK is the open-source base behind DeepLearning.AI's harness course**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [The Batch · 2026-12-04 23:02 KST](newsletters/2026-12-04_newsletter_the_batch.md)*
+
+DeepLearning.AI's new agent-harness course uses OpenWorker Harness SDK to build a file-organizer agent with tools, guardrails, and preference memory. The SDK is the reusable piece; the course is a guided example. It is worth inspecting as a Hermes reference, especially how it separates tool access from secrets and persists user preferences.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1581. Big tech backs post-quantum cryptography and urges early adoption**
 *🔒 Privacy & local tooling*
