@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>I Don&#x27;t Review the Code. I Review the Artifacts. — The Product Compass</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="I Don&#x27;t Review the Code. I Review the Artifacts. — The Product Compass" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Product Compass</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>I Don&#x27;t Review the Code. I Review the Artifacts.</h1>
+<p class="meta">2026-06-01 · received 2026-06-01 07:50 +0900
+ · <a href="https://open.substack.com/pub/huryn/p/agentic-engineering-for-pms" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>I Don't Review the Code. I Review the Artifacts.</h1>
+<p>Forwarded this email? <a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPWVtYWlsLXN1YnNjcmliZSZyPTZ5NWltayZuZXh0PWh0dHBzJTNBJTJGJTJGd3d3LnByb2R1Y3Rjb21wYXNzLnBtJTJGcCUyRmFnZW50aWMtZW5naW5lZXJpbmctZm9yLXBtcyIsInAiOjE5OTk4ODU2MiwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4MDI2NzkxNywiZXhwIjoyMDk1ODQzOTE3LCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.GWbf_-R7cvPsy0gTafxrV2Ec66y5J7uguMLwQEjNRXM?">Subscribe here</a> for more</p>
+<h1><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=199988562&amp;utm_source=post-email-title&amp;utm_campaign=email-post-title&amp;isFreemail=true&amp;r=6y5imk&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjE5OTk4ODU2MiwiaWF0IjoxNzgwMjY3OTE3LCJleHAiOjE3ODI4NTk5MTcsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.pS31pp4G85t7a1i57EMPIyKROAwQ5PSjJqslCsWAVXM">I Don't Review the Code. I Review the Artifacts.</a></h1>
+<h3>You don't have to code. What you review instead, why it's the PM job now, and the prompt pack for agentic engineering.</h3>
+<p><a href="https://substack.com/@huryn">Paweł Huryn</a></p>
+<p>May 31</p>
+<p>∙</p>
+<p>Preview</p>
+<p><a href="https://substack.com/@huryn"><img alt="" src="https://substackcdn.com/image/fetch/$s_!C2pO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5fcfcfec-32a1-4970-aee1-8a1ab05a76c0_750x750.png" /></a></p>
+<p><a href="https://open.substack.com/pub/huryn/p/agentic-engineering-for-pms?utm_source=email&amp;redirect=app-store&amp;utm_campaign=email-read-in-app">READ IN APP</a></p>
+<p>In the last two weeks I shipped three things to <a href="https://substack.com/redirect/db16d721-4e9b-4a99-aeb4-05593815797d?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">my GitHub</a>: <strong><a href="https://substack.com/redirect/e24dc10e-5072-4bec-bfc4-254310159b6b?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">PM Brain</a></strong>, a second brain for product managers; <strong><a href="https://substack.com/redirect/b32fce07-5c14-4f81-872a-418430c455f8?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Claude Usage for VS Code</a></strong>; and <strong><a href="https://substack.com/redirect/471a9252-7a11-4b48-b32d-01c6714ccec9?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Grok Build</a></strong>, another VS Code extension. In the same two weeks I wrote articles, ran experiments on agents, and taught a cohort of students building with Claude.</p>
+<p><a href="https://substack.com/redirect/18fc723a-6d2f-4033-9c13-2253f044c8bd?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Pawel Huryn: PM Brain, a second brain for product managers; Claude Usage for VS Code; and Grok Build, another VS Code extension" src="https://substackcdn.com/image/fetch/$s_!EglD!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faab757c7-a388-4f0c-bb03-3fc8c3700656_2432x1683.png" /></a></p>
+<p>More than 800 tests and eval checks across the three repos, from unit tests to <a href="https://substack.com/redirect/8b925228-2578-4e39-9cde-dae41cdf7454?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">LLM judges</a>, nearly all green. I’m a PM, not an engineer, and I barely read the code.</p>
+<p>💡 The uncomfortable part for PMs is that this isn’t a future workflow. <strong>It’s the job now,</strong> once the agent builds faster than the team can align.</p>
+<p>And this isn’t just me, or just indie builders shipping side projects. A Google PM described the shift from writing-first to building-first:</p>
+<p><a href="https://substack.com/redirect/82e595bb-f8c9-493b-8fa2-8543d61014b1?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="X avatar for @realmadhuguru" src="https://substackcdn.com/image/fetch/$s_!ZSn7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fprofile_images%2F1487465096242737157%2FAL-7r3o0.jpg" />Madhu Guru@realmadhuguruAt @Google , we are moving from a writing‑first culture to a building‑first one. Writing was a proxy for clear thinking, optimized for scarce eng resources and long dev cycles - you had to get it right before you built. Now, when time to vibe-code prototype ≈ time to write PRD,11:23 PM · Jul 29, 2025 · 642K Views205 Replies · 419 Reposts · 4.82K Likes</a></p>
+<p>It’s not only Google.</p>
+<p><a href="https://substack.com/redirect/1eacf717-4bac-427c-9eb7-36d1bce75954?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Meta PMs now vibe-code prototypes</a> and demo them straight to Zuckerberg, and the company added a prototyping round to its PM interview; LinkedIn replaced its APM program with an <a href="https://substack.com/redirect/5295c6f3-9156-4aad-baf1-4c83bc02acff?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">“Associate Product Builder”</a> role gated on a live AI build. The prototype is becoming the PM’s first deliverable inside large companies, not a side-project trick.</p>
+<p>So what did I review? The artifacts:</p>
+<ul>
+<li>the plan before it ran</li>
+<li>the decisions it encoded</li>
+<li>the strategy the agent reads every turn</li>
+<li>the docs that say what the thing does and why</li>
+</ul>
+<p>💡 A large part of the PM job is moving from writing spec to maintaining the context that steers agents and reviewing the artifacts that tell you what changed. The conversations with users, stakeholders, and teams stay; the build loop changes.</p>
+<p>It’s the same shift whether your surface is a repo, Claude Code, Cowork, or a chat window. Experimenting got cheaper than building agreement, and that reorders the work.</p>
+<p>None of them started with a spec. Each started with a conversation, and what I kept was the artifacts.</p>
+<p><strong>What this post covers:</strong></p>
+<ul>
+<li>What the artifact layer is, and why a PM reviews it instead of the code</li>
+<li>Why building now comes before agreement, not after</li>
+<li>Where your strategy has to live to actually steer the agent</li>
+<li>The boundaries that let you hand an agent real autonomy and walk away</li>
+<li>The AI Shipping Artifact Prompt Pack to download at the end</li>
+</ul>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZhZ2VudGljLWVuZ2luZWVyaW5nLWZvci1wbXMmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNE1ESTJOemt4Tnl3aVpYaHdJam94TnpneU9EVTVPVEUzTENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuVTFfdFZEYW5qYzNpMFhNeDFlZXRqSzVIX054S21fbnZ4OTFGYmFEX2tKQSIsInAiOjE5OTk4ODU2MiwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4MDI2NzkxNywiZXhwIjoyMDk1ODQzOTE3LCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.BunsynE8RZKWL0mVLJeLMKepZVOJxNRMvUpwBIh5dis?&amp;utm_medium=email&amp;utm_source=subscribe-widget&amp;utm_content=199988562">Upgrade to paid</a></p>
+<hr />
+<h2><strong>What I Actually Ship Now</strong></h2>
+<p>The product is the obvious artifact: the extension on the Marketplace, the tool people install. The one that decides whether the next change goes well is less obvious. It’s the <strong>knowledge layer</strong>.</p>
+<p>Not the README or the changelog, every repo has those. The docs that hold the decisions: why this architecture, who it’s for, what we ruled out:</p>
+<ul>
+<li>In PM Brain that’s files like <code>architecture.md</code> and <code>why-this-matters.md</code></li>
+<li>For accredia.io it was more than twenty docs, from <code>database.md</code> and <code>security.md</code> to a <code>fuckups.md</code></li>
+<li>For a multi-agent app I built with my cohort, it was the agent contracts: what each agent takes in, what it returns, which tools it can touch, and how they hand off.</li>
+</ul>
+<p><strong>💡</strong> Same layer whether I’m shipping an extension, a knowledge system, or a system of agents.</p>
+<p>Keeping that layer true is a question of what to automate, and when:</p>
+<ul>
+<li>In claude-usage, git tags are <a href="https://substack.com/redirect/5462b456-ee72-4327-84b3-803c8a78c318?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">generated from the CHANGELOG automatically</a>: the changelog is the source of truth, the tag is a deterministic projection.</li>
+<li>In Grok I keep version bumps manual on purpose, because automating them there hasn’t earned its keep yet.</li>
+</ul>
+<p><strong>📌</strong><strong>For PMs:</strong> Automate the friction that’s real and recurring, not the friction you imagine you’ll have.</p>
+<p>Seven things shipping this way taught me.</p>
+<hr />
+<h2><strong>Lesson 1: Review Artifacts, Not Code</strong></h2>
+<p>The question I get from PMs is “do I have to learn to code?” I don’t, and I don’t review the code, beyond the odd snippet.</p>
+<p><strong>💡</strong> The code is the agent’s, the way code in any company is the engineers’, not the CEO’s. The CEO is still accountable for what ships, but doesn’t earn that accountability by sitting in the editor. What I review is the artifact layer above it.</p>
+<p>That layer isn’t a side effect of the build. It’s a deliberate, human-and-agent-readable summary of the solution, so neither of us has to reverse-engineer the product from the source. It often duplicates what the code already says, and that’s the point: it’s far easier to consume.</p>
+<p>It’s also what I check the code against. When I care whether the implementation matches the intent, whether the security model holds, whether performance is where it should be, I read the artifact, not the diff.</p>
+<p>So when work comes back, I <strong>don’t read changes in the code</strong>. I read changes in the artifacts. I review across three modes, escalating only as far as the decision needs:</p>
+<p><a href="https://substack.com/redirect/551dc6ae-157f-451f-9331-d07dd0b642e5?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Review Artifacts, Not Code; Agentic Engineering" src="https://substackcdn.com/image/fetch/$s_!Frz6!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d5042bd-42f8-4f8b-8f30-1e10e5264572_1000x667.png" /></a></p>
+<p>Cheapest mode first. A durable artifact is the receipt: it survives the context window, and it survives me. Only commit one when the alternative is losing the thread.</p>
+<p>Here’s one from a build. I opened the session with a document, not a ticket: <em>“See the research in plan-mode.md. Can we really implement that logic reliably on our side?”</em></p>
+<p>The agent didn’t start writing code. It read the doc, ran a quick probe to test the doc’s core assumption against the real tool, and reported what it found. I signed off on the approach from that exchange, not from a single line of the implementation.</p>
+<p><strong>📌 For PMs:</strong> the unit of review changed. You're not approving lines of code. You're approving a description of what changed, why, and whether it should ship. If your artifacts can't answer that, no amount of code-reading will.</p>
+<p>And this matters more on a team, not less: your teammates don’t carry your context in their heads, so the artifact layer is how a decision or a hard-won finding survives past the person who made it.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZhZ2VudGljLWVuZ2luZWVyaW5nLWZvci1wbXMmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNE1ESTJOemt4Tnl3aVpYaHdJam94TnpneU9EVTVPVEUzTENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuVTFfdFZEYW5qYzNpMFhNeDFlZXRqSzVIX054S21fbnZ4OTFGYmFEX2tKQSIsInAiOjE5OTk4ODU2MiwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4MDI2NzkxNywiZXhwIjoyMDk1ODQzOTE3LCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.BunsynE8RZKWL0mVLJeLMKepZVOJxNRMvUpwBIh5dis?&amp;utm_medium=email&amp;utm_source=subscribe-widget&amp;utm_content=199988562">Upgrade to paid</a></p>
+<hr />
+<h2><strong>Lesson 2: Build Before Building Agreement</strong></h2>
+<p>The old motion was: write the PRD, get everyone to agree, then build. That order made sense when building was the expensive part. You spent weeks of engineering, so you spent days up front making sure it was the right thing.</p>
+<p><strong>💡 Building isn’t the bottleneck</strong>anymore. The first working version is often cheaper than the meeting about it, an afternoon instead of a sprint. So the order flips: you build the thing, then align around what you can see instead of arguing about what you imagine. Experimenting got <strong>cheaper than building agreement.</strong></p>
+<p>That’s why I shipped two major releases in a day, and why none of these projects started with a spec. Two-week iterations start to feel dead in this mode. Not because planning is useless, but because the unit of learning changed: when a working version costs an afternoon, a sprint is too slow to be the main loop. You ship, watch, revise, and ship again before the old process would have turned the debate into tickets.</p>
+<p>💡 A <strong>document can’t compete</strong><strong>with that</strong>, because it forces everyone in the room to build a different <strong>product in their head</strong>. One imagines the happy path, one the edge cases, one the UI, one the roadmap impact. Then the <strong>meeting pretends</strong> those are the same thing. They aren’t.</p>
+<p>A prototype, even a rough one, collapses the ambiguity: the team sees what the customer clicks, where they hesitate, what they ignore, what they ask for next. Highly regulated industries aside, agreement around an untested doc is low-value at best: the idea changes the moment it touches reality. At worst it's harmful, because the team gets attached to a product that only existed in language.</p>
+<p><strong>📌 For PMs:</strong> stop spending your most expensive currency, alignment, on ideas nobody has seen. <strong>Build first</strong>, then bring to the meeting:</p>
+<ul>
+<li>the screen recording</li>
+<li>the failed path</li>
+<li>the confusing label</li>
+<li>what people actually did</li>
+</ul>
+<p>Alignment gets easier when the room is <strong>looking at</strong><strong>evidence or something you can inspect</strong> instead of trying to imagine the same future.</p>
+<hr />
+<h2><strong>Lesson 3: Put Strategy Where the Agent Works</strong></h2>
+<p>I still write the strategy down:</p>
+<ul>
+<li>who it’s for</li>
+<li>what changes for them</li>
+<li>what I won’t build</li>
+<li>the trade-offs I’ll accept</li>
+<li>what would make the work a failure</li>
+</ul>
+<p>What changed is where it lives and what it’s for. It doesn’t sit in a folder someone might open before a kickoff. It lives in the repo, a <code>strategy.md</code> the agent reads every time it acts.</p>
+<p>💡 Leading with strategy matters because the <strong>agent isn’t a tool</strong> waiting for instructions. It’s a <strong>partner</strong> making hundreds of small product decisions while it builds.</p>
+<p>If the strategy isn’t in its context, those decisions get made from whatever’s nearby: the last prompt, the surrounding code, a guessed convention, the model’s own confidence.</p>
+<p>The repo becomes the product’s memory, too:</p>
+<ul>
+<li>experiments</li>
+<li>decisions</li>
+<li>evals</li>
+<li>screenshots</li>
+<li>release notes</li>
+<li>the constraints I hit</li>
+</ul>
+<p>They accumulate there anyway. My job is to keep that context clear enough that the agent can use it. (The one thing I stopped writing is the spec, the user stories and acceptance criteria that told engineering exactly what to build. That part is cheap now; it falls out of the conversation.)</p>
+<p>Your strategy is only doing work if it changes what the agent does next.</p>
+<p><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=199988562&amp;utm_source=substack&amp;utm_medium=email&amp;utm_content=share&amp;utm_campaign=email-share&amp;action=share&amp;triggerShare=true&amp;isFreemail=true&amp;r=6y5imk&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjE5OTk4ODU2MiwiaWF0IjoxNzgwMjY3OTE3LCJleHAiOjE3ODI4NTk5MTcsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.pS31pp4G85t7a1i57EMPIyKROAwQ5PSjJqslCsWAVXM">Share</a></p>
+<hr />
+<p><a id="lesson-4-cross-examine-confident-answers"></a></p>
+<h2><strong>Lesson 4: Cross-Examine Confident Answers</strong></h2>
+<p>I asked Claude to bump the version and publish. It was confident: <em>“Just run the publish command. CLAUDE.md says the publisher’s already authenticated.”</em> I almost did it. Then I asked: <em>“Are you sure? I’ve been publishing by hand through the Marketplace website.”</em></p>
+<p>The confidence collapsed. That claim was from a past session I’d never verified, and the setup it promised had never happened. The command would have failed at the first step.</p>
+<p>That one was harmless. A command fails in front of you, you fix it in a minute. The claims that bite are the confident ones you act on instead of run, where the failure is silent and lands downstream. Pushback is how you catch those before they cost you. The moment you ask <em>“are you sure?”</em> carries more weight than the next instruction you give.</p>
+<p>But you can’t interrogate everything, or you become the bottleneck you were trying to remove. So I triage. I cross-examine the confident answers that are expensive to be wrong about:</p>
+<ul>
+<li>irreversible changes</li>
+<li>anything touching auth, billing, security, or the data model</li>
+<li>anything that becomes context future work depends on</li>
+<li>any claim that sounds too clean</li>
+</ul>
+<p><strong>💡</strong>The rest I let ride. Skepticism is a budget. Spend it where being wrong costs the most.</p>
+<p>The strongest version of pushback isn’t you, though. Your <strong>attention doesn’t scale</strong>. A <strong>second model</strong> gives you more review surface without funneling every hard question back through your head.</p>
+<p>When I had the extension audited for bugs, the agent built a confident, elaborate theory and walked straight past a one-line bug in the same function: a failure was being reported as a success. Trust that, and it keeps building on a false "it worked": wrong analysis, maybe a destructive next step. Codex caught the one-liner Claude had talked itself past.</p>
+<p>A second copy of the same model shares its blind spots. A <strong>different model, trained differently, fails differently</strong>. Self-review feels like diligence. Cross-review is. (I wrote up <a href="https://substack.com/redirect/5c7967a6-d5e6-463b-a837-ec5a66744a1b?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">how I wire Codex alongside Claude</a> separately. You can <a href="https://substack.com/redirect/ae752b03-b21c-4ab1-b9c4-e15459e31b49?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">watch one play out in public</a>: the cross-check narrowed a contributor’s over-broad fix to a single bad value, and he confirmed it.)</p>
+<p><strong>📌 For PMs:</strong> the cheapest quality gain in agentic engineering is pushing back where it counts, then routing the answer past a second, different model.</p>
+<hr />
+<p><a id="lesson-5-make-failures-teach-the-system"></a></p>
+<h2><strong>Lesson 5: Make Failures Teach the System</strong></h2>
+<p>The best artifacts in my projects usually began as failures I didn’t want to debug twice.</p>
+<p>The loop is the same every time: a failure surfaces, I find the smallest thing that would have caught it, a test, an eval, or a line of policy, and I make it permanent so the system can’t forget it.</p>
+<p>The most load-bearing line in my CLAUDE.md is four words: <em>“Don’t introduce abstractions speculatively.”</em> It earned its place after an earlier project drowned in structure it didn’t need. A line copied off social media is a guess about a problem you might have; a line written after the third time something went wrong is policy. accredia.io keeps a <code>fuckups.md</code> in its docs; that’s where its rules come from.</p>
+<p>Tests are the same idea in a different file. Early on, the model offered a 27-test suite and I took it, but the next bug I hit wasn’t in any of the 27, it was a sequencing problem they tested around. So now, when a real bug shows up, I ask: <em>“What’s the smallest test that would have caught this?”</em> and add that one.</p>
+<p>The claude-usage <a href="https://substack.com/redirect/5148c694-0130-440f-b30e-ee719e965d19?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">triage routine</a> mechanizes it: on every fix it adds the test, then reverts the fix to confirm the test fails without it. A green suite proves the past; manual smoke probes the future.</p>
+<p><a href="https://substack.com/redirect/c9a675e6-ab87-4d74-bd40-52576a814c99?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Agentic Engineering: Make Failures Teach the System" src="https://substackcdn.com/image/fetch/$s_!qdy1!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b5ac837-b535-48d6-852b-d49a079a29f3_1024x1280.png" /></a></p>
+<p>Evals are the same instinct for AI that’s in the product: read the traces, name what’s failing, then turn each failure into a test, an LLM judge, or a new line in CLAUDE.md. PM Brain’s <a href="https://substack.com/redirect/14f46885-2255-4284-8b4a-edf89402b006?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">judges</a> are each named after a real failure (<code>decision_quality</code>, <code>evidence_hierarchy_respected</code>), never from a spec up front. (I go deeper in <a href="https://substack.com/redirect/b549f902-81ed-4f52-8362-88471774683e?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">evaluating AI products through error analysis</a>.)</p>
+<p><strong>📌 For PMs:</strong> the AI writes the code, the tests, the eval harness. You decide which failure is worth learning from, and you make the lesson stick. That judgment is the part you can’t delegate.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZhZ2VudGljLWVuZ2luZWVyaW5nLWZvci1wbXMmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNE1ESTJOemt4Tnl3aVpYaHdJam94TnpneU9EVTVPVEUzTENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuVTFfdFZEYW5qYzNpMFhNeDFlZXRqSzVIX054S21fbnZ4OTFGYmFEX2tKQSIsInAiOjE5OTk4ODU2MiwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4MDI2NzkxNywiZXhwIjoyMDk1ODQzOTE3LCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.BunsynE8RZKWL0mVLJeLMKepZVOJxNRMvUpwBIh5dis?&amp;utm_medium=email&amp;utm_source=subscribe-widget&amp;utm_content=199988562">Upgrade to paid</a></p>
+<hr />
+<p><a id="lesson-6-point-every-agent-at-one-source-of-truth"></a></p>
+<h2><strong>Lesson 6: Point Every Agent at One Source of Truth</strong></h2>
+<p>I had three coding agents open during this build: Claude Code in the terminal, a Grok tab in VS Code, and Codex through a separate skill. Same repo, same files, three independent conversations. Without a shared source of truth, they’d have proposed three different architectures, and I’d have spent the build arbitrating instead of building.</p>
+<p>So I keep one master doc: CLAUDE.md, with the project, the conventions, and the decisions already made. The other agents don’t read it by default, so each gets a tiny <code>AGENTS.md</code> whose only job is to point them at it. It duplicates nothing; it just redirects.</p>
+<p>In claude-usage I flipped the direction: there <code>AGENTS.md</code> holds the guidance and <code>CLAUDE.md</code> is one line, <code>@AGENTS.md</code>, that imports it. Either way works. One source, everything points at it.</p>
+<p><a href="https://substack.com/redirect/46c63639-d9ad-4909-ab29-b9f15bb0c568?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Agentic Engineering: Point Every Agent at One Source of Truth" src="https://substackcdn.com/image/fetch/$s_!3HG4!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda0f7e07-5268-404c-9149-6497e65d85cf_1687x703.png" /></a></p>
+<p>It isn’t only CLAUDE.md, either. The source of truth is the whole working-context layer, the docs, rules, skills, and hooks each agent can reach, and I keep that synced too. Each agent can have its own entrypoint; it shouldn’t have its own reality. (Full setup in <a href="https://substack.com/redirect/5c7967a6-d5e6-463b-a837-ec5a66744a1b?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Codex Setup for PMs</a>.)</p>
+<p><strong>📌 For PMs:</strong> this is closer to running a small engineering team than “AI pair programming.” Each agent has a different bias, and you don’t manage that with three sets of instructions. You manage it with one source of truth and a pointer at it. The skill is integration, not prompting.</p>
+<hr />
+<h2><strong>Lesson 7: Grant Autonomy, Enforce Boundaries</strong></h2>
+<p>Early on, I babysat every run. I watched the model think, approved each step, sat at the screen the whole time. That doesn’t scale across the number of things I’m trying to ship.</p>
+<p>The shift was setting a goal, giving the agent room to pursue it, and walking away. The clearest example runs every week without me. The goal: go through every open pull request and feature request on claude-usage, merge the clear bug-fixes, mark the duplicates, push out-of-scope features to a Discussion, and report back only what couldn’t be resolved. It runs <a href="https://substack.com/redirect/627a1b99-7240-41f2-bc26-31fec56113a1?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">headless, on a schedule</a>. I read the summary later, often from my phone.</p>
+<p>Autonomy that wide only works with two kinds of limit, and the difference is the whole game:</p>
+<p><strong>Steering prompts</strong> are soft: a one-line reminder, or a repeatable procedure like the gate rules in my content system. Either way, under pressure the model can talk itself out of one.</p>
+<p><strong>Hard boundaries</strong> are enforced where the model gets no vote. In the triage routine:</p>
+<ul>
+<li>nothing closes unless the second model writes a sign-off file with an exact approval phrase</li>
+<li>it won’t auto-merge anything touching auth, secrets, or more than 200 lines</li>
+<li>it never pushes to main</li>
+</ul>
+<p>Those aren’t requests. They’re mechanical gates.</p>
+<p>The strongest version of a hard boundary is the tool surface itself. In the Grok extension, plan mode isn’t a polite <em>“please don’t edit files yet.”</em> The extension gates the actual file-write and terminal calls, so while a plan is pending the model physically cannot touch the disk.</p>
+<p>Same idea as a Claude Code hook or a tool allowlist: if a limit has to hold, it lives in code, not in a sentence the model can reinterpret. PM Brain enforces a different limit the same way: a <a href="https://substack.com/redirect/bc3ad5ea-80c9-4473-889d-7567dc1ca6ba?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">hook</a> fires after every file write and blocks the agent from saving a brain file with an untagged claim. No clean save, no write.</p>
+<p>The same logic runs at the shipping boundary. On claude-usage, no pull request merges to main on a red test suite. I didn’t know how to wire that up, so I asked Claude to set the branch protection for me. The agent can be confident and a contributor can be in a hurry; the merge button stays disabled until the tests pass.</p>
+<p><a href="https://substack.com/redirect/bc8991f6-8997-4977-82db-d0f28517f343?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Agentic Engineering: Grant Autonomy, Enforce Boundaries" src="https://substackcdn.com/image/fetch/$s_!QhqO!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa6aec38-b4da-410a-b40d-c41b096d1452_2246x1296.png" /></a></p>
+<p>PM Brain’s <code>/review</code> edits knowledge files on its own, but it’s hard-stopped from changing a decision’s status; that judgment is mine. Wide lane, real walls.</p>
+<p><strong>📌 For PMs:</strong> this is the steering-versus-guardrails split from <a href="https://substack.com/redirect/6bcaaf6d-ab7d-47c7-8fe1-abc7df38bbf6?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">intent engineering</a>, made concrete. Sort your limits into preferences and non-negotiables. Preferences go in the prompt. Non-negotiables go in hooks, tool permissions, and mechanical gates. Then go do something else.</p>
+<hr />
+<h2><strong>What Still Needs Human Judgment</strong></h2>
+<p>Here’s what the system still can’t decide for me.</p>
+<ul>
+<li><strong>Models over-rate their own findings.</strong> In that audit, the agent tagged three findings “high severity.” Checked against the actual code, all three were medium or low. The model is good at producing candidates. Deciding what’s actually serious is still mine.</li>
+<li><strong>A second model helps; it isn’t magic.</strong> Two models from the same family share blind spots. Claude and GPT diverge enough to be worth pairing, but neither makes the load-bearing check stop being yours.</li>
+<li><strong>Taste regressions still need eyes.</strong> No agent caught the copy button overlapping the header buttons. I did, on a manual pass. Design judgment isn’t in the test suite.</li>
+<li><strong>The workaround becomes part of what you ship.</strong> Grok’s CLI returned unreliable tool results, so every session in the extension opens with a hidden primer: <em>“Do not trust the tool result.”</em> That scar tissue is product judgment too.</li>
+</ul>
+<hr />
+<h2><strong>So What Do PMs Ship Now?</strong></h2>
+<p>Across all of it, the extension, the knowledge system, the premium section behind this newsletter, the pattern held.</p>
+<p>None of it shipped because I wrote a better spec, and none of it shipped because I read the code. It shipped because the conversation was good, and because I kept the <strong>few artifacts that turned out to be load-bearing</strong>: the strategy, the decisions, the constraints, the CLAUDE.md the agent actually reads.</p>
+<p>PM Brain made it obvious. The brain it scaffolds is 44 markdown files around a single CLAUDE.md, and that structure emerged from use, not from a document I wrote first.</p>
+<p><strong>📌 For PMs:</strong> If you’re about to ship something with AI, stop asking whether you need to read the code. Ask instead: which artifacts would let you, and the agent, understand what changed, why, and whether it should ship? Build those. Keep them true. That’s the job now, and that’s the artifact you actually shipped.</p>
+<hr />
+<h2><strong>The AI Shipping Artifact Checklist</strong></h2>
+<p>If the artifact layer is what you actually ship, here’s the starting set. Organized by purpose, not by stack, because the project changes but the knowledge-layer needs don’t. Steal the list; name the files whatever fits your repo.</p>
+<p><a href="https://substack.com/redirect/a831f924-1b1b-42a8-90e6-cf545cbff6b9?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="The AI Shipping Artifact Checklist, Agentic Engineering" src="https://substackcdn.com/image/fetch/$s_!XMFa!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68dcd76a-5c48-4ee1-b06f-7ecf53cc1be1_1086x1448.png" /></a></p>
+<p>None of these is a spec. Each is a place the decisions live, so you and the agents can read them instead of reverse-engineering the code. You don't have to hand-write them, either.</p>
+<hr />
+<h2><strong>The AI Shipping Artifact Prompt Pack</strong></h2>
+<p><a href="https://substack.com/redirect/e84d0d98-1d6a-440b-aea8-2b7a6dd6ff51?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="The AI Shipping Artifact Prompt Pack; Agentic Angineering" src="https://substackcdn.com/image/fetch/$s_!1tIf!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad22f91e-7cb6-47be-9d27-9ee90feedfbf_1122x1402.png" /></a></p>
+<p>One download, two kinds of thing, both built around the artifact layer above:</p>
+<ul>
+<li><strong>The artifact prompts:</strong> seventeen of them, one per kind of file and risk, from strategy to workflow maps to cross-model review. Point an agent at your repo, run a prompt, review the doc it writes. They generate the layer; they aren’t the layer.</li>
+<li><strong>The audit commands:</strong> a static security audit and a performance twin, for code you didn’t write. The security one, <code>/security-audit-static</code>, traces untrusted input to the places it could do real damage, then refutes its own findings before reporting. I pointed it at <a href="https://substack.com/redirect/4a8bbc94-4a4d-4ce1-9b4c-98931299f003?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Langfuse</a>, a leading LLM engineering platform, and it surfaced a real weakness in how provider connections were fetched. The hardening fix merged, 964 lines added, 334 removed.</li>
+</ul>
+<p>Some of the 20+ issues I’ve since responsibly disclosed to public-repo security teams (Langfuse at the top):</p>
+<p><a href="https://substack.com/redirect/5bc5c791-fbc2-4a58-8d22-8bdc265e3827?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="/security-audit-static, responsible disclosure, agentic engineering" src="https://substackcdn.com/image/fetch/$s_!NGRB!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1244ab55-c94d-4bca-91d7-b9ac5688f954_2069x1111.png" /></a></p>
+<p>Treat the pack as a menu. Reach for the prompt that matches the risk in front of you. It complements engineering review; it doesn't replace security, infra, or code-owner sign-off where those are required.</p>
+<p>Get the pack below: 👇...</p>
+<h2>Keep reading with a 7-day free trial</h2>
+<p>Subscribe to The Product Compass to keep reading this post and get 7 days of free access to the full post archives.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZhZ2VudGljLWVuZ2luZWVyaW5nLWZvci1wbXMmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNE1ESTJOemt4Tnl3aVpYaHdJam94TnpneU9EVTVPVEUzTENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuVTFfdFZEYW5qYzNpMFhNeDFlZXRqSzVIX054S21fbnZ4OTFGYmFEX2tKQSIsInAiOjE5OTk4ODU2MiwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4MDI2NzkxNywiZXhwIjoyMDk1ODQzOTE3LCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.BunsynE8RZKWL0mVLJeLMKepZVOJxNRMvUpwBIh5dis?simple=true&amp;utm_source=paywall&amp;utm_medium=email&amp;utm_content=199988562&amp;next=https://www.productcompass.pm/p/agentic-engineering-for-pms&amp;coupon=34546817">Start trial</a></p>
+<h3>A subscription gets you:</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>𝗔𝗰𝗰𝗲𝘀𝘀 𝗲𝘃𝗲𝗿𝘆 𝗶𝘀𝘀𝘂𝗲 → 200+ actionable AI PM strategies and advice. Full archive.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>𝗝𝗼𝗶𝗻 𝗽𝗿𝗶𝘃𝗮𝘁𝗲 𝗦𝗹𝗮𝗰𝗸 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 → A 1,850+ AI PM community to grow together.</td>
+</tr>
+<tr>
+<td></td>
+<td>𝗕𝗼𝗼𝘀𝘁 𝘆𝗼𝘂𝗿 𝗣𝗠 𝗰𝗮𝗿𝗲𝗲𝗿 → Enroll in the AI PM Learning Program ($700 value) and 4 video courses ($546 value).</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=199988562&amp;utm_source=substack&amp;isFreemail=true&amp;submitLike=true&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjE5OTk4ODU2MiwicmVhY3Rpb24iOiLinaQiLCJpYXQiOjE3ODAyNjc5MTcsImV4cCI6MTc4Mjg1OTkxNywiaXNzIjoicHViLTk0MzE1NyIsInN1YiI6InJlYWN0aW9uIn0.18TRdISiKyRaaNh3cai4vYyow6wYO9gBbQCNly5YRUI&amp;utm_medium=email&amp;utm_campaign=email-reaction&amp;r=6y5imk">Like</a></p>
+<p><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=199988562&amp;utm_source=substack&amp;utm_medium=email&amp;isFreemail=true&amp;comments=true&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjE5OTk4ODU2MiwiaWF0IjoxNzgwMjY3OTE3LCJleHAiOjE3ODI4NTk5MTcsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.pS31pp4G85t7a1i57EMPIyKROAwQ5PSjJqslCsWAVXM&amp;r=6y5imk&amp;utm_campaign=email-half-magic-comments&amp;action=post-comment&amp;utm_source=substack&amp;utm_medium=email">Comment</a></p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9vcGVuLnN1YnN0YWNrLmNvbS9wdWIvaHVyeW4vcC9hZ2VudGljLWVuZ2luZWVyaW5nLWZvci1wbXM_dXRtX3NvdXJjZT1zdWJzdGFjayZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1lbWFpbC1yZXN0YWNrLWNvbW1lbnQmYWN0aW9uPXJlc3RhY2stY29tbWVudCZyPTZ5NWltayZ0b2tlbj1leUoxYzJWeVgybGtJam8wTWpBeE5qRTBNakFzSW5CdmMzUmZhV1FpT2pFNU9UazRPRFUyTWl3aWFXRjBJam94Tnpnd01qWTNPVEUzTENKbGVIQWlPakUzT0RJNE5UazVNVGNzSW1semN5STZJbkIxWWkwNU5ETXhOVGNpTENKemRXSWlPaUp3YjNOMExYSmxZV04wYVc5dUluMC5wUzMxcHA0Rzg1dDdhMWk1N0VNUEl5S1JPQXdRNVBTakpxc2xDc1dBVlhNIiwicCI6MTk5OTg4NTYyLCJzIjo5NDMxNTcsImYiOnRydWUsInUiOjQyMDE2MTQyMCwiaWF0IjoxNzgwMjY3OTE3LCJleHAiOjIwOTU4NDM5MTcsImlzcyI6InB1Yi0wIiwic3ViIjoibGluay1yZWRpcmVjdCJ9.5vwo9QTj8kXdcU3fYk1PyNr2LMytAQhVNd4A8Qg2Oy4?&amp;utm_source=substack&amp;utm_medium=email">Restack</a></p>
+<p>© 2026 Paweł Huryn
+HURYN Sp. z o.o., Hoża 29, 00-521 Warsaw, Poland
+Tax ID (NIP): PL7011027727 | National Court Register (KRS): 0000893173
+<a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0luQnZjM1JmYVdRaU9qRTVPVGs0T0RVMk1pd2lhV0YwSWpveE56Z3dNalkzT1RFM0xDSmxlSEFpT2pFNE1URTRNRE01TVRjc0ltbHpjeUk2SW5CMVlpMDVORE14TlRjaUxDSnpkV0lpT2lKa2FYTmhZbXhsWDJWdFlXbHNJbjAuSUtLeWxJcTNRb2tPN2NuUngwNEhHMDMyelVjcVd5MG9jeFpnY0xHaDJ2TSIsInAiOjE5OTk4ODU2MiwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4MDI2NzkxNywiZXhwIjoyMDk1ODQzOTE3LCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.lsyDLKuUxKvBlpeiMuzmoM85mQj9FZJxMiAkT3P5VwI?">Unsubscribe</a></p>
+<p><a href="https://substack.com/redirect/6a790f63-4fcb-42ad-ae42-4c62f72c2b91?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Get the app" src="https://substackcdn.com/image/fetch/$s_!IzGP!,w_262,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Femail%2Fgeneric-app-button%402x.png" /></a><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9zdWJzdGFjay5jb20vc2lnbnVwP3V0bV9zb3VyY2U9c3Vic3RhY2smdXRtX21lZGl1bT1lbWFpbCZ1dG1fY29udGVudD1mb290ZXImdXRtX2NhbXBhaWduPWF1dG9maWxsZWQtZm9vdGVyJmZyZWVTaWdudXBFbWFpbD1wcm9kdWN0Y29tcGFzc0BnYXJyaWdhaS5jb20mcj02eTVpbWsiLCJwIjoxOTk5ODg1NjIsInMiOjk0MzE1NywiZiI6dHJ1ZSwidSI6NDIwMTYxNDIwLCJpYXQiOjE3ODAyNjc5MTcsImV4cCI6MjA5NTg0MzkxNywiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.BVH9J9iJMWUa3yIovPha6SmRjMpaljIkt-Is6-M2uT8?"><img alt="Start writing" src="https://substackcdn.com/image/fetch/$s_!LkrL!,w_270,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Femail%2Fpublish-button%402x.png" /></a></p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>

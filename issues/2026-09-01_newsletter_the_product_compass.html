@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>Product Engineering for PMs, Part 1: Build a SaaS App Without Coding — The Product Compass</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="Product Engineering for PMs, Part 1: Build a SaaS App Without Coding — The Product Compass" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Product Compass</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>Product Engineering for PMs, Part 1: Build a SaaS App Without Coding</h1>
+<p class="meta">2026-09-01 · received 2026-09-01 00:35 +0900
+ · <a href="https://open.substack.com/pub/huryn/p/product-engineering-for-pms" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>Product Engineering for PMs, Part 1: Build a SaaS App Without Coding</h1>
+<p>Forwarded this email? <a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPWVtYWlsLXN1YnNjcmliZSZyPTZ5NWltayZuZXh0PWh0dHBzJTNBJTJGJTJGd3d3LnByb2R1Y3Rjb21wYXNzLnBtJTJGcCUyRnByb2R1Y3QtZW5naW5lZXJpbmctZm9yLXBtcyIsInAiOjIxMzEwMzY5OSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4ODE5MDYyMywiZXhwIjoyMTAzNzY2NjIzLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.YKzPzQFdI9Pkwn0Hgpg9n-KFp26X7b7Mf9HL0rk_WDo?">Subscribe here</a> for more</p>
+<h1><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=213103699&amp;utm_source=post-email-title&amp;utm_campaign=email-post-title&amp;isFreemail=true&amp;r=6y5imk&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIxMzEwMzY5OSwiaWF0IjoxNzg4MTkwNjIzLCJleHAiOjE3OTA3ODI2MjMsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.GI3eI7tSx5qvJGQh_E8DXiM2Utwm_5SI6gJGoatHPWM">Product Engineering for PMs, Part 1: Build a SaaS App Without Coding</a></h1>
+<h3>Design, build, secure, and deploy a real multi-tenant SaaS app in 3-4 hours: Claude Code, Clerk, Supabase. No coding. All prompts included.</h3>
+<p><a href="https://substack.com/@huryn">Paweł Huryn</a></p>
+<p>Aug 31</p>
+<p>∙</p>
+<p>Preview</p>
+<p><a href="https://substack.com/@huryn"><img alt="" src="https://substackcdn.com/image/fetch/$s_!C2pO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5fcfcfec-32a1-4970-aee1-8a1ab05a76c0_750x750.png" /></a></p>
+<p><a href="https://open.substack.com/pub/huryn/p/product-engineering-for-pms?utm_source=email&amp;redirect=app-store-no-desktop&amp;inbox=true&amp;utm_campaign=email-read-in-app">READ IN APP</a></p>
+<p>Take a look at this leaked Gartner report:</p>
+<p><a href="https://substack.com/redirect/4c35a3e8-90fc-4831-a42f-a32e245607fa?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Gartner roles merging and collapsing, product engineers" src="https://substackcdn.com/image/fetch/$s_!EFin!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc3d6580-d5b1-4fe5-a01a-61c37e07e90e_1200x678.png" /></a></p>
+<p>Source: <a href="https://substack.com/redirect/d8396f25-b383-41f4-925c-ed1f46df56c5?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">@housecor</a></p>
+<p><strong>The roles are merging</strong>whether or not you can already feel that in your organization<strong>.</strong> While product discovery remains the core of our job, as a PM you should develop a basic understanding of <strong>engineering with AI.</strong></p>
+<p><strong>Good news: you don’t have to code.</strong></p>
+<p>My recent project, Grok Build for VS Code and <a href="https://substack.com/redirect/d913ed8b-b4e8-4a5d-88d8-7fd50edc94be?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">afkpilot.com/desktop</a>, has been installed by <strong>105K+ people</strong>. 37K MAU. 5,094 unit tests. ~177K lines of code - I’ve reviewed none.</p>
+<p><a href="https://substack.com/redirect/e5f43681-b38a-42d9-bebf-a7daf4ea6924?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Grok Build for VS Code - Open VSX stats" src="https://substackcdn.com/image/fetch/$s_!tPRd!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52b440cf-26be-40e2-a789-281918fd9068_1020x343.png" /></a></p>
+<p>Source: <a href="https://substack.com/redirect/8cf329d2-4da3-4e31-8282-e1a1ce38f859?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Open VSX Repository</a></p>
+<p><a href="https://substack.com/redirect/5963c420-5d92-4f96-9155-c78b003eb6b0?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Grok Build for VS Code - VS Code marketplace stats" src="https://substackcdn.com/image/fetch/$s_!PHfh!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18a34275-624b-4d43-9544-40f6667eed28_1037x438.png" /></a></p>
+<p>Source: <a href="https://substack.com/redirect/0c0aa942-f004-45ac-be23-d93b5a36efd0?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">VS Code</a> marketplace</p>
+<p>Many ask me how I can trust the agents.</p>
+<p>If you think about the<strong>5,094 tests, this number is crazy</strong>. Many of them impersonate users and drive the browser sessions end-to-end. No team I worked with would be able to implement that in the 3 months it took AI. This <strong>transforms the quality</strong> of what we can build without coding.</p>
+<p>A critical part of the workflow is also <strong>documenting the intent</strong>, so that agents have something to design tests and inspect the codebase against.</p>
+<p>In this series, I explain the how <strong>step-by-step</strong>, with <strong>templates, prompts,</strong>and all the<strong>hacks</strong> I’ve learned. By the end you will know how to <strong>discover, design, build &amp; secure, launch &amp; monetize, analyze, and monitor</strong> a commercial product. A real side hustle or for your portfolio.</p>
+<p>Without ever looking at the code.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZwcm9kdWN0LWVuZ2luZWVyaW5nLWZvci1wbXMmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNE9ERTVNRFl5TXl3aVpYaHdJam94Tnprd056Z3lOakl6TENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuTGotX29ybGpqMTNNelRVWFY0UXZDM1hOcVVoVU53aUxkMlZ6c0NSYzluVSIsInAiOjIxMzEwMzY5OSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4ODE5MDYyMywiZXhwIjoyMTAzNzY2NjIzLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.3ApU_fR3uX7N1qA0r4nbS7z3RozfxW-OSwRz4cdLQTo?&amp;utm_medium=email&amp;utm_source=subscribe-widget&amp;utm_content=213103699">Upgrade to paid</a></p>
+<p><em>Side note: As some have asked, hooked users are already paying to use the remote client ($1,920 ARR). The first step was proving the value and the word-of-mouth. I will focus on monetization after launching </em><em>managed</em><em><strong>hosting</strong> — tomorrow.</em></p>
+<hr />
+<p>In this issue:</p>
+<ol>
+<li>Case Study Context: AskOne, Slido Alternative
+<a id="2-claude-solution-template-for-non-coders"></a></li>
+<li>Claude Solution Template for Non-Coders</li>
+<li>Step 1: Design your App</li>
+<li>Step 2: Build a Static Website</li>
+<li>Step 3: Setup Clerk &amp; Supabase
+<a id="6-step-4-sign-up-with-google-see-your-data"></a></li>
+<li>Step 4: Sign Up with Google, See Your Data</li>
+<li>🔒 Step 5: Configure Billing and Plans, See a Purchase</li>
+<li>🔒 Step 6: Add Test Accounts and Browser Automation</li>
+<li>🔒 Step 7: Publish it, Simplified</li>
+<li>🔒 The Template to Download</li>
+<li>🔒 Conclusion</li>
+</ol>
+<p>You can choose <strong>any web product</strong>. The <strong>steps are universal</strong>. This part will take you 3-4 hours. Most of that is waiting for AI, so you can drive it remotely from your phone.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZwcm9kdWN0LWVuZ2luZWVyaW5nLWZvci1wbXMmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNE9ERTVNRFl5TXl3aVpYaHdJam94Tnprd056Z3lOakl6TENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuTGotX29ybGpqMTNNelRVWFY0UXZDM1hOcVVoVU53aUxkMlZ6c0NSYzluVSIsInAiOjIxMzEwMzY5OSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4ODE5MDYyMywiZXhwIjoyMTAzNzY2NjIzLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.3ApU_fR3uX7N1qA0r4nbS7z3RozfxW-OSwRz4cdLQTo?&amp;utm_medium=email&amp;utm_source=subscribe-widget&amp;utm_content=213103699">Upgrade to paid</a></p>
+<hr />
+<h2><strong>1. Case Study Context: AskOne, Slido Alternative</strong></h2>
+<p><strong>AskOne</strong> is live Q&amp;A for talks, webinars and cohort sessions:</p>
+<ul>
+<li>A <strong>host</strong> opens a room and gets a join code.</li>
+<li>The <strong>audience</strong> opens <code>askone.org/r/&lt;code&gt;</code> on their phones, no account, asks questions and upvotes.</li>
+<li>The <strong>host</strong> and <strong>moderators</strong> approve, hide, pin and mark answered; the room updates live; a projector view shows the top questions. When the room closes, the host gets the Q&amp;A by email.</li>
+<li>An <strong>API and an MCP server</strong> let the host's agent turn the questions into a FAQ.</li>
+</ul>
+<p>B2B2C SaaS.</p>
+<p>A $5/month alternative to <a href="https://substack.com/redirect/6cc1f641-7f75-4cd9-8aba-b9aadb0a59fa?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Slido</a>:</p>
+<p>Slido live Q&amp;A dashboard - the product AskOne replaces</p>
+<p><a href="https://substack.com/redirect/7a469aed-a53a-40ce-85ad-a4f07ce33115?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Slido pricing - the benchmark for the $5/month alternative" src="https://substackcdn.com/image/fetch/$s_!QoVj!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffac5bf44-bebf-401f-a3c6-14f09d122bfd_1041x674.png" /></a></p>
+<p>Slido pricing - the benchmark for the $5/month alternative</p>
+<p>Banal on purpose. It will demonstrate all critical elements, including a multi-tenant setup, Google authentication, paid subscriptions, roles and permissions, CI/CD, and securing the app.</p>
+<p>You will never open a file with the code.</p>
+<hr />
+<h2><strong>2. Claude Solution Template for Non-Coders</strong></h2>
+<p>You don’t have to start from scratch. A Claude SaaS solution template we will start with defines:</p>
+<ul>
+<li>The recommended, common tech stack (Next.js, Clerk, Supabase)</li>
+<li>Preinstalled skills for Supabase and Clerk integrations</li>
+<li>Instructions for the agent (quality, documentation, opinionated choices that worked best for me)</li>
+</ul>
+<p>AGENTS.md has a <strong>strategic context placeholder</strong> that should stem from your <a href="https://substack.com/redirect/076629c5-719c-4735-b4f5-68a577ff5216?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">product discovery</a>. Explain what you want to build, market segments, value propositions, jobs to be done, use cases, who can do what, not in scope, and constraints:</p>
+<p><a href="https://substack.com/redirect/452ae1c4-4972-402e-9e35-e9b38f2d74ff?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="AGENTS.md strategic context placeholder in the Claude SaaS solution template" src="https://substackcdn.com/image/fetch/$s_!79-3!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5330814f-fa1c-414f-b3dc-6589260aba2c_2732x1727.png" /></a></p>
+<p>AGENTS.md strategic context placeholder in the Claude SaaS solution template</p>
+<p>This is just a high-level <a href="https://substack.com/redirect/477bd612-2f6c-489e-9685-5552ef25c1eb?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">strategic context</a>, not a full specification upfront — we can’t know it without interacting with the app and getting feedback from the users.</p>
+<p>You can use my case study, or replace it with what you know about your product.</p>
+<hr />
+<h2><strong>3. Step 1: Design your App</strong></h2>
+<p>We start with design. Let’s keep it simple. No accounts, no keys, no database. Just you and the Claude Code chat.</p>
+<p>Ask (all my prompts are part of the template, you can copy and adjust them):</p>
+<pre><code>Read AGENTS.md. Design only — no code, no database, no .env.
+
+/design the two Phase 1 screens with their empty states: the host's rooms list (desktop) and the participant's room page (phone). Use the `frontend-design` skill. I want to open and interact with the results.
+
+Give me two genuinely different directions, one line each on what it optimizes for and the trade-off. Stop; I pick.
+
+After I pick: build the kit in design/, rebuild the two screens from it, keep the artboards in the repo, commit, and stop again.
+
+Layout, copy, type, color, what the kit contains — yours. Real copy, lucide icons, phone-first.
+</code></pre>
+<p>It gave me an interactive link with 2 designs: <a href="https://substack.com/redirect/5a1d30da-9527-437d-9aff-1daa5e261f8b?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">https://claude.ai/code/artifact/6abe1030-5b21-418e-9326-999b3edfa816</a>.</p>
+<p><a href="https://substack.com/redirect/1320bbc0-4572-4f53-b757-a55b96ab34be?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Claude artifacts - an interactive link with 2 designs" src="https://substackcdn.com/image/fetch/$s_!d2UK!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c60a229-71de-47e2-b3e3-17c64b608e79_1525x701.png" /></a></p>
+<p>I rejected “A - Show of hands”:</p>
+<p><a href="https://substack.com/redirect/651f17f0-0918-49cb-a8c9-3212cd9b6606?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="AskOne, prototype A - Show of hands" src="https://substackcdn.com/image/fetch/$s_!bume!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5543283f-5c18-4664-a6fa-388d0cc4a381_2613x1609.png" /></a></p>
+<p>Prototype A - Show of hands</p>
+<p>And selected B — Signal desk, to prioritize enterprise buyers:</p>
+<p><img alt="AskOne, prototype B - Signal desk" src="https://substackcdn.com/image/fetch/$s_!F_6k!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb866a238-0e43-47fe-82de-f1c1eec3d29b_1058x651.png" /></p>
+<p>Prototype B — Signal desk</p>
+<p>Then, Claude built a design system with tokens (colors, styles) we will use later when developing our product. You can preview it here: <a href="https://substack.com/redirect/3e3c822a-1bff-4bcf-b891-134205b20c5e?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">https://claude.ai/code/artifact/32fd141c-452d-45a7-8111-d6cb7792085a</a></p>
+<hr />
+<h2><strong>4. Step 2: Build a Static Website</strong></h2>
+<p>This step turns the design into an app we can click through. Still without accounts or database.</p>
+<p>Ask the agent:</p>
+<pre><code>Read AGENTS.md and design/README.md. Build the approved design as a running app: the host's rooms list and the participant's room page, with realistic content and their empty states.
+
+No accounts and no database in this session. 003 connects Clerk and Supabase; 004 puts the real data model (§ 1.1 — workspaces, the three functions) behind these same screens. Build so that swap is small, and invent no storage in the meantime.
+
+Plan briefly, build, commit, run it and give me the URL. Then stop and tell me what I can click.
+</code></pre>
+<p>It gave me a URL I can click (localhost, works only on my machine):</p>
+<p><a href="https://substack.com/redirect/8a3cc73b-e86e-4c53-9ae0-30d927965776?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Claude Code - build a static page" src="https://substackcdn.com/image/fetch/$s_!pPyH!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6092bf99-075f-41ea-96eb-f7e40ce510e9_1742x1138.png" /></a></p>
+<p>📌 Note that in one of the bullets it mentioned pasting the <code>&lt;script&gt;</code> element - this eliminates the “XSS injection” attack surface. Our template instructions (AGENTS.md) teach the agent to consider common threats, even before review.</p>
+<p>The live website looked just like the design:</p>
+<p><a href="https://substack.com/redirect/18345b02-4c95-4556-9160-f0d8f384cbfa?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Claude Code - static website based on the design" src="https://substackcdn.com/image/fetch/$s_!8Vmr!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F037093cb-850f-4843-abfa-aee841b38422_2542x1547.png" /></a></p>
+<p>Static website Claude implemented based on the design</p>
+<hr />
+<h2><strong>5. Step 3: Setup Clerk &amp; Supabase</strong></h2>
+<p>Our app exists and can be displayed in the browser, but with fake content. The next step is connecting the two services that make it real:</p>
+<ul>
+<li><strong>Clerk</strong> decides who you are</li>
+<li><strong>Supabase</strong> is where the data lives</li>
+</ul>
+<h3>Step 3.1: Create two new projects</h3>
+<p><strong>Configure Clerk</strong></p>
+<p>Create a new, free application at <a href="https://substack.com/redirect/b6824c9f-f8df-4434-8048-e3c0c1ba7f94?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">https://dashboard.clerk.com/apps/new</a>. Make sure Google auth is enabled. Don’t enable multi-tenancy yet. We will do it later:</p>
+<p><a href="https://substack.com/redirect/153f03c2-2012-427f-9475-c0aa9d79dfa8?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Create a free Clerk application with Google authentication enabled" src="https://substackcdn.com/image/fetch/$s_!oMYC!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9edf6e87-f929-46c9-a90c-054e935f0124_1456x1026.png" /></a></p>
+<p>Create a free Clerk application with Google authentication enabled</p>
+<p>You will land on the <strong>development</strong> instance. The dashboard offers a long “Add authentication” prompt: ignore it. The page you want is <strong>Configure → API keys</strong>.</p>
+<p>Note:</p>
+<ul>
+<li><code>NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY</code></li>
+<li><code>CLERK_SECRET_KEY</code></li>
+</ul>
+<p><strong>Configure Supabase</strong></p>
+<p>Create an empty, free project at <a href="https://substack.com/redirect/2661de0d-dccd-4db2-82fd-e73e4fca82df?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">https://supabase.com/dashboard</a>.</p>
+<p>Go to <strong>Project Settings → API</strong> for the project URL and the <strong>secret</strong> key. The publishable key is optional, only for your unit tests.</p>
+<p>Note:</p>
+<ul>
+<li><code>SUPABASE_URL</code></li>
+<li><code>SUPABASE_SECRET_KEY</code></li>
+<li><code>SUPABASE_PUBLISHABLE_KEY</code></li>
+</ul>
+<p><a href="https://substack.com/redirect/731d707a-b2da-4b45-8059-40d3665d6da1?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="How to Configure Supabase" src="https://substackcdn.com/image/fetch/$s_!zOnr!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7f12438-3bbf-495e-94ae-e39c5508b157_2767x1724.png" /></a></p>
+<p>How to Configure Supabase</p>
+<p><a id="step-32-establish-a-supabase-mcp-connection"></a></p>
+<h3>Step 3.2: Establish a Supabase MCP connection</h3>
+<p>Supabase generates this for your project under <strong>Connect → MCP → Claude Code</strong>. Select all feature groups, copy the prompt, and paste it into your Claude Code:</p>
+<p><a href="https://substack.com/redirect/c7418ab9-755a-4495-84db-93fca5783a77?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="How to Establish a Supabase MCP connection" src="https://substackcdn.com/image/fetch/$s_!0RCn!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fede58d5c-90c2-41c5-9e54-7b73bc74026f_1872x1624.png" /></a></p>
+<p>How to Establish a Supabase MCP connection</p>
+<p>It carries your project ref, so the version below is only the shape:</p>
+<pre><code>1. Add MCP server
+
+claude mcp add --scope project --transport http supabase &quot;https://mcp.supabase.com/mcp?project_ref=************&quot;
+
+2. Authenticate
+
+Run this in a regular terminal, not an IDE extension. Select the supabase server, then Authenticate.
+
+claude /mcp
+
+3. Install Agent Skills (optional)
+
+npx skills add supabase/agent-skills
+</code></pre>
+<p>“<code>Install Agent Skills</code>” is already done (included in our template). Step 2 is yours: open Claude Code in the terminal, type <code>/mcp</code>, pick <code>supabase</code>, select <strong>Authenticate</strong> (hit Enter):</p>
+<p><a href="https://substack.com/redirect/c7644aa6-0434-483b-b65a-596caa274540?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Claude Code CLI - authenticate an MCP server" src="https://substackcdn.com/image/fetch/$s_!8xs6!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa217d029-ab5f-45eb-99e1-67f4a4c36749_1494x707.png" /></a></p>
+<p>Restart Claude Code by pressing “Ctrl + Shift + P,” then “Developer: Reload Window”:</p>
+<p><a href="https://substack.com/redirect/24b3dac0-089f-46af-892a-b52a653203c0?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Restart Claude Code by pressing “Ctrl + Shift + P,” then “Developer: Reload Window”" src="https://substackcdn.com/image/fetch/$s_!wZVc!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcafc4e3d-bcd8-47db-b791-fb5b574e6389_2380x470.png" /></a></p>
+<p>Or you can restart the entire VS Code.</p>
+<h3>Step 3.3: Configure your access keys</h3>
+<p>Copy <code>.env.example</code> to <code>.env</code> and fill in the five values from Step 3.1:</p>
+<p><a href="https://substack.com/redirect/1a1ef6b1-8990-4e8b-b866-bccad66e111a?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="VS Code, Configure your access keys" src="https://substackcdn.com/image/fetch/$s_!bLJO!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fe72f25-3e22-443e-bb01-6d6614fe812c_2347x1067.png" /></a></p>
+<p>Store your access keys in the .env file</p>
+<p>📌 Keys go into <code>.env</code> and nowhere else - never into the chat. A key that touched the chat should be treated as compromised and rotated (regenerated). For production, you will store them elsewhere.</p>
+<p>Ask the agent:</p>
+<pre><code>I configured the secrets in .env. Please verify connections to Supabase and Clerk.
+</code></pre>
+<p>All should be green (not literally). If not, let the agent guide you.</p>
+<hr />
+<h2><strong>6. Step 4: Sign Up with Google, See Your Data</strong></h2>
+<p>The screens exist and the two services are connected. This step makes them real: signing in, a database, and who is allowed to do what. It is the long one, though. You can delegate that work and go do something else.</p>
+<p>Ask the agent (Opus 5 worked for ~30 min):</p>
+<pre><code>Read AGENTS.md and design/README.md. Build Phase 1 for real: sign-in, a host's own rooms, the public room page anyone can use without an account, questions, and upvotes.
+
+Check the ground first — the Supabase MCP answers, the project has no tables, .env is filled — and stop if any of that is false. Then plan in one page and stop.
+
+Build it. The screens from design/ keep their shape; what changes is where their data comes from and how users can authenticate. Use standard Clerk components and integrate them with the existing design.
+
+Then commit, run it, give me the URL, and one summary: what exists, what the tests cover, what you left out, and how I check it by hand.
+</code></pre>
+<p>You will get a working app you can sign up into:</p>
+<p><a href="https://substack.com/redirect/d6875038-70ea-45a6-b2a3-ed79f2857c05?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="" src="https://substackcdn.com/image/fetch/$s_!vuHL!,w_1100,h_618,c_fill,f_auto,q_auto:good,fl_progressive:steep/l_play_button_usfui2,w_144,e_colorize:0/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F213103699%2F44c352ad-cecf-477a-80ce-6864b42177d7%2Ftranscoded-00138.png" /></a></p>
+<p>📌 Claude wrote <strong>detailed unit and integration tests</strong>. I didn’t ask for it. The instructions came from our Claude solution template.</p>
+<p><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=213103699&amp;utm_source=substack&amp;utm_medium=email&amp;utm_content=share&amp;utm_campaign=email-share&amp;action=share&amp;triggerShare=true&amp;isFreemail=true&amp;r=6y5imk&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIxMzEwMzY5OSwiaWF0IjoxNzg4MTkwNjIzLCJleHAiOjE3OTA3ODI2MjMsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.GI3eI7tSx5qvJGQh_E8DXiM2Utwm_5SI6gJGoatHPWM">Share</a></p>
+<p>Part of its report:</p>
+<p><a href="https://substack.com/redirect/05399ca7-bfec-4005-a236-8ad271ab346d?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Claude Code - detailed unit and integration tests" src="https://substackcdn.com/image/fetch/$s_!xX9F!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b6ed260-8fa4-48be-b6f1-496c7a8a4300_1653x853.png" /></a></p>
+<p>📌 We haven’t provided Claude with test accounts yet, so browser automation couldn’t be tested. That’s expected.</p>
+<p>The session didn’t end at the first summary. I tested the app manually and asked for what's missing. The follow-up prompt that was actually run:</p>
+<pre><code>Issues:
+- Implement the 'Open projector' and 'Close room' buttons - they currently do nothing.
+- Add a QR code for the room URL, perhaps displayed on request on `/rooms` and inside the room. Include buttons to copy the URL and download the QR code as a PNG.
+- Add confirmation before closing a room. Closing should block anonymous participants only. I should still be able to open the room, view questions, and reopen it for participants.
+- Remove the Next.js icon.
+</code></pre>
+<p>Claude fixed all those issues in one iteration. I already included them in the video above.</p>
+<p>📌 Note the shape: a flat list of what’s wrong or missing, each item saying what should happen rather than how to build it. You define the intent, without micro-managing the agent.</p>
+<p>You can also forget most of what you heard about prompt engineering - agents don’t need it anymore when they have the right context. <em>“IMO this looks bad. Look at the borders”</em> with the attached screenshot is perfectly fine.</p>
+<hr />
+<h2><strong>7. Step 5: Configure Billing and Plans, See a Purchase</strong></h2>
+<p>We can’t offer our product for free forever. The next step is configuring subscription plans. Let’s start with B2C.</p>
+<h3>Step 5.1: Enable billing</h3>
+<p>Go to <a href="https://substack.com/redirect/5049fc73-a054-45d3-b978-09cef82f76be?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Clerk Dashboard</a> &gt; Configure &gt; Billing and turn on “Enable user billing:”</p>
+<p><a href="https://substack.com/redirect/ad00329e-f0bc-4412-a46e-1cf80f3704a6?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Go to Clerk Dashboard &gt; Configure &gt; Billing and turn on “Enable user billing”" src="https://substackcdn.com/image/fetch/$s_!87Rt!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6dde006e-5fbe-4be4-9dcb-99e150665edb_2375x867.png" /></a></p>
+<p>On the same page enable “Clerk payment gateway” - on a dev environment, we don’t want real transactions (later, the integration with real Stripe is banal):</p>
+<p><a href="https://substack.com/redirect/992b73fd-578f-4300-b261-244d742b42d1?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Configure Clerk payment gateway for a development environment" src="https://substackcdn.com/image/fetch/$s_!CdYf!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1901c9d-4532-48ff-b64f-3521db4039a4_2395x698.png" /></a></p>
+<h3>Step 5.2: Define Subscription Plans</h3>
+<p>Next, go to <a href="https://substack.com/redirect/5049fc73-a054-45d3-b978-09cef82f76be?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4">Clerk Dashboard</a> &gt; Configure &gt; Billing &gt; User Plans. Define two plans, for example:</p>
+<ul>
+<li>Free</li>
+<li>Premium</li>
+</ul>
+<p><a href="https://substack.com/redirect/7b7697e3-3b0d-402c-b0d2-5d04ef03d996?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Go to Clerk Dashboard &gt; Configure &gt; Billing &gt; User Plans. Define subscription plans" src="https://substackcdn.com/image/fetch/$s_!IXgi!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbad51105-0d22-4dbb-b302-e87998ea4705_2494x1740.png" /></a></p>
+<p>For each plan you can configure a monthly base fee (e.g., $5) and an annual base fee with an optional discount (e.g., $50) and enable/disable free trials. Play with the options:</p>
+<p><a href="https://substack.com/redirect/0055aaa1-6321-4490-8960-0bb4aed522d6?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Clerk - For each plan you can configure monthly base fee (e.g., $5) and annual base fee" src="https://substackcdn.com/image/fetch/$s_!dUSl!,w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56dfe78e-e692-40e9-ae3b-acbd18d09bd7_2317x840.png" /></a></p>
+<h2>Keep reading with a 7-day free trial</h2>
+<p>Subscribe to The Product Compass to keep reading this post and get 7 days of free access to the full post archives.</p>
+<p><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5wcm9kdWN0Y29tcGFzcy5wbSUyRnAlMkZwcm9kdWN0LWVuZ2luZWVyaW5nLWZvci1wbXMmcj02eTVpbWsmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0ltbGhkQ0k2TVRjNE9ERTVNRFl5TXl3aVpYaHdJam94Tnprd056Z3lOakl6TENKcGMzTWlPaUp3ZFdJdE9UUXpNVFUzSWl3aWMzVmlJam9pWTJobFkydHZkWFFpZlEuTGotX29ybGpqMTNNelRVWFY0UXZDM1hOcVVoVU53aUxkMlZ6c0NSYzluVSIsInAiOjIxMzEwMzY5OSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4ODE5MDYyMywiZXhwIjoyMTAzNzY2NjIzLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.3ApU_fR3uX7N1qA0r4nbS7z3RozfxW-OSwRz4cdLQTo?simple=true&amp;utm_source=paywall&amp;utm_medium=email&amp;utm_content=213103699&amp;next=https://www.productcompass.pm/p/product-engineering-for-pms&amp;coupon=34546817">Start trial</a></p>
+<h3>A subscription gets you:</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>𝗔𝗰𝗰𝗲𝘀𝘀 𝗲𝘃𝗲𝗿𝘆 𝗶𝘀𝘀𝘂𝗲 → 200+ AI PM articles. Full archive. Premium Notion collection, templates, and recordings.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>𝗝𝗼𝗶𝗻 𝗽𝗿𝗶𝘃𝗮𝘁𝗲 𝗦𝗹𝗮𝗰𝗸 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 → A 2,000+ AI PM community to grow together + DM me.</td>
+</tr>
+<tr>
+<td></td>
+<td>𝗕𝗼𝗼𝘀𝘁 𝘆𝗼𝘂𝗿 𝗣𝗠 𝗰𝗮𝗿𝗲𝗲𝗿 → Enroll in the AI PM Learning Program ($700 value) and 4 video courses ($546 value).</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=213103699&amp;utm_source=substack&amp;isFreemail=true&amp;submitLike=true&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIxMzEwMzY5OSwicmVhY3Rpb24iOiLinaQiLCJpYXQiOjE3ODgxOTA2MjMsImV4cCI6MTc5MDc4MjYyMywiaXNzIjoicHViLTk0MzE1NyIsInN1YiI6InJlYWN0aW9uIn0.qUJ_ctISqYn_0_beRahldrqRkEo-CcXL7rvZoixkBh0&amp;utm_medium=email&amp;utm_campaign=email-reaction&amp;r=6y5imk">Like</a></p>
+<p><a href="https://substack.com/app-link/post?publication_id=943157&amp;post_id=213103699&amp;utm_source=substack&amp;utm_medium=email&amp;isFreemail=true&amp;comments=true&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIxMzEwMzY5OSwiaWF0IjoxNzg4MTkwNjIzLCJleHAiOjE3OTA3ODI2MjMsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.GI3eI7tSx5qvJGQh_E8DXiM2Utwm_5SI6gJGoatHPWM&amp;r=6y5imk&amp;utm_campaign=email-half-magic-comments&amp;action=post-comment&amp;utm_source=substack&amp;utm_medium=email">Comment</a></p>
+<p><a href="https://open.substack.com/pub/huryn/p/product-engineering-for-pms?utm_source=substack&amp;utm_medium=email&amp;utm_campaign=email-restack-comment&amp;action=restack-comment&amp;r=6y5imk&amp;token=eyJ1c2VyX2lkIjo0MjAxNjE0MjAsInBvc3RfaWQiOjIxMzEwMzY5OSwiaWF0IjoxNzg4MTkwNjIzLCJleHAiOjE3OTA3ODI2MjMsImlzcyI6InB1Yi05NDMxNTciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.GI3eI7tSx5qvJGQh_E8DXiM2Utwm_5SI6gJGoatHPWM&amp;utm_source=substack&amp;utm_medium=email">Restack</a></p>
+<p>© 2026 Paweł Huryn
+HURYN Sp. z o.o., Hoża 29, 00-521 Warsaw, Poland
+Tax ID (NIP): PL7011027727 | National Court Register (KRS): 0000893173
+<a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cucHJvZHVjdGNvbXBhc3MucG0vYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpvME1qQXhOakUwTWpBc0luQnZjM1JmYVdRaU9qSXhNekV3TXpZNU9Td2lhV0YwSWpveE56ZzRNVGt3TmpJekxDSmxlSEFpT2pFNE1UazNNalkyTWpNc0ltbHpjeUk2SW5CMVlpMDVORE14TlRjaUxDSnpkV0lpT2lKa2FYTmhZbXhsWDJWdFlXbHNJbjAuRWJvYm1IOFBUVlpLZGVtR1hfcmd0R0FJY2ZFR1dxNmhoNXBoMmlHRkVWcyIsInAiOjIxMzEwMzY5OSwicyI6OTQzMTU3LCJmIjp0cnVlLCJ1Ijo0MjAxNjE0MjAsImlhdCI6MTc4ODE5MDYyMywiZXhwIjoyMTAzNzY2NjIzLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.qq01aOE2JmhNM206SX-mFMhTy2qB_XrK5-EPuOsQ05Y?">Unsubscribe</a></p>
+<p><a href="https://substack.com/redirect/c3141964-2d9d-4c88-8ad9-bad266387e5d?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"><img alt="Get the app" src="https://substackcdn.com/image/fetch/$s_!IzGP!,w_262,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Femail%2Fgeneric-app-button%402x.png" /></a><a href="https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9zdWJzdGFjay5jb20vc2lnbnVwP3V0bV9zb3VyY2U9c3Vic3RhY2smdXRtX21lZGl1bT1lbWFpbCZ1dG1fY29udGVudD1mb290ZXImdXRtX2NhbXBhaWduPWF1dG9maWxsZWQtZm9vdGVyJmZyZWVTaWdudXBFbWFpbD1wcm9kdWN0Y29tcGFzc0BnYXJyaWdhaS5jb20mcj02eTVpbWsiLCJwIjoyMTMxMDM2OTksInMiOjk0MzE1NywiZiI6dHJ1ZSwidSI6NDIwMTYxNDIwLCJpYXQiOjE3ODgxOTA2MjMsImV4cCI6MjEwMzc2NjYyMywiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.BwRK3HzhPelpDKLx-ol35ziv8XO1kOLgIzay_ZWR2Ik?"><img alt="Start writing" src="https://substackcdn.com/image/fetch/$s_!LkrL!,w_270,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Femail%2Fpublish-button%402x.png" /></a></p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>
