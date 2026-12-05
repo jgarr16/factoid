@@ -1,8 +1,62 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
-  "sweep": "2025-09-08 → 2026-12-04",
+  "updated": "2026-12-06",
+  "sweep": "2025-09-08 → 2026-12-06",
   "entries": [
+    {
+      "uid": "758920c0ee3b162527efd700e1b9d3e9fc180e90a17ba3ff56676355c03bc44f",
+      "id": 1648,
+      "title": "Nvidia's GR00T 2 open models train robot skills from human demonstrations",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-06",
+          "time": "01:06",
+          "headline": "**Everything else you need to know this week**",
+          "href": "newsletters/2026-12-06_newsletter_superhuman_ai.md",
+          "anchor": "everything-else-you-need-to-know-this-week"
+        }
+      ],
+      "prose": [
+        "GR00T 2 is Nvidia's open model for learning robot behaviour from human demonstration data, released alongside Alpamayo 2 Edge for embodied driving. The weights are downloadable, so inference can run on your own GPUs instead of a hosted endpoint — though it's a robotics/VLA stack, not an Ollama drop-in."
+      ],
+      "links": [
+        {
+          "label": "Nvidia announcement",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        }
+      ]
+    },
+    {
+      "uid": "66f8919d8fccbd2a80858c3c0f93f26fe63c49dfe7070d3827c7c48a1c614c37",
+      "id": 1647,
+      "title": "A Raspberry Pi-hosted memory store keeps AI context on hardware you own",
+      "theme": "🔒 Privacy & local tooling",
+      "sources": [
+        {
+          "pub": "Lonely Octopus",
+          "date": "2026-12-05",
+          "time": "20:30",
+          "headline": "",
+          "href": "newsletters/2026-12-05_newsletter_lonely_octopus.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Tina published a walkthrough of her \"Pi Brain\" — a persistent personal memory store running entirely on a Raspberry Pi — with a runbook written so a coding agent can perform the setup. For your Ollama box it is a concrete pattern for giving Hermes durable context about projects and preferences without handing that profile to a hosted vendor that can lock you out mid-project."
+      ],
+      "links": [
+        {
+          "label": "Build video",
+          "url": "https://www.youtube.com/watch?v=nPeqb7so9L4"
+        },
+        {
+          "label": "Runbook",
+          "url": "https://resource.lonelyoctopus.com/doc/6563cf19-9cb7-4245-84f3-5577388236a2/"
+        }
+      ]
+    },
     {
       "uid": "8f0c31c248e19902c3567444e0dd6cfc3fcc70b6192b4d84c46e103dd0547bc8",
       "id": 1646,

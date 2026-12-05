@@ -1,11 +1,38 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-04"
-updated: "2026-12-04"
-sources: "Superhuman AI, The Code, The Batch, The Economist, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Product Compass, Indicator, DeepLearning.AI, Compound With AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-06"
+updated: "2026-12-06"
+sources: "Superhuman AI, Lonely Octopus, The Code, The Batch, The Economist, Future Tools, The Frontier, Benedict Evans, Product Hunt Weekly, The Product Compass, Indicator, DeepLearning.AI, Compound With AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1648. Nvidia's GR00T 2 open models train robot skills from human demonstrations**
+*🧠 Open / efficient / local models*
+*🗞 Superhuman AI · 2026-12-06 01:06 KST — ["**Everything else you need to know this week**"](newsletters/2026-12-06_newsletter_superhuman_ai.md#everything-else-you-need-to-know-this-week)*
+
+GR00T 2 is Nvidia's open model for learning robot behaviour from human demonstration data, released alongside Alpamayo 2 Edge for embodied driving. The weights are downloadable, so inference can run on your own GPUs instead of a hosted endpoint — though it's a robotics/VLA stack, not an Ollama drop-in.
+
+- [Nvidia announcement](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1647. A Raspberry Pi-hosted memory store keeps AI context on hardware you own**
+*🔒 Privacy & local tooling*
+*🗞 [Lonely Octopus · 2026-12-05 20:30 KST](newsletters/2026-12-05_newsletter_lonely_octopus.md)*
+
+Tina published a walkthrough of her "Pi Brain" — a persistent personal memory store running entirely on a Raspberry Pi — with a runbook written so a coding agent can perform the setup. For your Ollama box it is a concrete pattern for giving Hermes durable context about projects and preferences without handing that profile to a hosted vendor that can lock you out mid-project.
+
+- [Build video](https://www.youtube.com/watch?v=nPeqb7so9L4)
+- [Runbook](https://resource.lonelyoctopus.com/doc/6563cf19-9cb7-4245-84f3-5577388236a2/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1646. A digital security checklist written for people working with AI daily**
 *🔒 Privacy & local tooling*
