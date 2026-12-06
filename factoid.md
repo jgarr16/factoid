@@ -1,11 +1,75 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-06"
-updated: "2026-12-06"
-sources: "Superhuman AI, Lonely Octopus, The Code, The Batch, The Economist, Future Tools, The Frontier, Benedict Evans, Product Hunt Weekly, The Product Compass, Indicator, DeepLearning.AI, Compound With AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-07"
+updated: "2026-12-07"
+sources: "Product Hunt Weekly, Compound With AI, The Code, Superhuman AI, Lonely Octopus, The Batch, The Economist, Future Tools, The Frontier, Benedict Evans, The Product Compass, Indicator, DeepLearning.AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1653. Rook for Agent Assurance tests agent workflows, tools and actions**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [Product Hunt Weekly · 2026-12-07 03:29 KST](newsletters/2026-12-07_newsletter_product_hunt_weekly.md)*
+
+Rook for Agent Assurance is a test harness that exercises AI agents across workflows, tool calls and actions, launched this week on Product Hunt. It matters for Hermes: a way to regression-test tool-calling chains before they touch real files or mail, rather than finding breakage in production.
+
+- [Product Hunt](https://www.producthunt.com/posts/rook-for-agent-assurance)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1652. Encode repeatable research tasks as reusable skill files per project**
+*⚡ Productivity & agent follow-through*
+*🗞 Compound With AI · 2026-12-07 00:32 KST — ["5. How can I make my research repeatable?"](newsletters/2026-12-07_newsletter_compound_with_ai.md#5-how-can-i-make-my-research-repeatable)*
+
+Claude's desktop Skills turn a repeated research procedure into a stored instruction file that pins the steps, source rules and output format, run against one local folder of documents per subject. The same shape ports to Hermes: a folder of primary sources plus a skill that forces page-level citation, all local on the 4090 box.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1651. Dmitry Kudryavtsev puts each agent in a keyless VM behind a credential proxy**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-06 21:31 KST — ["**How to run your agent on a machine that holds no keys**"](newsletters/2026-12-06_newsletter_the_code.md#how-to-run-your-agent-on-a-machine-that-holds-no-keys)*
+
+A former Autodesk tech lead documented moving his coding agents off his laptop onto an always-on home machine, one rebuildable VM per project, with no secrets on the VMs and every request routed through a key-holding proxy. That matches your threat model for Hermes: if the agent is hijacked, there is nothing local to exfiltrate.
+
+- [Self-hosted dev factory writeup](https://kudmitry.com/articles/self-hosted-software-development-factory/)
+- [agent-vault](https://github.com/Infisical/agent-vault)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1650. Cloudflare's open security-audit skill has hunter agents trace bugs and a fresh agent disprove them**
+*🤖 AI security & agent risk*
+*🗞 The Code · 2026-12-06 21:31 KST — ["**How to attack your own app before someone else does**"](newsletters/2026-12-06_newsletter_the_code.md#how-to-attack-your-own-app-before-someone-else-does)*
+
+Cloudflare released an open skill that runs hunter agents across a repo to surface candidate vulnerabilities, then a second agent tries to disprove each lead. Findings land in a report you can hand to a clean session to prove with a test before patching. Useful for auditing your own scripts and any Hermes code you touch.
+
+- [security-audit skill repo](https://github.com/cloudflare/security-audit-skill)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1649. A read-only scanner skill flags hidden instructions in agent skills before install**
+*🤖 AI security & agent risk*
+*🗞 The Code · 2026-12-06 21:31 KST — ["**How to check a skill before your agent trusts it**"](newsletters/2026-12-06_newsletter_the_code.md#how-to-check-a-skill-before-your-agent-trusts-it)*
+
+An AI engineer published a read-only skill that scans skills, hooks, MCP configs and CLAUDE.md files for planted instructions, reporting them as findings instead of obeying them. Given that poisoned skills have already landed in hundreds of public repos, this is a cheap check to run before Hermes loads anything third-party.
+
+- [vulnerability-scanner skill](https://www.aitmpl.com/component/skills/security/vulnerability-scanner)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1648. Nvidia's GR00T 2 open models train robot skills from human demonstrations**
 *🧠 Open / efficient / local models*

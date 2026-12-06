@@ -1,8 +1,132 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
-  "sweep": "2025-09-08 → 2026-12-06",
+  "updated": "2026-12-07",
+  "sweep": "2025-09-08 → 2026-12-07",
   "entries": [
+    {
+      "uid": "c233c8f28e42994b27e53f11fcf7e51c75ed88f307e66aafede1e8f6f1025214",
+      "id": 1653,
+      "title": "Rook for Agent Assurance tests agent workflows, tools and actions",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "Product Hunt Weekly",
+          "date": "2026-12-07",
+          "time": "03:29",
+          "headline": "",
+          "href": "newsletters/2026-12-07_newsletter_product_hunt_weekly.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Rook for Agent Assurance is a test harness that exercises AI agents across workflows, tool calls and actions, launched this week on Product Hunt. It matters for Hermes: a way to regression-test tool-calling chains before they touch real files or mail, rather than finding breakage in production."
+      ],
+      "links": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/posts/rook-for-agent-assurance"
+        }
+      ]
+    },
+    {
+      "uid": "2d13b74de7dc80254c07a41300d291b55a553eb1af55381bf1994234c581129a",
+      "id": 1652,
+      "title": "Encode repeatable research tasks as reusable skill files per project",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Compound With AI",
+          "date": "2026-12-07",
+          "time": "00:32",
+          "headline": "5. How can I make my research repeatable?",
+          "href": "newsletters/2026-12-07_newsletter_compound_with_ai.md",
+          "anchor": "5-how-can-i-make-my-research-repeatable"
+        }
+      ],
+      "prose": [
+        "Claude's desktop Skills turn a repeated research procedure into a stored instruction file that pins the steps, source rules and output format, run against one local folder of documents per subject. The same shape ports to Hermes: a folder of primary sources plus a skill that forces page-level citation, all local on the 4090 box."
+      ],
+      "links": []
+    },
+    {
+      "uid": "812f95d33aca0be9efaa393918a8b67a37c446deae47d4ebabe46b852344b030",
+      "id": 1651,
+      "title": "Dmitry Kudryavtsev puts each agent in a keyless VM behind a credential proxy",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-06",
+          "time": "21:31",
+          "headline": "**How to run your agent on a machine that holds no keys**",
+          "href": "newsletters/2026-12-06_newsletter_the_code.md",
+          "anchor": "how-to-run-your-agent-on-a-machine-that-holds-no-keys"
+        }
+      ],
+      "prose": [
+        "A former Autodesk tech lead documented moving his coding agents off his laptop onto an always-on home machine, one rebuildable VM per project, with no secrets on the VMs and every request routed through a key-holding proxy. That matches your threat model for Hermes: if the agent is hijacked, there is nothing local to exfiltrate."
+      ],
+      "links": [
+        {
+          "label": "Self-hosted dev factory writeup",
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+        },
+        {
+          "label": "agent-vault",
+          "url": "https://github.com/Infisical/agent-vault"
+        }
+      ]
+    },
+    {
+      "uid": "164eeee73a247a2607911705e0439e5347c55ea36f18c6782ad316969a836205",
+      "id": 1650,
+      "title": "Cloudflare's open security-audit skill has hunter agents trace bugs and a fresh agent disprove them",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-06",
+          "time": "21:31",
+          "headline": "**How to attack your own app before someone else does**",
+          "href": "newsletters/2026-12-06_newsletter_the_code.md",
+          "anchor": "how-to-attack-your-own-app-before-someone-else-does"
+        }
+      ],
+      "prose": [
+        "Cloudflare released an open skill that runs hunter agents across a repo to surface candidate vulnerabilities, then a second agent tries to disprove each lead. Findings land in a report you can hand to a clean session to prove with a test before patching. Useful for auditing your own scripts and any Hermes code you touch."
+      ],
+      "links": [
+        {
+          "label": "security-audit skill repo",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        }
+      ]
+    },
+    {
+      "uid": "8897fdaca71c1df9374d0d740fffa09e5d8ca9f218e566e08b09aa87cf19b538",
+      "id": 1649,
+      "title": "A read-only scanner skill flags hidden instructions in agent skills before install",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-06",
+          "time": "21:31",
+          "headline": "**How to check a skill before your agent trusts it**",
+          "href": "newsletters/2026-12-06_newsletter_the_code.md",
+          "anchor": "how-to-check-a-skill-before-your-agent-trusts-it"
+        }
+      ],
+      "prose": [
+        "An AI engineer published a read-only skill that scans skills, hooks, MCP configs and CLAUDE.md files for planted instructions, reporting them as findings instead of obeying them. Given that poisoned skills have already landed in hundreds of public repos, this is a cheap check to run before Hermes loads anything third-party."
+      ],
+      "links": [
+        {
+          "label": "vulnerability-scanner skill",
+          "url": "https://www.aitmpl.com/component/skills/security/vulnerability-scanner"
+        }
+      ]
+    },
     {
       "uid": "758920c0ee3b162527efd700e1b9d3e9fc180e90a17ba3ff56676355c03bc44f",
       "id": 1648,
