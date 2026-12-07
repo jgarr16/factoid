@@ -1,11 +1,90 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-07"
-updated: "2026-12-07"
-sources: "Product Hunt Weekly, Compound With AI, The Code, Superhuman AI, Lonely Octopus, The Batch, The Economist, Future Tools, The Frontier, Benedict Evans, The Product Compass, Indicator, DeepLearning.AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
+updated: "2026-12-08"
+sources: "Superhuman AI, The Code, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Batch, The Economist, Future Tools, The Frontier, Benedict Evans, The Product Compass, Indicator, DeepLearning.AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1659. Felix Rieseberg's post on prompting models to write less like machines**
+*⚡ Productivity & agent follow-through*
+*🗞 Superhuman AI · 2026-12-07 23:11 KST — ["TODAY IN AI"](newsletters/2026-12-07_newsletter_superhuman_ai.md#today-in-ai)*
+
+Anthropic's Felix Rieseberg published a short technique for using a model as an editor of its own draft, cutting the tells that make output read as AI-written. That second pass fits Hermes-generated reports and emails, and you can run it against a local Ollama model rather than adding a hosted writing service.
+
+- [The Slop Machine Is a Great Editor](https://felixrieseberg.com/the-slop-machine-is-a-great-editor/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1658. Juice-1 is a second-pass design model that polishes a chatbot's first UI drafts**
+*⚙️ LLM tooling & SDKs*
+*🗞 Superhuman AI · 2026-12-07 23:11 KST — ["TODAY IN AI"](newsletters/2026-12-07_newsletter_superhuman_ai.md#today-in-ai)*
+
+Juice-1 is a hosted model from ex-Anthropic engineer Pietro Schirano that takes a chatbot's initial landing pages and slides and reworks them with more design sense; its claims aren't independently verified. The two-stage pattern is the takeaway — draft locally on the 4090s, then run a cheap second pass for polish instead of paying a frontier model to do both.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1657. One git worktree per agent keeps five parallel Claude Code sessions from colliding**
+*⚡ Productivity & agent follow-through*
+*🗞 The Code · 2026-12-07 22:03 KST — ["**Top Tutorial**"](newsletters/2026-12-07_newsletter_the_code.md#top-tutorial)*
+
+A former Google engineer walks through running five concurrent agents in the Claude Code desktop app, isolating each session in its own git worktree with detailed upfront prompts and automated verification loops. The isolation pattern transfers directly to Hermes running several jobs against the same repo.
+
+- [Tutorial video](https://www.youtube.com/watch?v=O7DN7V65F4k)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1656. Clipy lets Claude Code watch a screen recording of the bug instead of reading about it**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-07 22:03 KST — ["**Top Repo**"](newsletters/2026-12-07_newsletter_the_code.md#top-repo)*
+
+The repo records your clicks and hands Claude Code transcripts plus screenshots from the exact moments you clicked, so the agent sees what broke. Handy for those Hermes failures that are far faster to demonstrate once than to describe in a prompt.
+
+- [GitHub repo](https://github.com/clipy-recorder/clipy)
+- [Demo video](https://www.youtube.com/watch?v=njPRcmuwZrA)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1655. Warp publishes the risk rubric and skill file its agents use to grade pull requests**
+*🤖 AI security & agent risk*
+*🗞 The Code · 2026-12-07 22:03 KST — ["**A former Google principal engineer shares the 8 next hard problems in software engineering, and his plan to fix them:**"](newsletters/2026-12-07_newsletter_the_code.md#a-former-google-principal-engineer-shares-the-8-next-hard-problems-in-)*
+
+Warp's agents rate each change low, medium or high risk before merge, and both the rubric and its merge-risk SKILL.md are public. That is a liftable guardrail for Hermes: score agent-generated diffs automatically and let the low-risk ones through without you reading them first.
+
+- [Warp blog](https://www.warp.dev/blog/agent-risk-assessment-code-review)
+- [merge-risk SKILL.md](https://github.com/warpdotdev/common-skills/blob/main/.agents/skills/merge-risk/SKILL.md)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1654. Microsoft's Freehand open-sources a one-tool coding harness that halves agent cost**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [The Code · 2026-12-07 22:03 KST](newsletters/2026-12-07_newsletter_the_code.md)*
+
+Freehand swaps the long system prompts and 20-plus tool definitions in Codex and Claude Code for a single bash tool and a roughly 200-word prompt; Microsoft Research reports average task cost dropping from $7.34 to $3.73 with higher scores. Worth benchmarking against how Hermes wires its tools, but it ships no sandbox, so run it in a container before it touches the 4090 box.
+
+- [GitHub repo](https://github.com/microsoft/FreeHand)
+- [Docs](https://microsoft.github.io/FreeHand/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1653. Rook for Agent Assurance tests agent workflows, tools and actions**
 *🏗️ Agent plumbing & production stacks*

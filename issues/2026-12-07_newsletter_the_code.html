@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>👀 This lab tests if AI can make money — The Code</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="👀 This lab tests if AI can make money — The Code" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Code</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>👀 This lab tests if AI can make money</h1>
+<p class="meta">2026-12-07 · received 2026-12-07 22:03 +0900
+ · <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>👀 This lab tests if AI can make money</h1>
+<p><a href="https://fandf.co/3XjOxSe?tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/4add7e84-7f5d-4326-b8b1-7be1ed3bff76/Group_Redis.jpg?t=1796414703" /></a></p>
+<hr />
+<p><strong>Welcome back.</strong> Can an AI agent start a company and turn a real profit with no human help? One AI lab gave three top models real cash and three days to find out, and the final scoreboard is not what you’d expect. Meanwhile, Microsoft's research lab just released a new coding harness that cuts your agent bill in half.</p>
+<p><strong>Also:</strong> How to get six months of Anthropic's $200/month plan without paying, the viral prompt a Grok Bot engineer uses to audit agent instructions, and see your <a href="https://thecode-wrapped.netlify.app/"><strong>GitHub Wrapped</strong></a><a href="https://thecode-wrapped.netlify.app/">.</a></p>
+<hr />
+<h3><strong>Today’s Brief</strong></h3>
+<ul>
+<li>
+<p>The next 8 hard problems in software engineering (insight)</p>
+</li>
+<li>
+<p>Anthropic and OpenAI's joint statement on cryptography (social)</p>
+</li>
+<li>
+<p>How a senior dev runs multiple parallel agents (tutorial)</p>
+</li>
+<li>
+<p>How to write better documentation (cookbook)</p>
+</li>
+</ul>
+<hr />
+<h5><strong>TODAY IN PROGRAMMING</strong></h5>
+<p><a href="https://archive.codenewsletter.ai/2129017340528660765"><img alt="Click here to watch how Make Me a Million-Bench works." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/08fa4208-3b80-4dc5-918f-9e318e9d03a7/Thumbnail__74_.jpg?t=1796628986" /></a>
+<em>Click here to watch how Make Me a Million-Bench works.</em></p>
+<hr />
+<p><strong>This lab gave AI agents $15K to build real companies:</strong> Andon Labs, an AI safety startup, just debuted <a href="https://andonlabs.com/mmm">Make Me a Million-Bench</a>. It gave Claude Fable 5.2, GPT-6.2 Astra, and Gemini 4 Neon $1,000 per business and three days to turn a profit. The agents built websites, ran ads, and processed payments on their own. Claude made 11 of 12 sales but lost $203 per business, while GPT sold nothing and still won by losing only $89. Microsoft AI chief Mustafa Suleyman <a href="https://archive.codenewsletter.ai/2129423138874401075">warned</a> that agents like these could soon fund their own compute. See how every <a href="https://andonlabs.com/evals/mmm-bench#:~:text=What%20we%20found%2C%20also%20shown%20in%20the%20chart%20below%3A">agent performed.</a></p>
+<p><strong>Microsoft's new coding harness halves your agent bill:</strong> The software giant's research lab just open-sourced <a href="https://microsoft.github.io/FreeHand/">Freehand</a>, an experimental harness that replaces the long prompts and 20-plus tools inside Codex and Claude Code with a single bash tool and a roughly 200-word prompt. In the lab's own benchmarks on frontier models, the average task cost dropped from $7.34 to $3.73 while scores rose. It has no sandbox, so run it in a container. <a href="https://github.com/microsoft/FreeHand">Try it here.</a></p>
+<p><strong>You can now give your coding agent taste:</strong> AI design startup MagicPath just dropped <a href="https://archive.codenewsletter.ai/2128907172826288167">Juice-1</a>, a 27B-parameter model trained to reason and work like a designer. It plugs into your coding agents and tailors every page to your goal and industry. On an in-house benchmark, the company says 92% of its pages avoided AI slop, compared to 67% for the next-best model. And if you'd rather teach your agent taste yourself, a former Linear design engineer wrote the <a href="https://emilkowal.ski/ui/agents-with-taste">guide</a>.</p>
+<hr />
+<h5><strong>PRESENTED BY REDIS</strong></h5>
+<h2><a href="https://fandf.co/3XjOxSe?tcad=1">The memory layer your AI agents are missing</a></h2>
+<p><a href="https://fandf.co/3XjOxSe?tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cbca16c4-9651-422b-90ea-0ae0434713a8/image__54_.jpg?t=1796414364" /></a></p>
+<hr />
+<p>Your agents can reason. Their problem is context. They start every task from scratch, forget what matters, and burn tokens redoing the same work.</p>
+<p><a href="https://fandf.co/3XjOxSe?tcad=1">Redis Iris</a> fixes that. It's the context layer between your agent and the data and tools it needs to act.</p>
+<ul>
+<li>
+<p>Agent Memory: Builds lasting memory from your docs, with a full audit trail</p>
+</li>
+<li>
+<p>Intent Router: Sends each request to the right skill or model</p>
+</li>
+<li>
+<p>Context Gateway: One entry point to all your tools, with MCP support</p>
+</li>
+<li>
+<p>Lens (beta): Traces every outcome, plus tokens and latency per task</p>
+</li>
+</ul>
+<p><a href="https://fandf.co/3XjOxSe?tcad=1"><strong>Try it at no cost</strong></a></p>
+<hr />
+<h5><strong>INSIGHT</strong></h5>
+<p><a id="a-former-google-principal-engineer-shares-the-8-next-hard-problems-in-"></a></p>
+<h2><strong>A former Google principal engineer shares the 8 next hard problems in software engineering, and his plan to fix them:</strong></h2>
+<p><img alt="Source: The Code, Superhuman" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/771c40ee-d988-4f06-9cc9-cf26b082ff2d/superhumanteam_a_long_queue_of_robots_each_holding_finished_c_eb9fb8ea-2ccd-4ccb-a369-c200a5069fd1_3.jpg?t=1796640322" />
+<em>Source: The Code, Superhuman</em></p>
+<hr />
+<p><strong>Stuck in review.</strong> Coding agents can write features faster than humans can review them. Yet most teams still check every change by hand, leaving finished PRs piling up while everyone waits on reviewers. Zach Lloyd, a former Google principal engineer and now founder of the developer platform Warp, says in <a href="https://archive.codenewsletter.ai/2128190678521860411">a new essay</a> that this is the first of eight problems devs must solve in 2027:</p>
+<ol>
+<li>
+<p><strong>Code review and verification:</strong> Every agent change currently waits for a human. Instead, agents should score each change for risk, merge low-risk updates on their own, and attach videos as proof.</p>
+</li>
+<li>
+<p><strong>Long-horizon tasks:</strong> Agents still work one small step at a time. They should take on entire projects and pause at key checkpoints for human sign-off.</p>
+</li>
+<li>
+<p><strong>Value metrics:</strong> Counting shipped PRs says nothing about customer value. Teams should measure the real business impact of what ships and tune their agents toward those outcomes.</p>
+</li>
+<li>
+<p><strong>Self-improvement:</strong> Engineers alone should not be responsible for improving how agents work. Agent systems should run a retrospective after every defect and fix their own process.</p>
+</li>
+<li>
+<p><strong>Security and safety:</strong> Agents running on laptops are hard to control. They belong in locked-down cloud sandboxes, with dedicated agents scanning new code for security vulnerabilities.</p>
+</li>
+<li>
+<p><strong>Team-centric:</strong> Personal setups cannot be measured or secured across an organization. Agents should be shared infrastructure that the whole team owns.</p>
+</li>
+<li>
+<p><strong>Determinism vs. orchestration:</strong> Rigid workflows hold a model back, while total freedom is hard to track. Teams should set clear guardrails and leave the rest to the agent.</p>
+</li>
+<li>
+<p><strong>Product and business cycle:</strong> Agents currently build only what they are told. Next, they will suggest and test new features based on customer signals.</p>
+</li>
+</ol>
+<p><strong>Want to get ahead of this?</strong> You can start tackling the first problem today. Warp published the rubric its own agents <a href="https://www.warp.dev/blog/agent-risk-assessment-code-review">use to rate PRs</a> as low, medium, or high risk, and you can grab the <a href="https://github.com/warpdotdev/common-skills/blob/main/.agents/skills/merge-risk/SKILL.md">skill file</a> to adapt for your own codebase.</p>
+<hr />
+<h5><strong>PRESENTED BY RENDER</strong></h5>
+<h2><a href="https://credits-portal-mmdm.onrender.com/claim/thecode-render-sponsorship?tcad=1">Stop wiring up queues, workers, and retries</a></h2>
+<p><a href="https://credits-portal-mmdm.onrender.com/claim/thecode-render-sponsorship?tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cc1aec0b-e9d2-4a50-9f8a-4086d8cb1af8/render-workflows_-_Hazal_Mestci__3_.jpg?t=1796415085" /></a></p>
+<hr />
+<p>Apps and agents increasingly need to run long-running background tasks but serverless is too restrictive, and managing workers and queues by hand is a headache. <a href="https://credits-portal-mmdm.onrender.com/claim/thecode-render-sponsorship?tcad=1"><strong>Render Workflows</strong></a> gives you the best of both in a lightweight SDK.</p>
+<p><strong>With Render Workflows, you can:</strong></p>
+<ul>
+<li>
+<p>Define tasks in a few lines of code and chain them into long-running, distributed workflows</p>
+</li>
+<li>
+<p>Launch agents and batch jobs on demand, without spinning up infrastructure</p>
+</li>
+<li>
+<p>Let Render handle queuing, orchestration, and retries automatically</p>
+</li>
+</ul>
+<p><a href="https://credits-portal-mmdm.onrender.com/claim/thecode-render-sponsorship?tcad=1"><strong>Try it today and get $50 in credits</strong></a> to run your first workflow.</p>
+<hr />
+<h5><strong>IN THE KNOW</strong></h5>
+<h2><strong>W</strong><strong>hat’s trending on socials and headlines</strong></h2>
+<p><a href="https://archive.codenewsletter.ai/2128579157798117832"><img alt="Click here to watch our meme of the day." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/4ac37db2-87b7-49fd-8cb4-6107155d027a/Untitled_Design__3_.jpg?t=1796628385" /></a>
+<em>Click here to watch our meme of the day.</em></p>
+<hr />
+<ul>
+<li>
+<p><strong>Shaky Math:</strong> After last week's NSA encryption warning, Anthropic and OpenAI's <a href="https://archive.codenewsletter.ai/2129264898932899987"><strong>joint statement</strong></a> reveals what set it off. Both say there's no immediate threat, yet they're fast-tracking their migration (9.7M views).</p>
+</li>
+<li>
+<p><strong>Dev Perks:</strong> If you maintain or contribute to open source, check out Anthropic's six-month <a href="https://archive.codenewsletter.ai/2128602676602740779">$200/month plan giveaway</a>. Here are 10 Claude Code <a href="https://archive.codenewsletter.ai/2128934718662172914"><strong>desktop updates</strong></a> to use it with (1M views).</p>
+</li>
+<li>
+<p><strong>December Playbook:</strong> A co-founder of the company that became Lyft shared every agentic engineering hack he knows. <a href="https://archive.codenewsletter.ai/2129343316210950197"><strong>Here’s the full list</strong></a> (3.1K bookmarks).</p>
+</li>
+<li>
+<p><strong>Encryption History:</strong> Before everyone panics about the cryptography news, a professor with a post-quantum PhD mapped how we got here. His bigger worry goes <a href="https://archive.codenewsletter.ai/2128360832358641836"><strong>beyond quantum computers</strong></a> (4M views).</p>
+</li>
+<li>
+<p><strong>Docs Diet:</strong> A Grok Bot engineer at SpaceXSI <a href="https://archive.codenewsletter.ai/2128593148456898836"><strong>shared a prompt</strong></a> that makes agents prove which instructions earn context space (2.6M views).</p>
+</li>
+<li>
+<p><strong>IRS Cheatsheet:</strong> The Teachable and Carry founder shared 386 US tax breaks for 2026. <a href="https://archive.codenewsletter.ai/2129732592224333825"><strong>Paste the agent-ready version</strong></a> into your coding agent with your return to see what applies (12K bookmarks).</p>
+</li>
+<li>
+<p><strong>GitHub Wrapped:</strong> Our engineering team built a tool that turns your GitHub username into a <a href="https://thecode-wrapped.netlify.app/">year-in-code recap</a>, complete with your longest streak, top languages, and a card you can share.</p>
+</li>
+</ul>
+<hr />
+<h2><strong>Engineering podcasts you should watch</strong></h2>
+<ul>
+<li>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g"><strong>How Sam Altman sees the next three years:</strong> </a> The OpenAI CEO joins a16z's Ben Horowitz and Erik Torenberg to explain why AI's breakout year in math forced the post-quantum rush and why he can't predict 2029. Short on time? <a href="https://archive.codenewsletter.ai/2129689052505153813"><strong>Read these takeaways.</strong></a></p>
+</li>
+<li>
+<p><a href="https://archive.codenewsletter.ai/2129624145013133504"><strong>How forward deployed engineering became tech's hottest job:</strong> </a> Serval's founding forward deployed engineer Jack Gaul tells Lenny Rachitsky why AI companies are hiring for the role and how engineers can get into it.</p>
+</li>
+</ul>
+<p><strong>P.S.</strong> We'd love to know which stories you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h5><strong>TOP &amp; TRENDING RESOURCES</strong></h5>
+<p><a href="https://www.youtube.com/watch?v=O7DN7V65F4k"><img alt="Click here to watch the tutorial." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9d047647-dff5-45e3-ac53-50a470adc8ec/Thumbnail__75_.jpg?t=1796632218" /></a>
+<em>Click here to watch the tutorial.</em></p>
+<hr />
+<p><a id="top-tutorial"></a></p>
+<h3><strong>Top Tutorial</strong></h3>
+<p><a href="https://www.youtube.com/watch?v=O7DN7V65F4k"><strong>How a senior software engineer runs 5 parallel agents without conflicts:</strong> </a><strong> </strong>A former Google engineer breaks down how she runs up to five parallel agents in the Claude Code desktop app. She isolates each session in its own git worktree and pairs detailed upfront prompts with automated verification loops.</p>
+<hr />
+<p><a id="top-repo"></a></p>
+<h3><strong>Top Repo</strong></h3>
+<p><a href="https://github.com/clipy-recorder/clipy"><strong>Show Claude Code a bug instead of explaining it:</strong> </a> This repo (Clipy) lets Claude Code "watch" screen recordings, pulling transcripts and screenshots from the exact moments you clicked so it can see what broke. <a href="https://www.youtube.com/watch?v=njPRcmuwZrA"><strong>See how it works.</strong></a></p>
+<hr />
+<h3><strong>Trending Cookbook</strong></h3>
+<p><a href="https://archive.codenewsletter.ai/2129172152725238057"><strong>How to write better docs (by a former AWS engineer):</strong> </a> Agents, not humans, will soon be the primary readers of your API docs. If they're messy or outdated, agents can't use them. This guide shows you how to write, organize, and automate agent-ready docs.</p>
+<hr />
+<p><strong>P.S.</strong> We'd love to know which resources you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h5><strong>IN CASE YOU MISSED IT</strong></h5>
+<h3><strong>Our most-clicked story from Friday</strong></h3>
+<p>After a SpaceXAI engineer's 12 prompting terms went viral last week, a Cognition engineer built on her list with <a href="https://archive.codenewsletter.ai/2128495811449491895"><strong>23 backend terms</strong></a> for sturdier systems.</p>
+<hr />
+<h3><strong>Whenever you're ready to dive deeper</strong></h3>
+<p>If you enjoyed this newsletter, you should definitely check out our IT and cybersecurity newsletters. Subscribe using the links below:</p>
+<ul>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/d2a465f5-6c1f-44f8-8380-5acad96cdaa7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Fthecode-cybersecurity.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The Code Cybersecurity</strong></a></p>
+</li>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/c8e380c2-717a-4ce2-8531-bf4e67c35ad7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Ftheitcode.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The IT Code</strong></a></p>
+</li>
+</ul>
+<p>We put together 20+ hands-on guides covering coding agents, agentic engineering, and leadership frameworks to help you level up your career. You can <a href="https://codenewsletter.ai/guides">get them here</a>.</p>
+<hr />
+<p><strong>Advertise with us:</strong> Join companies like Google, IBM, and Datadog. Showcase your product to our 400K+ engineers and 150K+ followers on socials. <a href="https://www.passionfroot.me/the-code?"><strong>Get in touch.</strong></a></p>
+<hr />
+<p>You can also reply directly to this email if you have suggestions, feedback, or questions.</p>
+<p>Until next time — The Code team</p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>

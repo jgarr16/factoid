@@ -1,8 +1,165 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sweep": "2025-09-08 → 2026-12-07",
   "entries": [
+    {
+      "uid": "32fb25bf280478268fc9e4354e594d281febe90413b70b7213201c637c0fef29",
+      "id": 1659,
+      "title": "Felix Rieseberg's post on prompting models to write less like machines",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-07",
+          "time": "23:11",
+          "headline": "TODAY IN AI",
+          "href": "newsletters/2026-12-07_newsletter_superhuman_ai.md",
+          "anchor": "today-in-ai"
+        }
+      ],
+      "prose": [
+        "Anthropic's Felix Rieseberg published a short technique for using a model as an editor of its own draft, cutting the tells that make output read as AI-written. That second pass fits Hermes-generated reports and emails, and you can run it against a local Ollama model rather than adding a hosted writing service."
+      ],
+      "links": [
+        {
+          "label": "The Slop Machine Is a Great Editor",
+          "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+        }
+      ]
+    },
+    {
+      "uid": "b07638e8f78d76ea1981f40784a254d6be9314d6bd7fd97aaf8fe9a009830587",
+      "id": 1658,
+      "title": "Juice-1 is a second-pass design model that polishes a chatbot's first UI drafts",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-07",
+          "time": "23:11",
+          "headline": "TODAY IN AI",
+          "href": "newsletters/2026-12-07_newsletter_superhuman_ai.md",
+          "anchor": "today-in-ai"
+        }
+      ],
+      "prose": [
+        "Juice-1 is a hosted model from ex-Anthropic engineer Pietro Schirano that takes a chatbot's initial landing pages and slides and reworks them with more design sense; its claims aren't independently verified. The two-stage pattern is the takeaway — draft locally on the 4090s, then run a cheap second pass for polish instead of paying a frontier model to do both."
+      ],
+      "links": []
+    },
+    {
+      "uid": "c6ae7e1ace407eb1d882b71793fdb31be6d9440dddea279d16786fdf34c46f2e",
+      "id": 1657,
+      "title": "One git worktree per agent keeps five parallel Claude Code sessions from colliding",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-07",
+          "time": "22:03",
+          "headline": "**Top Tutorial**",
+          "href": "newsletters/2026-12-07_newsletter_the_code.md",
+          "anchor": "top-tutorial"
+        }
+      ],
+      "prose": [
+        "A former Google engineer walks through running five concurrent agents in the Claude Code desktop app, isolating each session in its own git worktree with detailed upfront prompts and automated verification loops. The isolation pattern transfers directly to Hermes running several jobs against the same repo."
+      ],
+      "links": [
+        {
+          "label": "Tutorial video",
+          "url": "https://www.youtube.com/watch?v=O7DN7V65F4k"
+        }
+      ]
+    },
+    {
+      "uid": "3e0949de21965ad1a60c125142549c546b43ddcb763f1fb9ac5515b8665bca74",
+      "id": 1656,
+      "title": "Clipy lets Claude Code watch a screen recording of the bug instead of reading about it",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-07",
+          "time": "22:03",
+          "headline": "**Top Repo**",
+          "href": "newsletters/2026-12-07_newsletter_the_code.md",
+          "anchor": "top-repo"
+        }
+      ],
+      "prose": [
+        "The repo records your clicks and hands Claude Code transcripts plus screenshots from the exact moments you clicked, so the agent sees what broke. Handy for those Hermes failures that are far faster to demonstrate once than to describe in a prompt."
+      ],
+      "links": [
+        {
+          "label": "GitHub repo",
+          "url": "https://github.com/clipy-recorder/clipy"
+        },
+        {
+          "label": "Demo video",
+          "url": "https://www.youtube.com/watch?v=njPRcmuwZrA"
+        }
+      ]
+    },
+    {
+      "uid": "d04ec1fa78fcca3a8f63e98081d554b7282e90e825a24a547d1413f384fc95c0",
+      "id": 1655,
+      "title": "Warp publishes the risk rubric and skill file its agents use to grade pull requests",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-07",
+          "time": "22:03",
+          "headline": "**A former Google principal engineer shares the 8 next hard problems in software engineering, and his plan to fix them:**",
+          "href": "newsletters/2026-12-07_newsletter_the_code.md",
+          "anchor": "a-former-google-principal-engineer-shares-the-8-next-hard-problems-in-"
+        }
+      ],
+      "prose": [
+        "Warp's agents rate each change low, medium or high risk before merge, and both the rubric and its merge-risk SKILL.md are public. That is a liftable guardrail for Hermes: score agent-generated diffs automatically and let the low-risk ones through without you reading them first."
+      ],
+      "links": [
+        {
+          "label": "Warp blog",
+          "url": "https://www.warp.dev/blog/agent-risk-assessment-code-review"
+        },
+        {
+          "label": "merge-risk SKILL.md",
+          "url": "https://github.com/warpdotdev/common-skills/blob/main/.agents/skills/merge-risk/SKILL.md"
+        }
+      ]
+    },
+    {
+      "uid": "3b0eb678c51a702be3091de1aeed95efa2e3a3ac767dd82e9d495218dc705b84",
+      "id": 1654,
+      "title": "Microsoft's Freehand open-sources a one-tool coding harness that halves agent cost",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-07",
+          "time": "22:03",
+          "headline": "",
+          "href": "newsletters/2026-12-07_newsletter_the_code.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Freehand swaps the long system prompts and 20-plus tool definitions in Codex and Claude Code for a single bash tool and a roughly 200-word prompt; Microsoft Research reports average task cost dropping from $7.34 to $3.73 with higher scores. Worth benchmarking against how Hermes wires its tools, but it ships no sandbox, so run it in a container before it touches the 4090 box."
+      ],
+      "links": [
+        {
+          "label": "GitHub repo",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        {
+          "label": "Docs",
+          "url": "https://microsoft.github.io/FreeHand/"
+        }
+      ]
+    },
     {
       "uid": "c233c8f28e42994b27e53f11fcf7e51c75ed88f307e66aafede1e8f6f1025214",
       "id": 1653,
