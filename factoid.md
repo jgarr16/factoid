@@ -1,11 +1,190 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-07"
-updated: "2026-12-08"
-sources: "Superhuman AI, The Code, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Batch, The Economist, Future Tools, The Frontier, Benedict Evans, The Product Compass, Indicator, DeepLearning.AI, OpenRouter Team, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-09"
+updated: "2026-12-09"
+sources: "Benedict Evans, Superhuman AI, The Product Compass, The Code, Indicator, OpenRouter Team, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Batch, The Economist, Future Tools, The Frontier, DeepLearning.AI, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1673. Agencies and big tech push to accelerate post-quantum encryption migration**
+*🔒 Privacy & local tooling*
+*🗞 Benedict Evans · 2026-12-09 00:15 KST — ["Cryptography"](newsletters/2026-12-09_newsletter_benedict_evans.md#cryptography)*
+
+US and UK intelligence agencies plus major tech firms urged moving to post-quantum encryption faster, days after Anthropic described a theoretical weakness in one PQE scheme. If you self-host TLS, SSH and VPN endpoints, start checking which of your services already offer hybrid PQ key exchange, rather than waiting for a forced cutover.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1672. Amazon ships an open-source frontier model that tops the open-weight rankings**
+*🧠 Open / efficient / local models*
+*🗞 Benedict Evans · 2026-12-09 00:15 KST — ["The week in AI"](newsletters/2026-12-09_newsletter_benedict_evans.md#the-week-in-ai)*
+
+Amazon released an open-source model that now leads other open models, though it still trails the closed frontier labs. It is worth pulling into your Ollama box to benchmark against your current daily driver, and it confirms that open weights keep closing the gap for Hermes-style automation that never leaves the house.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1671. Gemini 4 Neon in Antigravity builds a self-contained landing page from one prompt**
+*⚙️ LLM tooling & SDKs*
+*🗞 Superhuman AI · 2026-12-08 23:10 KST — ["**How to create a responsive HTML landing page with Gemini 4 Neon**"](newsletters/2026-12-08_newsletter_superhuman_ai.md#how-to-create-a-responsive-html-landing-page-with-gemini-4-neon)*
+
+Google's Antigravity IDE, pointed at an empty project folder with your assets, generates plain HTML/CSS/JS you preview locally, then refines it through targeted follow-ups. The transferable part is the prompt shape: seed assets, iterate on specifics, then demand a final accessibility and performance pass. Same pattern works on any HTML you have a local model write.
+
+- [Google Antigravity](https://antigravity.google/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1670. OpenPencil is an open-source, Figma-compatible AI design workspace**
+*🔒 Privacy & local tooling*
+*🗞 [Superhuman AI · 2026-12-08 23:10 KST](newsletters/2026-12-08_newsletter_superhuman_ai.md)*
+
+A browser-based design tool that generates and edits UI with AI and opens Figma files, released as open source you can host yourself. Files and screenshots stay on your own machine instead of a design SaaS, which matters if you mock up Hermes dashboards or a local console. Check the license and self-host instructions before relying on it.
+
+- [OpenPencil](https://openpencil.dev/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1669. Notion, Nvidia, Microsoft and OpenAI propose a shared context format for agents**
+*🏗️ Agent plumbing & production stacks*
+*🗞 Superhuman AI · 2026-12-08 23:10 KST — ["**TODAY IN AI**"](newsletters/2026-12-08_newsletter_superhuman_ai.md#today-in-ai)*
+
+Four vendors published a letter proposing "interoperable context" — a common way to carry instructions, plugins and skills between agent tools. It's a spec, not shipping code, but it is exactly the plumbing Hermes would need to hand work off to anything other than itself. Worth reading now, while the shape is still negotiable.
+
+- [Letter](https://interoperable-context.org/letter)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1668. Keep an agent alive by ending each turn with a scheduled wake-up call**
+*⚡ Productivity & agent follow-through*
+*🗞 The Product Compass · 2026-12-08 22:56 KST — ["**4. How Proactive Agents Work: Six Traits Under the Hood**"](newsletters/2026-12-08_newsletter_the_product_compass.md#4-how-proactive-agents-work-six-traits-under-the-hood)*
+
+Instead of letting the loop stop when the agent believes it is finished, have it terminate in a tool call that re-queues itself in ten minutes or whenever it next needs to check its work. That suits Hermes directly: a persistent session on the 4090s can ride out long jobs and report back, rather than stalling until you re-prompt it.
+
+- [Proactive AI Agents: The Complete Guide](https://open.substack.com/pub/huryn/p/proactive-ai-agents)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1667. A periodic "dreaming" pass lets an agent find work between user turns**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Product Compass · 2026-12-08 22:56 KST — ["**4. How Proactive Agents Work: Six Traits Under the Hood**"](newsletters/2026-12-08_newsletter_the_product_compass.md#4-how-proactive-agents-work-six-traits-under-the-hood)*
+
+Cursor's first PM describes agents that wake on a timer, re-read markdown notes on what you care about, and sweep connected tools for anything that changed before deciding to act or message you. For Hermes this is a cheap way to add self-starting behaviour, and the sweep can run against your local Ollama models so goals and file contents never leave the box.
+
+- [Proactive AI Agents: The Complete Guide](https://open.substack.com/pub/huryn/p/proactive-ai-agents)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1666. Philipp Schmid finds agents can finish correctly and still waste tokens**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-08 22:31 KST — ["Engineering podcasts you should watch"](newsletters/2026-12-08_newsletter_the_code.md#engineering-podcasts-you-should-watch)*
+
+In an AI Engineer talk, Google DeepMind's Philipp Schmid compares four agent harnesses across roughly 350 tasks and shows a run can be correct yet still burn far more tokens than needed. Useful before pruning Hermes' tool loop, since his conclusion is usually less scaffolding, not more.
+
+- [Talk: deleting 90% of an agent harness](https://www.youtube.com/watch?v=AnUH-wLTizU)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1665. Huntley's 300-line guide walks through building a coding agent from scratch**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-08 22:31 KST — ["Most software engineering teams have no time to experiment with AI. Here's what it costs and how to fix it:"](newsletters/2026-12-08_newsletter_the_code.md#most-software-engineering-teams-have-no-time-to-experiment-with-ai-her)*
+
+Geoffrey Huntley published a step-by-step walkthrough for building a minimal coding agent — a model called in a loop with context and tools — as the baseline skill he argues every engineer now needs. It is a short, concrete reference for structuring Hermes' own loop without pulling in a framework.
+
+- [Build your own agent](https://ghuntley.com/agent/)
+- [Why he thinks teams get replaced](https://ghuntley.com/replaced/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1664. Cohere Transcribe 2 is an open-weight speech-to-text model you can self-host**
+*🗣️ Voice · TTS & STT*
+*🗞 [The Code · 2026-12-08 22:31 KST](newsletters/2026-12-08_newsletter_the_code.md)*
+
+Cohere released Transcribe 2, an open-weight ASR model that now leads Hugging Face's Open ASR Leaderboard, with word-level timestamps and automatic language detection; Cohere claims one H100 handles over an hour of audio per second. Self-hosting it puts local transcription of voice notes and meeting audio on your two-4090 box with nothing leaving the network.
+
+- [Cohere: Transcribe 2](https://cohere.com/blog/transcribe-2)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1663. AIWhisperer chunks oversized documents for LLM upload and scrubs names first**
+*🔒 Privacy & local tooling*
+*🗞 Indicator · 2026-12-08 21:07 KST — ["Henk van Ess"](newsletters/2026-12-08_newsletter_indicator.md#henk-van-ess)*
+
+Henk van Ess's tool splits very large files so an LLM can ingest them, and can strip sensitive names and entities before analysis. The scrub happens before the upload rather than after, which is the only ordering that matters if a document ever has to leave the workstation.
+
+- [voelspriet/aiwhisperer](https://github.com/voelspriet/aiwhisperer)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1662. Funes uses an LLM to pull structured people lists off the open web**
+*⚙️ LLM tooling & SDKs*
+*🗞 [Indicator · 2026-12-08 21:07 KST](newsletters/2026-12-08_newsletter_indicator.md) — "AI"*
+
+OpenSanctions released a free pipeline that extracts lists of politicians and other named people from web pages into structured records. It is a working reference implementation for entity extraction you can repoint at a local model, which is the plumbing Hermes needs for watchlist and monitoring jobs.
+
+- [opensanctions/funes](https://github.com/opensanctions/funes)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1661. Nuditag classifies images and video as NSFW entirely on your own machine**
+*🔒 Privacy & local tooling*
+*🗞 Indicator · 2026-12-08 21:07 KST — ["Imagery & geolocation"](newsletters/2026-12-08_newsletter_indicator.md#imagery-geolocation)*
+
+An open-source ICIJ tool that tags images and video as NSFW or SFW locally, no upload required. It is the pattern your 4090 box should default to: screening a scraped media dump before anything crosses the network, with no API keys involved.
+
+- [ICIJ/nuditag](https://github.com/ICIJ/nuditag)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1660. OpenRouter's new DPA makes regional routing self-serve but exempts tools from ZDR**
+*🔒 Privacy & local tooling*
+*🗞 OpenRouter Team · 2026-12-08 19:38 KST — ["Data Processing Agreement"](newsletters/2026-12-08_newsletter_openrouter.md#data-processing-agreement)*
+
+OpenRouter's revised DPA (effective 10 January 2027) makes regional routing self-serve and blocks EU/UK/Swiss personal data from the US API. It also says zero data retention does not cover content sent to web search, plugins or tools. Only relevant if Hermes falls back to OpenRouter; the ZDR carve-out for enabled tools is the detail that bites, while his local Ollama path sidesteps it entirely.
+
+- [OpenRouter DPA](https://openrouter.ai/data-processing-agreement)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1659. Felix Rieseberg's post on prompting models to write less like machines**
 *⚡ Productivity & agent follow-through*
