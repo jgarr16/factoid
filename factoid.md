@@ -1,11 +1,127 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-09"
-updated: "2026-12-09"
-sources: "Benedict Evans, Superhuman AI, The Product Compass, The Code, Indicator, OpenRouter Team, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Batch, The Economist, Future Tools, The Frontier, DeepLearning.AI, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-10"
+updated: "2026-12-10"
+sources: "DeepLearning.AI, Future Tools, Superhuman AI, The Code, Indicator, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Batch, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1682. Free DeepLearning.AI course scores web apps for agent-readiness and covers WebMCP**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [DeepLearning.AI · 2026-12-10 02:25 KST](newsletters/2026-12-10_newsletter_deeplearning_ai.md)*
+
+This is a free short course on grading how easily an AI agent can drive a website, fixing the sticking points, then re-running the score — plus WebMCP, which exposes app actions as callable tools instead of click paths. Useful if Hermes ever has to operate a web UI, or if he exposes his own self-hosted services to agents. The email is only a syllabus and enroll link, so the substance is in the lessons.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1681. Black Forest Labs releases FLUX 3.1 Image with 3-second generation**
+*🧠 Open / efficient / local models*
+*🗞 [Future Tools · 2026-12-10 02:01 KST](newsletters/2026-12-10_newsletter_future_tools.md)*
+
+Black Forest Labs shipped FLUX 3.1 Image, which it calls its fastest frontier image model at roughly three seconds per generation. Worth pulling onto the two-4090 box to check whether those speeds survive local weights and whether it can slot into Hermes image jobs without a cloud round-trip.
+
+- [FLUX 3.1 announcement](https://bfl.ai/blog/flux-3-1)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1680. Nano Banana 3's prompting rules transfer to local image editors**
+*📡 Also worth knowing*
+*🗞 Superhuman AI · 2026-12-09 23:10 KST — ["**The biggest AI news and breakthroughs this week**"](newsletters/2026-12-09_newsletter_superhuman_ai.md#the-biggest-ai-news-and-breakthroughs-this-week)*
+
+Google's new image model adds layered editing, transparent backgrounds and 8K upscaling, and ships with a free prompting guide. Its three rules — target one element per edit, end with a 'keep' clause, upscale only at the end — apply just as well to inpainting in Flux or SDXL on your own box. The model itself is cloud-only, so treat it as a benchmark.
+
+- [Prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana)
+- [Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1679. Claude's QuickBooks connector gives read/write access to the ledger**
+*⚡ Productivity & agent follow-through*
+*🗞 Superhuman AI · 2026-12-09 23:10 KST — ["**How to reconcile your bank account from inside a Claude chat**"](newsletters/2026-12-09_newsletter_superhuman_ai.md#how-to-reconcile-your-bank-account-from-inside-a-claude-chat)*
+
+Anthropic's Intuit QuickBooks connector now gives Claude full read and write access to a company's general ledger, and the tutorial walks through reconciling a bank statement in-chat. Worth copying for Hermes: every proposed match and adjustment waits for explicit per-change approval before anything saves. It also means uploading statements to a cloud model, not your 4090s.
+
+- [QuickBooks in Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1678. OpenBot runs an always-on multi-agent team on a cheap Linux VPS**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-09 22:30 KST — ["Top Tutorial"](newsletters/2026-12-09_newsletter_the_code.md#top-tutorial)*
+
+The tutorial sets up OpenBot on a VPS against free or paid OpenAI-compatible endpoints, scheduling routines and chaining agents without cloud lock-in. Because it speaks the OpenAI API, you can point it at Ollama on the 4090s and keep the inference on your own hardware.
+
+- [OpenBot tutorial](https://www.youtube.com/watch?v=8vo9fHFuTJs)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1677. LangChain's guide to keeping persistent agents from drifting silently**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-09 22:30 KST — ["Trending Cookbook"](newsletters/2026-12-09_newsletter_the_code.md#trending-cookbook)*
+
+LangChain's cookbook walks through durable runtimes, trace evaluation and guardrails for agents that run over days rather than single turns. It matters if your Hermes jobs are meant to survive restarts and failures — the guardrail and tracing patterns are the part worth copying into your own runtime.
+
+- [LangChain cookbook](https://www.langchain.com/blog/building-persistent-agents)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1676. A former AWS engineer replaced his Claude subscription with a local 27B model**
+*🧠 Open / efficient / local models*
+*🗞 The Code · 2026-12-09 22:30 KST — ["A former AWS engineer says developers need a plan for when AI subscriptions get expensive. Here's his:"](newsletters/2026-12-09_newsletter_the_code.md#a-former-aws-engineer-says-developers-need-a-plan-for-when-ai-subscrip)*
+
+Alec Potluri's post lays out the traits that make a small open model good enough for real infrastructure work — fits on one consumer card, reads screenshots, holds a full session in context — plus the scheduler he uses to queue agents onto a single GPU. That maps directly onto your 4090 box: one lane, jobs queued, hosted models only for the heavy lifting.
+
+- [Potluri's post](https://www.potluria.com/blog/local-models-are-good-enough-now)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1675. ROOST ships modular open-source trust and safety building blocks you can self-host**
+*🔒 Privacy & local tooling*
+*🗞 [Indicator · 2026-12-09 21:03 KST](newsletters/2026-12-09_newsletter_indicator.md)*
+
+ROOST is a nonprofit building modular, open-source trust and safety tools meant to drop into an existing stack instead of a rigid vendor service. Chess.com's T&S lead praises exactly that adaptivity, which is the useful part: if Hermes ever needs abuse triage or moderation components, you can run them locally rather than shipping data to a third party.
+
+- [ROOST](https://roost.tools/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1674. Otari by Mozilla AI gives agents one place to find models and tools**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Frontier · 2026-12-09 07:30 KST — ["The week in products"](newsletters/2026-12-09_newsletter_the_frontier.md#the-week-in-products)*
+
+Mozilla AI released Otari, an open-source layer that presents agents with a single catalogue of the models and tools they can call. For Hermes, that is a possible registry instead of hand-wiring each endpoint on the 4090 box. It is early and open source, so test it against local Ollama models before letting it route anything outbound.
+
+- [Product Hunt launch](https://www.producthunt.com/posts/otari-by-mozilla-ai?utm_campaign=59138_2026-12-08&utm_medium=newsletter&utm_source=Frontier&utm_term=editorial)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1673. Agencies and big tech push to accelerate post-quantum encryption migration**
 *🔒 Privacy & local tooling*

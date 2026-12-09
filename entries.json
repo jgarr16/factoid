@@ -1,8 +1,232 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
-  "sweep": "2025-09-08 → 2026-12-09",
+  "updated": "2026-12-10",
+  "sweep": "2025-09-08 → 2026-12-10",
   "entries": [
+    {
+      "uid": "6388daea601dc79778804f9f80d35255df6f86bb0e86d10b0a9dee5c0c92559e",
+      "id": 1682,
+      "title": "Free DeepLearning.AI course scores web apps for agent-readiness and covers WebMCP",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "DeepLearning.AI",
+          "date": "2026-12-10",
+          "time": "02:25",
+          "headline": "",
+          "href": "newsletters/2026-12-10_newsletter_deeplearning_ai.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "This is a free short course on grading how easily an AI agent can drive a website, fixing the sticking points, then re-running the score — plus WebMCP, which exposes app actions as callable tools instead of click paths. Useful if Hermes ever has to operate a web UI, or if he exposes his own self-hosted services to agents. The email is only a syllabus and enroll link, so the substance is in the lessons."
+      ],
+      "links": []
+    },
+    {
+      "uid": "634b5197c0c0b4faec465f653080374587519135b4d3369d9e640710d79b8cb3",
+      "id": 1681,
+      "title": "Black Forest Labs releases FLUX 3.1 Image with 3-second generation",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "Future Tools",
+          "date": "2026-12-10",
+          "time": "02:01",
+          "headline": "",
+          "href": "newsletters/2026-12-10_newsletter_future_tools.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Black Forest Labs shipped FLUX 3.1 Image, which it calls its fastest frontier image model at roughly three seconds per generation. Worth pulling onto the two-4090 box to check whether those speeds survive local weights and whether it can slot into Hermes image jobs without a cloud round-trip."
+      ],
+      "links": [
+        {
+          "label": "FLUX 3.1 announcement",
+          "url": "https://bfl.ai/blog/flux-3-1"
+        }
+      ]
+    },
+    {
+      "uid": "f37d887b8842b68f82cab579af0e5e3718e4391d8f1acb3f59c68e35a06a0cbe",
+      "id": 1680,
+      "title": "Nano Banana 3's prompting rules transfer to local image editors",
+      "theme": "📡 Also worth knowing",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-09",
+          "time": "23:10",
+          "headline": "**The biggest AI news and breakthroughs this week**",
+          "href": "newsletters/2026-12-09_newsletter_superhuman_ai.md",
+          "anchor": "the-biggest-ai-news-and-breakthroughs-this-week"
+        }
+      ],
+      "prose": [
+        "Google's new image model adds layered editing, transparent backgrounds and 8K upscaling, and ships with a free prompting guide. Its three rules — target one element per edit, end with a 'keep' clause, upscale only at the end — apply just as well to inpainting in Flux or SDXL on your own box. The model itself is cloud-only, so treat it as a benchmark."
+      ],
+      "links": [
+        {
+          "label": "Prompting guide",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        },
+        {
+          "label": "Nano Banana 3",
+          "url": "https://deepmind.google/models/nano-banana/nano-banana-3/"
+        }
+      ]
+    },
+    {
+      "uid": "42b894f94a211817e8680221ae6dcac04e3792ee46ec889f65571f07810e5844",
+      "id": 1679,
+      "title": "Claude's QuickBooks connector gives read/write access to the ledger",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-09",
+          "time": "23:10",
+          "headline": "**How to reconcile your bank account from inside a Claude chat**",
+          "href": "newsletters/2026-12-09_newsletter_superhuman_ai.md",
+          "anchor": "how-to-reconcile-your-bank-account-from-inside-a-claude-chat"
+        }
+      ],
+      "prose": [
+        "Anthropic's Intuit QuickBooks connector now gives Claude full read and write access to a company's general ledger, and the tutorial walks through reconciling a bank statement in-chat. Worth copying for Hermes: every proposed match and adjustment waits for explicit per-change approval before anything saves. It also means uploading statements to a cloud model, not your 4090s."
+      ],
+      "links": [
+        {
+          "label": "QuickBooks in Claude",
+          "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+        }
+      ]
+    },
+    {
+      "uid": "c847eaa9f3be7c0ade19b4ffe1ea97d23e53f3005bfc8027d4c0536ced418a0f",
+      "id": 1678,
+      "title": "OpenBot runs an always-on multi-agent team on a cheap Linux VPS",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-09",
+          "time": "22:30",
+          "headline": "Top Tutorial",
+          "href": "newsletters/2026-12-09_newsletter_the_code.md",
+          "anchor": "top-tutorial"
+        }
+      ],
+      "prose": [
+        "The tutorial sets up OpenBot on a VPS against free or paid OpenAI-compatible endpoints, scheduling routines and chaining agents without cloud lock-in. Because it speaks the OpenAI API, you can point it at Ollama on the 4090s and keep the inference on your own hardware."
+      ],
+      "links": [
+        {
+          "label": "OpenBot tutorial",
+          "url": "https://www.youtube.com/watch?v=8vo9fHFuTJs"
+        }
+      ]
+    },
+    {
+      "uid": "7a0440d38feada7586f350a940338a6900223aa4ed8eaef12c4ac65027056b59",
+      "id": 1677,
+      "title": "LangChain's guide to keeping persistent agents from drifting silently",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-09",
+          "time": "22:30",
+          "headline": "Trending Cookbook",
+          "href": "newsletters/2026-12-09_newsletter_the_code.md",
+          "anchor": "trending-cookbook"
+        }
+      ],
+      "prose": [
+        "LangChain's cookbook walks through durable runtimes, trace evaluation and guardrails for agents that run over days rather than single turns. It matters if your Hermes jobs are meant to survive restarts and failures — the guardrail and tracing patterns are the part worth copying into your own runtime."
+      ],
+      "links": [
+        {
+          "label": "LangChain cookbook",
+          "url": "https://www.langchain.com/blog/building-persistent-agents"
+        }
+      ]
+    },
+    {
+      "uid": "730890a8047f23d4a921dae83efbb100830dea3e618dd1c0cbd2012bb8a21525",
+      "id": 1676,
+      "title": "A former AWS engineer replaced his Claude subscription with a local 27B model",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-09",
+          "time": "22:30",
+          "headline": "A former AWS engineer says developers need a plan for when AI subscriptions get expensive. Here's his:",
+          "href": "newsletters/2026-12-09_newsletter_the_code.md",
+          "anchor": "a-former-aws-engineer-says-developers-need-a-plan-for-when-ai-subscrip"
+        }
+      ],
+      "prose": [
+        "Alec Potluri's post lays out the traits that make a small open model good enough for real infrastructure work — fits on one consumer card, reads screenshots, holds a full session in context — plus the scheduler he uses to queue agents onto a single GPU. That maps directly onto your 4090 box: one lane, jobs queued, hosted models only for the heavy lifting."
+      ],
+      "links": [
+        {
+          "label": "Potluri's post",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+        }
+      ]
+    },
+    {
+      "uid": "bf9e9e7021220dfc1b21743359a70a5a49c7e2a85d4cafdd9a1082f24fb607d5",
+      "id": 1675,
+      "title": "ROOST ships modular open-source trust and safety building blocks you can self-host",
+      "theme": "🔒 Privacy & local tooling",
+      "sources": [
+        {
+          "pub": "Indicator",
+          "date": "2026-12-09",
+          "time": "21:03",
+          "headline": "",
+          "href": "newsletters/2026-12-09_newsletter_indicator.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "ROOST is a nonprofit building modular, open-source trust and safety tools meant to drop into an existing stack instead of a rigid vendor service. Chess.com's T&S lead praises exactly that adaptivity, which is the useful part: if Hermes ever needs abuse triage or moderation components, you can run them locally rather than shipping data to a third party."
+      ],
+      "links": [
+        {
+          "label": "ROOST",
+          "url": "https://roost.tools/"
+        }
+      ]
+    },
+    {
+      "uid": "308789669371bb2e3a12ea8d18f346c3eb4f18973a3c872514562bb8fcd8168e",
+      "id": 1674,
+      "title": "Otari by Mozilla AI gives agents one place to find models and tools",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Frontier",
+          "date": "2026-12-09",
+          "time": "07:30",
+          "headline": "The week in products",
+          "href": "newsletters/2026-12-09_newsletter_the_frontier.md",
+          "anchor": "the-week-in-products"
+        }
+      ],
+      "prose": [
+        "Mozilla AI released Otari, an open-source layer that presents agents with a single catalogue of the models and tools they can call. For Hermes, that is a possible registry instead of hand-wiring each endpoint on the 4090 box. It is early and open source, so test it against local Ollama models before letting it route anything outbound."
+      ],
+      "links": [
+        {
+          "label": "Product Hunt launch",
+          "url": "https://www.producthunt.com/posts/otari-by-mozilla-ai?utm_campaign=59138_2026-12-08&utm_medium=newsletter&utm_source=Frontier&utm_term=editorial"
+        }
+      ]
+    },
     {
       "uid": "2a5fedd495d8766edf4df9d110ef32dd37fb2ec89fdd838241282cc5f61f4b35",
       "id": 1673,
