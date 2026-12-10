@@ -1,11 +1,64 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-10"
-updated: "2026-12-10"
-sources: "DeepLearning.AI, Future Tools, Superhuman AI, The Code, Indicator, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Batch, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+updated: "2026-12-11"
+sources: "Superhuman AI, The Code, DeepLearning.AI, Future Tools, Indicator, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Batch, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1686. Anthropic posted the prompt it used to find a dwarf planet in public data**
+*⚙️ LLM tooling & SDKs*
+*🗞 Superhuman AI · 2026-12-10 23:09 KST — ["**What’s trending on socials and headlines this week**"](newsletters/2026-12-10_newsletter_superhuman_ai.md#whats-trending-on-socials-and-headlines-this-week)*
+
+Anthropic published the research note and the actual prompt behind a crowdsourced hunt through public astronomical datasets that surfaced a new dwarf planet candidate. The prompt is a reusable pattern for making a model grind through a large archive and flag anomalies rather than answer one question. Worth running against your own local document dumps through Ollama, and it stays entirely on the two-4090 box.
+
+- [Anthropic research writeup](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1685. Tutorial compares local models by GPU budget for Ollama setups**
+*🧠 Open / efficient / local models*
+*🗞 The Code · 2026-12-10 22:31 KST — ["**Our most-clicked story from yesterday**"](newsletters/2026-12-10_newsletter_the_code.md#our-most-clicked-story-from-yesterday)*
+
+A walkthrough of the strongest current local models, sorted by the hardware each one actually fits on. Worth a skim before the next Ollama pull, since 48GB of VRAM across your two 4090s puts several 70B-class quantizations within reach.
+
+- [Local models tutorial](https://www.youtube.com/watch?v=GB_BtdCnAIE)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1684. Latte keeps a Mac awake through long coding-agent runs with the lid shut**
+*🛠️ Mac utilities worth a look*
+*🗞 The Code · 2026-12-10 22:31 KST — ["**Top Tool**"](newsletters/2026-12-10_newsletter_the_code.md#top-tool)*
+
+Latte stops a closed MacBook lid from suspending Claude Code, Codex, or Grok CLI sessions, monitors heat and battery, then sleeps the machine when the job finishes. Handy if you start a long agent run on a laptop and walk away; it does nothing for the two-4090 Linux box, where the real work happens.
+
+- [Latte](https://siplatte.com)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1683. Anthropic publishes the PR review rules behind its 7x merge rate**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-10 22:31 KST — ["**Anthropic's dev team ships 7x more code without breaking more things. Here's how they pick what humans review:**"](newsletters/2026-12-10_newsletter_the_code.md#anthropics-dev-team-ships-7x-more-code-without-breaking-more-things-he)*
+
+Anthropic documented how it gates Claude Code pull requests: a Code Review tuned on a year of real failures, plus a plain-English risk description the model uses to decide who reviews what. A companion solutions doc shows how to wire an AI reviewer into your own repo and treat sensitive folders like auth with a stricter check. That coarse-risk-then-strict-on-secrets pattern is worth copying into the review step of your Hermes automation.
+
+- [Claude Code review solutions doc](https://github.com/anthropics/claude-code-action/blob/main/docs/solutions.md)
+- [Anthropic's PR review post](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1682. Free DeepLearning.AI course scores web apps for agent-readiness and covers WebMCP**
 *🏗️ Agent plumbing & production stacks*

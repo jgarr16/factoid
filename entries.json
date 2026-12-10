@@ -1,8 +1,112 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sweep": "2025-09-08 → 2026-12-10",
   "entries": [
+    {
+      "uid": "1211cf156d1a1ffc0131e3c8a59df29c0b1b221fabb5d22e8069f3db98301527",
+      "id": 1686,
+      "title": "Anthropic posted the prompt it used to find a dwarf planet in public data",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-10",
+          "time": "23:09",
+          "headline": "**What’s trending on socials and headlines this week**",
+          "href": "newsletters/2026-12-10_newsletter_superhuman_ai.md",
+          "anchor": "whats-trending-on-socials-and-headlines-this-week"
+        }
+      ],
+      "prose": [
+        "Anthropic published the research note and the actual prompt behind a crowdsourced hunt through public astronomical datasets that surfaced a new dwarf planet candidate. The prompt is a reusable pattern for making a model grind through a large archive and flag anomalies rather than answer one question. Worth running against your own local document dumps through Ollama, and it stays entirely on the two-4090 box."
+      ],
+      "links": [
+        {
+          "label": "Anthropic research writeup",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+        }
+      ]
+    },
+    {
+      "uid": "e7cb44f05ce8f0bee8405b371f77eb1ecfbe88abb6db830de8a51e8d7546e7af",
+      "id": 1685,
+      "title": "Tutorial compares local models by GPU budget for Ollama setups",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-10",
+          "time": "22:31",
+          "headline": "**Our most-clicked story from yesterday**",
+          "href": "newsletters/2026-12-10_newsletter_the_code.md",
+          "anchor": "our-most-clicked-story-from-yesterday"
+        }
+      ],
+      "prose": [
+        "A walkthrough of the strongest current local models, sorted by the hardware each one actually fits on. Worth a skim before the next Ollama pull, since 48GB of VRAM across your two 4090s puts several 70B-class quantizations within reach."
+      ],
+      "links": [
+        {
+          "label": "Local models tutorial",
+          "url": "https://www.youtube.com/watch?v=GB_BtdCnAIE"
+        }
+      ]
+    },
+    {
+      "uid": "bd51267b131ec1f211d9a24b768e5e43fd149b9ed4838edcddecfa12a00a3351",
+      "id": 1684,
+      "title": "Latte keeps a Mac awake through long coding-agent runs with the lid shut",
+      "theme": "🛠️ Mac utilities worth a look",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-10",
+          "time": "22:31",
+          "headline": "**Top Tool**",
+          "href": "newsletters/2026-12-10_newsletter_the_code.md",
+          "anchor": "top-tool"
+        }
+      ],
+      "prose": [
+        "Latte stops a closed MacBook lid from suspending Claude Code, Codex, or Grok CLI sessions, monitors heat and battery, then sleeps the machine when the job finishes. Handy if you start a long agent run on a laptop and walk away; it does nothing for the two-4090 Linux box, where the real work happens."
+      ],
+      "links": [
+        {
+          "label": "Latte",
+          "url": "https://siplatte.com"
+        }
+      ]
+    },
+    {
+      "uid": "c5a55eaee21412f029ac51b2456c0f124c9aa70331d4406129a33dbd533cabf0",
+      "id": 1683,
+      "title": "Anthropic publishes the PR review rules behind its 7x merge rate",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-10",
+          "time": "22:31",
+          "headline": "**Anthropic's dev team ships 7x more code without breaking more things. Here's how they pick what humans review:**",
+          "href": "newsletters/2026-12-10_newsletter_the_code.md",
+          "anchor": "anthropics-dev-team-ships-7x-more-code-without-breaking-more-things-he"
+        }
+      ],
+      "prose": [
+        "Anthropic documented how it gates Claude Code pull requests: a Code Review tuned on a year of real failures, plus a plain-English risk description the model uses to decide who reviews what. A companion solutions doc shows how to wire an AI reviewer into your own repo and treat sensitive folders like auth with a stricter check. That coarse-risk-then-strict-on-secrets pattern is worth copying into the review step of your Hermes automation."
+      ],
+      "links": [
+        {
+          "label": "Claude Code review solutions doc",
+          "url": "https://github.com/anthropics/claude-code-action/blob/main/docs/solutions.md"
+        },
+        {
+          "label": "Anthropic's PR review post",
+          "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+        }
+      ]
+    },
     {
       "uid": "6388daea601dc79778804f9f80d35255df6f86bb0e86d10b0a9dee5c0c92559e",
       "id": 1682,
