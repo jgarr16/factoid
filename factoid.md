@@ -1,11 +1,103 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-10"
-updated: "2026-12-11"
-sources: "Superhuman AI, The Code, DeepLearning.AI, Future Tools, Indicator, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Batch, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-11"
+updated: "2026-12-12"
+sources: "Superhuman AI, The Batch, The Code, Indicator, DeepLearning.AI, Future Tools, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1693. Ideogram 4.6 Dev ships as an open-weight image model sized for a 24GB GPU**
+*🧠 Open / efficient / local models*
+*🗞 Superhuman AI · 2026-12-11 23:11 KST — ["**The biggest AI news and breakthroughs this week**"](newsletters/2026-12-11_newsletter_superhuman_ai.md#the-biggest-ai-news-and-breakthroughs-this-week)*
+
+Ideogram released 4.6 Dev as open weights that run on a single 24GB card, so it can be downloaded and served locally rather than rented by the image. Both 4090s clear that bar, giving you a second image pipeline that never leaves the workstation.
+
+- [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1692. Amazon releases Ergo, a 1.1-trillion-parameter open-weights coding model**
+*🧠 Open / efficient / local models*
+*🗞 [The Batch · 2026-12-11 23:03 KST](newsletters/2026-12-11_newsletter_the_batch.md)*
+
+Amazon released Ergo, a 1.1-trillion-parameter mixture-of-experts model with open weights under a custom license. It is far too large for a two-4090 Ollama box—the 4-bit build is 626 GB—so the practical route is testing it through Bedrock or SageMaker rather than local inference.
+
+- [Hugging Face weights](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VXg0qJ776SmrW1sp4F65QCrxVW8_npSB5YqKMzN44_Dbq3qgz0W7lCdLW6lZ3lMW8p0bdR2PylXBW5j9LQb7T3y51W5rxqxR8sdZ--M2NNkl2lHpwW6chXfd24HLG5N7zJkFDckFzZW3706rw8STlr3W7VHc494D15dyW6Cqt5F12BZyWW3fsyZh90L6BDW2-dr8b3tGPL5W5GG0Bh5bH6cwW4Cxs-S6bP5fBW96XSm34SsvxdW54TfhS2fGK4FW71f4_84CmT6YW2mBLp760d9T4W6Z0GdD4pxSbPW6-bljm4kg2y4W5QQsP-4BshdSW54fjx_8BqGLpW5vkDTt3CQlxhW2Vk2c84xp1mjW62Ztcm37D8mddlqr3Y04)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1691. Crew Chief makes Claude Code plan a task, get approval, then pick a model per step**
+*💸 Token & infra economics*
+*🗞 The Code · 2026-12-11 22:31 KST — ["Top Tool"](newsletters/2026-12-11_newsletter_the_code.md#top-tool)*
+
+It turns Claude Code into a manager that plans the work, waits for your sign-off, and routes each piece to Haiku, Sonnet or Opus rather than paying top-tier rates for everything. The routing idea transfers: the same plan-approve-assign split is how you'd spread tasks across small Qwen or GLM models on the 4090s.
+
+- [Crew Chief](https://crewchief-bay.vercel.app)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1690. A senior engineer's agentic setup runs parallel agents in separate git worktrees**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-11 22:31 KST — ["Top Tutorial"](newsletters/2026-12-11_newsletter_the_code.md#top-tutorial)*
+
+The walkthrough shows his whole loop: T3 Code and pstack to run agents side by side in isolated worktrees, models assigned by role, dictation instead of typing, safety hooks, and automated PR reviews. The worktree pattern maps directly onto Hermes — parallel agents that never collide on the same files — and the hook section is where two 4090s stay contained.
+
+- [Full setup tutorial](https://www.youtube.com/watch?v=OYc69C33No8)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1689. GitHub Copilot's /security-review flags injection bugs that tests still pass**
+*🤖 AI security & agent risk*
+*🗞 The Code · 2026-12-11 22:31 KST — ["A GitHub product director shares three checks for the AI bugs your tests can't see:"](newsletters/2026-12-11_newsletter_the_code.md#a-github-product-director-shares-three-checks-for-the-ai-bugs-your-tes)*
+
+GitHub added a /security-review command to Copilot and its coding agent that reads a diff, flags injection-style flaws like an agent pasting user input straight into a query, and proposes a fix; PR-level scanning plus a sweep of untouched files covers the rest. Agent-written code that passes tests is exactly the blind spot here, so this is worth wiring into your merge loop before Hermes output goes anywhere near production.
+
+- [GitHub blog post](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)
+- [Commit-to-production walkthrough](https://docs.github.com/en/code-security/tutorials/secure-code-from-commit-to-production)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1688. AI-assisted OSINT guide sets 17 principles for verifying and documenting AI use**
+*🤖 AI security & agent risk*
+*🗞 Indicator · 2026-12-11 21:20 KST — ["**Tools & Tips**"](newsletters/2026-12-11_newsletter_indicator.md#tools-tips)*
+
+The OSINT & AI Practitioner Working Group published a free guide with 17 principles for using AI in investigations, covering system evaluation, source and translation checks, case-data protection, and documentation. It is a practical checklist for keeping Hermes runs auditable and keeping sensitive case material off third-party models.
+
+- [Guidelines PDF](https://github.com/osintai-working-group/guidelines/blob/main/2026.12.01_guidelinesv2.pdf)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1687. URLDater estimates a webpage’s age from domain, SSL, and image timestamps**
+*📡 Also worth knowing*
+*🗞 Indicator · 2026-12-11 21:20 KST — ["**Tools & Tips**"](newsletters/2026-12-11_newsletter_indicator.md#tools-tips)*
+
+A free browser tool that estimates how old a webpage is by combining domain registration, SSL certificate, and image timestamp data has a new version. It gives you a quick provenance check before trusting a source or feeding it into Hermes, with no local install.
+
+- [URLDater](https://urldater.app)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1686. Anthropic posted the prompt it used to find a dwarf planet in public data**
 *⚙️ LLM tooling & SDKs*
