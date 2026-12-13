@@ -1,11 +1,76 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-11"
-updated: "2026-12-12"
-sources: "Superhuman AI, The Batch, The Code, Indicator, DeepLearning.AI, Future Tools, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Product Hunt Weekly, Compound With AI, Lonely Octopus, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-14"
+updated: "2026-12-14"
+sources: "Product Hunt Weekly, The Code, Superhuman AI, The Batch, Indicator, DeepLearning.AI, Future Tools, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Compound With AI, Lonely Octopus, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1698. Kilo Desktop runs several coding agents side by side in one window**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [Product Hunt Weekly · 2026-12-14 03:28 KST](newsletters/2026-12-14_newsletter_product_hunt_weekly.md)*
+
+A desktop app that puts multiple coding agents in parallel panes in a single window so you can compare their output rather than tab-hopping. It maps onto a Hermes-style split of one agent scaffolding while another reviews, provided you can point it at a local Ollama endpoint to keep code off hosted APIs.
+
+- [Kilo Desktop on Product Hunt](https://www.producthunt.com/posts/kilo-desktop?utm_campaign=59336_2026-12-13&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=featured)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1697. frugl checks whether an LLM will fit your memory budget before training**
+*⚙️ LLM tooling & SDKs*
+*🗞 [Product Hunt Weekly · 2026-12-14 03:28 KST](newsletters/2026-12-14_newsletter_product_hunt_weekly.md)*
+
+A compiler-based fine-tuning tool where you declare a memory ceiling and it tells you up front whether the model fits, and by how much it misses, instead of crashing partway through. That is exactly the arithmetic you want before burning hours on the two-4090 box.
+
+- [frugl on Product Hunt](https://www.producthunt.com/products/frugl-3?utm_campaign=59336_2026-12-13&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=editorial)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1696. Texthyper is an open-source read-it-later app with API and MCP hooks**
+*🔒 Privacy & local tooling*
+*🗞 [Product Hunt Weekly · 2026-12-14 03:28 KST](newsletters/2026-12-14_newsletter_product_hunt_weekly.md)*
+
+An open-source Instapaper replacement that saves articles for distraction-free reading, with APIs, MCP servers and full data export so anyone could take it over. Self-hosting the queue keeps your reading list off someone else's server, and the MCP hook lets Hermes pull saved articles into local summarisation on the 4090s.
+
+- [Texthyper on Product Hunt](https://www.producthunt.com/products/texthyper?utm_campaign=59336_2026-12-13&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=editorial)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1695. Cube's agent-skills plugin lets Claude Code build and validate data models**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-13 23:30 KST — ["**First, get Claude Code, Codex and Cursor on the same page**"](newsletters/2026-12-13_newsletter_the_code.md#first-get-claude-code-codex-and-cursor-on-the-same-page)*
+
+The plugin adds nine open-source skills so Claude Code can explore a model, write metric YAML on a dev branch, run cube validate and commit. The same MCP server config drops into Codex and Cursor. The pattern itself — definitions in git, validated in CI before merge — is portable to your Hermes workflows even without Cube.
+
+- [cube-agent-skills repo](https://github.com/cube-js/cube-agent-skills)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1694. Cube's open-source semantic layer gives every agent the same metric answers**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-13 23:30 KST — ["**Finally, automate this with agents**"](newsletters/2026-12-13_newsletter_the_code.md#finally-automate-this-with-agents)*
+
+Cube is an open-source semantic layer: metric definitions live as YAML in your repo, and agents query them over an MCP server instead of guessing from table names. It now adds Automations, background agents that draft definition and pre-aggregation fixes for your approval. You could run it on your own box and point Hermes at defined numbers rather than raw tables.
+
+- [Cube repo (self-hostable)](https://github.com/cube-js/cube)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1693. Ideogram 4.6 Dev ships as an open-weight image model sized for a 24GB GPU**
 *🧠 Open / efficient / local models*

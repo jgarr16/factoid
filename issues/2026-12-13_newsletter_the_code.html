@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>👀 How top devs stop agents from guessing — The Code</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="👀 How top devs stop agents from guessing — The Code" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Code</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>👀 How top devs stop agents from guessing</h1>
+<p class="meta">2026-12-13 · received 2026-12-13 23:30 +0900
+ · <a href="https://codenewsletter.ai/p/how-to-give-agents-context-of-your-business-data" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>👀 How top devs stop agents from guessing</h1>
+<p><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/19c25ccf-428f-4317-8865-bd0da7b9c121/Add_a_heading__9_.jpg?t=1793965482" /></p>
+<hr />
+<p><strong>Welcome back.</strong> Your coding agent knows your codebase, but it doesn't know your business. Ask it how many people signed up last week, and it has to guess what counts as a signup. That's how two agents hand you two different numbers.</p>
+<p>Top devs don't let their agents guess. They write down what each number means once, in one place that every agent reads. Here are 3 workflows to set that up this Sunday:</p>
+<hr />
+<h3><strong>Today’s Brief</strong></h3>
+<ul>
+<li>
+<p>Why agents guess, and how to give them context</p>
+</li>
+<li>
+<p>Workflow #1: Get Claude Code, Codex and Cursor on the same page</p>
+</li>
+<li>
+<p>Workflow #2: Define every metric your business runs on</p>
+</li>
+<li>
+<p>Workflow #3: Automate the upkeep with agents</p>
+</li>
+</ul>
+<hr />
+<h5><strong>DEEP DIVE</strong></h5>
+<p><a href="https://cube.dev/?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-hero"><img alt="Click here to see how Cube gives every agent the same answers." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0d2b7b81-e4df-4cc8-a8c3-32eeea493ae5/Thumbnail__85_.jpg?t=1797050723" /></a>
+<em>Click here to see how Cube gives every agent the same answers.</em></p>
+<hr />
+<p><strong>So why does an agent guess?</strong> It only sees your tables. A users table doesn't say whether a signup means every new account or only verified ones, or whether test accounts and your own team count. So the agent picks one, and the next agent picks another.</p>
+<p><strong>The fix is to give it that context.</strong> Cube is the semantic layer for AI: one place where your team writes down what each number means, once, as code. Every agent then asks Cube and gets the same answer, and it only sees <a href="https://docs.cube.dev/docs/integrations/mcp-server?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-mcp">the data you're allowed to see</a>.</p>
+<p>Those definitions used to need updating by hand. Cube just added <a href="https://cube.dev/automations/developers?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-automations"><strong>Automations</strong></a>, which are agents that draft the updates and wait for your approval.</p>
+<p>Want to see Cube on your own data? <a href="https://cube.dev/request-demo?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-demo">Request a demo.</a></p>
+<p>Here are 3 workflows worth trying out today:</p>
+<hr />
+<h5><strong>WORKFLOW #1: CONNECT YOUR AGENT</strong></h5>
+<p><a id="first-get-claude-code-codex-and-cursor-on-the-same-page"></a></p>
+<h2><strong>First, get Claude Code, Codex and Cursor on the same page</strong></h2>
+<p><a href="https://cube-deep-dive.vercel.app/connect"><img alt="Click here to copy the setup for all three coding agents." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e681d401-b93a-4841-8523-15b68db9f5d1/cube-workflow-1-terminal.jpg?t=1796740528" /></a>
+<em><em>Click here to copy the setup for all three coding agents.</em></em></p>
+<hr />
+<p>We start by connecting Cube to your coding agents, so they all read the same definitions.</p>
+<p>Here's how you can implement it:</p>
+<ul>
+<li><strong>Step 1:</strong> In Claude Code, install Cube's plugin. It comes with nine open-source <a href="https://docs.cube.dev/docs/integrations/agent-skills?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-skills">skills</a> and the connection to Cube.</li>
+</ul>
+<pre><code>/plugin marketplace add cube-js/cube-agent-skills
+/plugin install cube@cube
+</code></pre>
+<ul>
+<li>
+<p><strong>Step 2:</strong> Run "/mcp", select "plugin:cube:cube" and sign in to Cube.</p>
+</li>
+<li>
+<p><strong>Step 3:</strong> On Codex or Cursor, add the same server. <a href="https://cube-deep-dive.vercel.app/connect">Here are the commands for each</a>.</p>
+</li>
+<li>
+<p><strong>Step 4:</strong> Ask each agent the same questions in plain language, and check that the answers match. These two work on Cube's demo data.</p>
+</li>
+</ul>
+<pre><code>What data do we have to explore?
+Give me a breakdown of orders by status.
+</code></pre>
+<p>Each agent now looks up the definition in Cube before it runs anything, so they all count the same way.</p>
+<hr />
+<h5><strong>WORKFLOW #2: DEFINE YOUR METRICS</strong></h5>
+<h2><strong>Then, define every metric your business runs on</strong></h2>
+<p><a href="https://cube-deep-dive.vercel.app/metrics"><img alt="Click here to see how a metric change gets reviewed." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3179d766-3104-4bd1-a306-c039bc33d943/commit-menu-light.jpg?t=1796670363" /></a>
+<em>Click here to see how a metric change gets reviewed.</em></p>
+<hr />
+<p>Now we write down what each number means. A metric is any number your business tracks, like signups or revenue, and today anyone can change its definition in a dashboard without a review. In Cube, it lives in a short YAML file in your repo, so every change gets reviewed like code.</p>
+<p>Here's how you can implement it:</p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> Write the definition in a YAML file, with one line that tells agents when to use it. <a href="https://cube-deep-dive.vercel.app/metrics">Use this YAML file</a> as your starting point.</p>
+</li>
+<li>
+<p><strong>Step 2:</strong> Make your edits in <a href="https://docs.cube.dev/docs/data-modeling/dev-mode?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-ref-devmode">development mode</a>, which keeps them away from production. Then commit to your branch, and open a pull request if your team requires one.</p>
+</li>
+<li>
+<p><strong>Step 3:</strong> Add "cube validate" to your CI, so a broken definition fails the build. <a href="https://cube-deep-dive.vercel.app/metrics#ci">Here are the commands</a>.</p>
+</li>
+</ul>
+<p>Don't want to write YAML? Ask Claude Code to do it. It makes the edit on a dev branch, then validates and commits it.</p>
+<pre><code>Use cube-build-model to add a churn measure.
+</code></pre>
+<p>You can also <a href="https://docs.cube.dev/admin/ai/evals?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-evals">test your agent's answers</a> against known-correct ones on any branch.</p>
+<hr />
+<h5><strong>WORKFLOW #3: AUTOMATE THE UPKEEP</strong></h5>
+<p><a id="finally-automate-this-with-agents"></a></p>
+<h2><strong>Finally, automate this with agents</strong></h2>
+<p><a href="https://cube.dev/automations/developers?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-automations"><img alt="Click here to watch an automation run." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/32d18fd5-f117-488f-8522-bf7ca56644f5/automations-C-run-1920x1080__1_.jpg?t=1796672279" /></a>
+<em>Click here to watch an automation run.</em></p>
+<hr />
+<p>The last step is handing the upkeep to agents. Definitions go stale as tables change and queries slow down, and nobody has time to keep up. Cube just added <a href="https://cube.dev/automations/developers?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-automations"><strong>Automations</strong></a>, which are background agents that draft the fixes, and nothing reaches production until you approve it.</p>
+<p>Here's what one run looks like:</p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> On a schedule you set, or when a branch is pushed or a build finishes, the slow-query automation reads your query history.</p>
+</li>
+<li>
+<p><strong>Step 2:</strong> It groups slow queries by the cubes and members they use.</p>
+</li>
+<li>
+<p><strong>Step 3:</strong> It proposes <a href="https://docs.cube.dev/docs/pre-aggregations/getting-started-pre-aggregations?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-ref-preagg">pre-aggregations</a> for the groups that cost the most time and commits them to a development branch. In one run it found 14 slow queries and proposed four pre-aggregations for the two costliest groups. Pre-aggregations are precomputed summaries that Cube can use to serve queries.</p>
+</li>
+<li>
+<p><strong>Step 4:</strong> You get a change request with the agent's summary, the diff and whether the model compiles. Review it and approve. Merging takes the same permission as publishing any model change.</p>
+</li>
+</ul>
+<hr />
+<h5><strong>MORE IDEAS TO TRY</strong></h5>
+<ul>
+<li>
+<p>Nine open-source skills that teach your agent to explore, build and deploy a Cube data model (<a href="https://github.com/cube-js/cube-agent-skills">link</a>).</p>
+</li>
+<li>
+<p>How Brex replaced more than 3K lines of in-house prompts with one semantic layer (<a href="https://cube.dev/case-studies/brex-embedded-ai-financial-analyst?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=DeepDive12132026&amp;utm_content=deepdive-brex">link</a>).</p>
+</li>
+<li>
+<p>The open-source version of Cube, which you can run on your own machine (<a href="https://github.com/cube-js/cube">link</a>).</p>
+</li>
+</ul>
+<hr />
+<h5><strong>STARTING POINT</strong></h5>
+<p><strong>How to start this Sunday.</strong> Install the plugin in Claude Code and ask it for a number you already know. Once the answer matches, define one metric in a YAML file and add the CI check. Then read how one automation run works, so you know what you'll be approving.</p>
+<hr />
+<h3><strong>Whenever you're ready to dive deeper</strong></h3>
+<p>If you enjoyed this newsletter, you should definitely check out our IT and cybersecurity newsletters. Subscribe using the links below:</p>
+<ul>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/d2a465f5-6c1f-44f8-8380-5acad96cdaa7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Fthecode-cybersecurity.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter">The Code Cybersecurity</a></p>
+</li>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/c8e380c2-717a-4ce2-8531-bf4e67c35ad7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Ftheitcode.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter">The IT Code</a></p>
+</li>
+</ul>
+<p>We put together 20+ hands-on guides covering coding agents, agentic engineering, and leadership frameworks to help you level up your career. You can <a href="https://codenewsletter.ai/guides">get them here</a>.</p>
+<hr />
+<p><strong>Advertise with us:</strong> Join companies like Google, IBM, and Datadog. Showcase your product to our 350K+ engineers and 150K+ followers on socials. <a href="https://www.passionfroot.me/the-code">Get in touch.</a></p>
+<hr />
+<p>You can also reply directly to this email if you have suggestions, feedback, or questions.</p>
+<p>Until next time — The Code team</p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>
