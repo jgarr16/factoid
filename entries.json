@@ -1,8 +1,58 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "sweep": "2025-09-08 → 2026-12-14",
   "entries": [
+    {
+      "uid": "7d0a8860b41e7fd7d9ab37810222975efc2285d0fe4012826c215260a372381c",
+      "id": 1700,
+      "title": "Exa's MCP server gives any agent a research/search tool",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-14",
+          "time": "23:09",
+          "headline": "How to build an AI research agent with Exa",
+          "href": "newsletters/2026-12-14_newsletter_superhuman_ai.md",
+          "anchor": "how-to-build-an-ai-research-agent-with-exa"
+        }
+      ],
+      "prose": [
+        "Exa now ships an MCP endpoint so its neural web search can be plugged into Claude, ChatGPT, or any MCP-speaking client, and the walkthrough shows how to aim it at a recurring research task and get a sourced table back. For Hermes that is a ready-made retrieval tool without writing a crawler; note each query leaves your box, so keep the scope tight."
+      ],
+      "links": [
+        {
+          "label": "Exa MCP setup",
+          "url": "https://exa.ai/mcp?utm_source=superhuman&utm_medium=newsletter&utm_campaign=Q426_exa50superhuman_1214&utm_content=coupon_link&utm_term=tutorial&shad=1"
+        }
+      ]
+    },
+    {
+      "uid": "8c21f974e87dec121938d9ebf39ed3b3d8b77e1e9dc037a426e3ff9ad0cfedaf",
+      "id": 1699,
+      "title": "OpenAI's cookbook shows Codex Persistent mode iterating until a goal is done",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-14",
+          "time": "22:41",
+          "headline": "**Trending Cookbook**",
+          "href": "newsletters/2026-12-14_newsletter_the_code.md",
+          "anchor": "trending-cookbook"
+        }
+      ],
+      "prose": [
+        "A guide to Persistent mode, where the agent keeps working a goal across turns instead of stopping at the first plausible patch, with token spend as the thing to watch. The stop-condition and budget pattern is what Hermes needs before you let it run unattended overnight."
+      ],
+      "links": [
+        {
+          "label": "Cookbook",
+          "url": "https://archive.codenewsletter.ai/2131470647322911217"
+        }
+      ]
+    },
     {
       "uid": "17fc5ed5a2b9a27ac6693d8e0537d7bb44a6429b333d5f30b1796bc09f7e36a2",
       "id": 1698,

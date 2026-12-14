@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>🚨 One Azure failure canceled 230 flights — The Code</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="🚨 One Azure failure canceled 230 flights — The Code" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Code</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>🚨 One Azure failure canceled 230 flights</h1>
+<p class="meta">2026-12-14 · received 2026-12-14 22:41 +0900
+ · <a href="https://codenewsletter.ai/p/openai-s-astra-6-3-undercuts-fable-by-4x" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>🚨 One Azure failure canceled 230 flights</h1>
+<p><a href="https://cube.dev/automations/the-code?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=Primary12142026&amp;utm_content=primary-ad&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6c8d01f6-e44f-41ca-888a-fa65d2ef2b74/Group_CUBE.jpg?t=1796914403" /></a></p>
+<hr />
+<p><strong>Welcome back.</strong> If your Monday started with a broken deploy, you weren't alone. A storage failure took down large parts of Microsoft's cloud, and the damage reached all the way to airline schedules. Meanwhile, OpenAI's new model is now breathing down Anthropic’s neck, at a price that's tough to ignore.</p>
+<p><strong>Also:</strong> Anthropic-powered agents won a $15,000 grant, 34 fast-growing AI startups are hiring, and researchers distracted AI hacking agents with hidden games.</p>
+<hr />
+<h3><strong>Today’s Brief</strong></h3>
+<ul>
+<li>
+<p>The one kind of engineer AI can't replace (insight)</p>
+</li>
+<li>
+<p>Build these 12 projects to land an AI job (social)</p>
+</li>
+<li>
+<p>A senior engineer's system for parallel agents (tutorial)</p>
+</li>
+<li>
+<p>OpenAI's guide to long-running Codex tasks (cookbook)</p>
+</li>
+</ul>
+<hr />
+<h5><strong>TODAY IN PROGRAMMING</strong></h5>
+<p><a href="https://archive.codenewsletter.ai/2131466959531442389"><img alt="Click here to watch GPT-6.3 Astra in action." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9f90573a-8530-4db7-93f0-2a0a356bf200/Brown_and_White_Simple_Wedding_Minimalist_Elegant_Wedding_Presentation__1_.jpg?t=1797241008" /></a>
+<em><em>Click here to watch GPT-6.3 Astra in action.</em></em></p>
+<hr />
+<p><strong>Microsoft restores Azure after a cloud-wide storage failure:</strong> When Azure storage went down on Monday, services built on it failed as well, including virtual machines, Key Vault, and SQL databases, according to <a href="https://azure.status.microsoft/en-us/status/history/">Microsoft's status page</a>. The company said the outage was not caused by a cyberattack. IndiGo canceled more than 230 flights and delayed about 870, <a href="https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/">according to Reuters</a>. In an unrelated outage, Meta's Instagram, Facebook, and WhatsApp also went down overnight. You can set up Azure outage alerts <a href="https://learn.microsoft.com/en-us/azure/service-health/alerts-activity-log-service-notifications-portal">here</a>.</p>
+<p><strong>OpenAI’s new model nearly matches Claude Fable 5.2 at a quarter of the cost:</strong> The ChatGPT maker just rolled out <a href="https://archive.codenewsletter.ai/2131466959531442389">GPT-6.3 Astra</a> across ChatGPT Work, Codex, and the API. Artificial Analysis <a href="https://artificialanalysis.ai/#intelligence">ranks it second</a> overall, just one point behind Fable 5.2, at $6.13 per task compared to $26.54. T3 CEO Theo Browne calls it the <a href="https://archive.codenewsletter.ai/2131469258349818179">best model ever made</a>, though some developers say it tends to overbuild, writing 600+ lines where Fable 5.2 only needed a few lines of config. <a href="https://archive.codenewsletter.ai/2131719702195978518">Read it here.</a></p>
+<p><strong>Meta cuts rival AI agent Instinct off WhatsApp in most countries:</strong> Starting December 14, Instinct will stop working on WhatsApp <a href="https://archive.codenewsletter.ai/2131117076299579729">everywhere except Europe, Brazil, and Turkey</a>, where regulators require Meta to allow rival assistants. WhatsApp's business <a href="https://www.whatsapp.com/legal/business-terms">terms</a> bar general-purpose AI assistants from its Business API. Instinct is moving users to RCS, Signal, Telegram, and its own app, leaving Meta's Muse with one less rival.</p>
+<hr />
+<h5><strong>PRESENTED BY CUBE</strong></h5>
+<h2><a href="https://cube.dev/automations/the-code?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=Primary12142026&amp;utm_content=primary-ad&amp;tcad=1">Your slow queries get a drafted fix</a></h2>
+<p><a href="https://cube.dev/automations/the-code?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=Primary12142026&amp;utm_content=primary-ad&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5ca03d2e-6fca-4968-9fe0-749d01f5c55d/cube-automations-the-code-1920x1080_-_Michael_Houston.jpg?t=1796915110" /></a></p>
+<hr />
+<p>Your slow queries get a drafted fix. You just approve it. Cube is the semantic layer for AI, and <a href="https://cube.dev/automations/the-code?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=Primary12142026&amp;utm_content=primary-ad&amp;tcad=1">Cube Automations</a> are background agents that keep it current:</p>
+<ul>
+<li>
+<p>Slow queries: finds the ones no pre-aggregation serves and <a href="https://cube.dev/automations/the-code?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=Primary12142026&amp;utm_content=primary-ad&amp;tcad=1">proposes pre-aggregations</a> for the costliest</p>
+</li>
+<li>
+<p>Your own jobs: describe one in plain words and Cube drafts it</p>
+</li>
+<li>
+<p>Every change: built on its own branch, compiled, and sent as a change request, so production waits for your approval</p>
+</li>
+</ul>
+<p><a href="https://cube.dev/automations/the-code?utm_source=the_code&amp;utm_medium=newsletter&amp;utm_campaign=Primary12142026&amp;utm_content=primary-ad&amp;tcad=1"><strong>Get started. No card required →</strong></a></p>
+<hr />
+<h5><strong>INSIGHT</strong></h5>
+<h2><strong>The "multiplier" engineer is the one AI can't replace. Here's how you can become one:</strong></h2>
+<p><img alt="Source: The Code, Superhuman" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d474f524-088b-4b38-bcc4-8db36c0b9d5b/superhumanteam_A_huge_funnel_stuffed_with_hundreds_of_identic_b2fecd7f-a783-4384-bb85-afbdcce2c0b4_0.png?t=1797248075" />
+<em><em>Source: The Code, Superhuman</em></em></p>
+<hr />
+<p><strong>Same tools for all.</strong> AI now writes more than half of new code across the 500+ companies tracked by engineering analytics firm DX. When every engineer on your team is using the same agent, what sets you apart? In a recent essay, fractional CTO Gregor Ojstersek argues that the engineers who matter most today are "<a href="https://newsletter.eng-leadership.com/p/now-that-ai-agents-write-most-of">multipliers</a>," the ones who elevate everyone around them.</p>
+<p><strong>The pending review.</strong> More AI-generated code means more PRs sitting in human queues. According to DX's <a href="https://getdx.com/uploads/state-of-ai-impact-in-engineering-q3-report.pdf">latest report</a>, first reviews take twice as long on teams where AI writes most of the code. Ojstersek warns of a bigger risk: 20,000 lines of code are worthless if they solve the wrong problem, and you still have to maintain them. As AI writes more code, solving the right problems and elevating your team matter most.</p>
+<p><strong>What multipliers do.</strong> They clear roadblocks so teammates can move faster, and they mentor newer engineers until they're ready to lift others up, too. As Ojstersek notes, startup engineers already own the what and why of a project, not just the how.</p>
+<p><strong>Start becoming one this week:</strong></p>
+<ul>
+<li>
+<p>Clear your team's review queue before you add to it.</p>
+</li>
+<li>
+<p>Turn the next question you answer in Slack into a short doc.</p>
+</li>
+<li>
+<p>Bring one question about the user's problem to your next planning meeting.</p>
+</li>
+</ul>
+<p><strong>If you want to go deeper, check out:</strong></p>
+<ul>
+<li>
+<p>Ojstersek's new O'Reilly book lays out the <a href="https://www.oreilly.com/library/view/-/0642572310509/">full multiplier playbook.</a></p>
+</li>
+<li>
+<p>Gergely Orosz explains which skills matter more now that <a href="https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what">AI writes most of the code.</a></p>
+</li>
+<li>
+<p>Pinterest staff engineer Jordan Cutler <a href="https://www.infoq.com/news/2026/11/ai-staff-engineer/">talk on multiplying your team with AI</a>.</p>
+</li>
+</ul>
+<hr />
+<h5><strong>PRESENTED BY TELEPORT</strong></h5>
+<h2><a href="https://fandf.co/4Af46ZX?tcad=1">Enforce agent access outside the prompt</a></h2>
+<p><a href="https://fandf.co/4Af46ZX?tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6e4dd178-663d-445c-99e2-e8ecd1ea0e5b/ChatGPT_Image_Dec_10__2026__08_12_32_PM.jpg?t=1796915590" /></a></p>
+<hr />
+<p>Control agents at every layer with <a href="https://fandf.co/4Af46ZX?tcad=1">Beams</a>, trusted runtimes for agents. Control execution across harnesses, models, and infrastructure.</p>
+<ul>
+<li>
+<p>Control Agents: a human or LLM judge approves each plan</p>
+</li>
+<li>
+<p>Control Behavior: approved access only, no secrets</p>
+</li>
+<li>
+<p>Control Runtime: trace every action, with a kill switch</p>
+</li>
+</ul>
+<p><a href="https://fandf.co/4Af46ZX?tcad=1"><strong>Learn More</strong></a></p>
+<hr />
+<h5><strong>IN THE KNOW</strong></h5>
+<h2><strong>W</strong><strong>hat’s trending on socials and headlines</strong></h2>
+<p><a href="https://x.com/Mr_AshishM/status/2132068952448885247?s=20"><img alt="Meme of the day." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dc029bee-f3ac-4209-b8ec-69e4973a36b7/CleanShot_2026-12-14_at_5.31.28_PM.jpg?t=1797249720" /></a>
+<em>Meme of the day.</em></p>
+<hr />
+<ul>
+<li>
+<p><strong>Reverse Payroll:</strong> Two Anthropic-powered agents reportedly wrote their own grant application and won $15,000 in a crypto wallet they control. Their indebted creator then <a href="https://archive.codenewsletter.ai/2132172278087508451">negotiated with them</a> for rent money (3.4K likes).</p>
+</li>
+<li>
+<p><strong>Hiring Radar:</strong> If you’re looking for your next engineering role, check out this list of <a href="https://archive.codenewsletter.ai/2132156974728974756"><strong>34 fast-growing startups</strong></a> hiring across AI models, coding agents, chip design, and compute.</p>
+</li>
+<li>
+<p><strong>Side Quest:</strong> Researchers claim they distracted AI hacking agents by hiding video games in a vulnerable AWS setup. See which model <a href="https://archive.codenewsletter.ai/2132141110076084282">took the bait</a> and which ignored it (8.6K likes).</p>
+</li>
+<li>
+<p><strong>Stress Test:</strong> A Grok Bot engineer's over-the-top prompt has AI agents build a game, then unleash 10,000 bots to find bugs. Every <a href="https://archive.codenewsletter.ai/2131783153215766591">crash gets saved and replayed</a> until all 10,000 bots pass (8K bookmarks).</p>
+</li>
+<li>
+<p><strong>Hireable Skills:</strong> A developer claims building these 12 agent eval projects gets you hired. The <a href="https://archive.codenewsletter.ai/2132090660693983418">list covers</a> testing, cost control, security and production monitoring.</p>
+</li>
+</ul>
+<hr />
+<h2><strong>Engineering podcasts you should watch</strong></h2>
+<ul>
+<li>
+<p><a href="https://www.youtube.com/watch?v=7_kbBlaCQ9k"><strong>How a senior Grok Bot engineer runs software factories:</strong> </a><strong> </strong>A Grok Bot engineer says a "software factory" is just an automated agent loop. She explains the one thing to fix before you automate anything.</p>
+</li>
+<li>
+<p><a href="https://www.youtube.com/watch?v=z4DdgnnCjUg"><strong>Demis Hassabis' Vision For The Future!:</strong> </a><strong> </strong>Google DeepMind's CEO says storing everything in the context window is wasteful. He explains the brain-inspired fix he thinks models need next.</p>
+</li>
+</ul>
+<p><strong>P.S.</strong> We'd love to know which stories you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h5><strong>TOP &amp; TRENDING RESOURCES</strong></h5>
+<p><a href="https://www.youtube.com/watch?v=iQyg-KypKAA"><img alt="Click here to watch the tutorial." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/44eb6ba9-d898-43b2-8b1c-394e44d217c7/Brown_and_White_Simple_Wedding_Minimalist_Elegant_Wedding_Presentation__3_.jpg?t=1797246440" /></a>
+<em>Click here to watch the tutorial.</em></p>
+<hr />
+<h3><strong>Top Tutorial</strong></h3>
+<p><a href="https://www.youtube.com/watch?v=qAfbI1Y8hzk">Former L8 engineer at Meta’s new agentic engineering workflow:</a> You'll learn how a senior principal uses a one-decision-at-a-time system to review his work by building a typing game for his son with a dozen parallel agents.</p>
+<hr />
+<h3><strong>Top Repo</strong></h3>
+<p><a href="https://github.com/mksglu/context-mode"><strong>context-mode (39.9K</strong> </a><a href="https://github.com/mksglu/context-mode">⭐</a><a href="https://github.com/mksglu/context-mode"><strong>):</strong> </a><strong> </strong>An MCP server that keeps tool output from flooding your coding agent's context window. It sandboxes data-heavy commands, returns only answers, and remembers your work.</p>
+<hr />
+<p><a id="trending-cookbook"></a></p>
+<h3><strong>Trending Cookbook</strong></h3>
+<p><a href="https://archive.codenewsletter.ai/2131470647322911217"><strong>How to work with long-running coding tasks (by OpenAI):</strong> </a> This guide shows how Persistent mode lets Codex keep iterating on a goal until the job is done. Just keep an eye on your token usage.</p>
+<hr />
+<p><strong>P.S.</strong> We'd love to know which resources you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h5><strong>IN CASE YOU MISSED IT</strong></h5>
+<h3><strong>Our most-clicked story from Friday</strong></h3>
+<p><a href="https://www.youtube.com/watch?v=OYc69C33No8"><strong>Senior engineer’s complete agentic development setup:</strong> </a> Learn how to run parallel agents in Git worktrees, pick models by role, automate PR reviews, and avoid overengineering.</p>
+<hr />
+<h3><strong>Whenever you're ready to dive deeper</strong></h3>
+<p>If you enjoyed this newsletter, you should definitely check out our IT and cybersecurity newsletters. Subscribe using the links below:</p>
+<ul>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/d2a465f5-6c1f-44f8-8380-5acad96cdaa7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Fthecode-cybersecurity.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The Code Cybersecurity</strong></a></p>
+</li>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/c8e380c2-717a-4ce2-8531-bf4e67c35ad7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Ftheitcode.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The IT Code</strong></a></p>
+</li>
+</ul>
+<p>We put together 20+ hands-on guides covering coding agents, agentic engineering, and leadership frameworks to help you level up your career. You can <a href="https://codenewsletter.ai/guides">get them here</a>.</p>
+<hr />
+<p><strong>Advertise with us:</strong> Join companies like Google, IBM, and Datadog. Showcase your product to our 400K+ engineers and 150K+ followers on socials. <a href="https://www.passionfroot.me/the-code?"><strong>Get in touch.</strong></a></p>
+<hr />
+<p>You can also reply directly to this email if you have suggestions, feedback, or questions.</p>
+<p>Until next time — The Code team</p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>

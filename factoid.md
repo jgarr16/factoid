@@ -1,11 +1,37 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-14"
-updated: "2026-12-14"
-sources: "Product Hunt Weekly, The Code, Superhuman AI, The Batch, Indicator, DeepLearning.AI, Future Tools, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Compound With AI, Lonely Octopus, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+updated: "2026-12-15"
+sources: "Superhuman AI, The Code, Product Hunt Weekly, The Batch, Indicator, DeepLearning.AI, Future Tools, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Compound With AI, Lonely Octopus, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1700. Exa's MCP server gives any agent a research/search tool**
+*🏗️ Agent plumbing & production stacks*
+*🗞 Superhuman AI · 2026-12-14 23:09 KST — ["How to build an AI research agent with Exa"](newsletters/2026-12-14_newsletter_superhuman_ai.md#how-to-build-an-ai-research-agent-with-exa)*
+
+Exa now ships an MCP endpoint so its neural web search can be plugged into Claude, ChatGPT, or any MCP-speaking client, and the walkthrough shows how to aim it at a recurring research task and get a sourced table back. For Hermes that is a ready-made retrieval tool without writing a crawler; note each query leaves your box, so keep the scope tight.
+
+- [Exa MCP setup](https://exa.ai/mcp?utm_source=superhuman&utm_medium=newsletter&utm_campaign=Q426_exa50superhuman_1214&utm_content=coupon_link&utm_term=tutorial&shad=1)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1699. OpenAI's cookbook shows Codex Persistent mode iterating until a goal is done**
+*⚡ Productivity & agent follow-through*
+*🗞 The Code · 2026-12-14 22:41 KST — ["**Trending Cookbook**"](newsletters/2026-12-14_newsletter_the_code.md#trending-cookbook)*
+
+A guide to Persistent mode, where the agent keeps working a goal across turns instead of stopping at the first plausible patch, with token spend as the thing to watch. The stop-condition and budget pattern is what Hermes needs before you let it run unattended overnight.
+
+- [Cookbook](https://archive.codenewsletter.ai/2131470647322911217)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1698. Kilo Desktop runs several coding agents side by side in one window**
 *🏗️ Agent plumbing & production stacks*
