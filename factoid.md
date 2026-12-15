@@ -1,11 +1,101 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-14"
-updated: "2026-12-15"
-sources: "Superhuman AI, The Code, Product Hunt Weekly, The Batch, Indicator, DeepLearning.AI, Future Tools, The Frontier, Benedict Evans, The Product Compass, OpenRouter Team, Compound With AI, Lonely Octopus, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-16"
+updated: "2026-12-16"
+sources: "Benedict Evans, Superhuman AI, The Code, Indicator, Product Hunt Weekly, The Batch, DeepLearning.AI, Future Tools, The Frontier, The Product Compass, OpenRouter Team, Compound With AI, Lonely Octopus, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1707. Anthropic used Claude to run and analyse half a million customer interviews**
+*⚡ Productivity & agent follow-through*
+*🗞 [Benedict Evans · 2026-12-16 00:12 KST](newsletters/2026-12-16_newsletter_benedict_evans.md) — "Data"*
+
+Anthropic ran roughly half a million customer interviews through Claude, generating and coding the responses at a scale no research team could staff. Hermes could copy that loop against a local model on the 4090s: batch-generate questions, collect answers, then have the model tag and cluster them, with nothing leaving the box.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1706. Thariq Shihipar writes a spec and lets the agent interview him instead of prompting**
+*⚡ Productivity & agent follow-through*
+*🗞 Superhuman AI · 2026-12-15 23:10 KST — ["**What’s trending on socials and headlines this week**"](newsletters/2026-12-15_newsletter_superhuman_ai.md#whats-trending-on-socials-and-headlines-this-week)*
+
+The former Anthropic lead skips prompt-writing: he drafts a detailed spec, then has the model interview him about the gaps before it builds. Worth testing on a Hermes task where a one-line instruction has been coming back wrong.
+
+- [5-step strategy](https://archive.superhuman.ai/2132202069406994826)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1705. Uber's Vibe shows how to give agents scoped data access with approval gates**
+*🤖 AI security & agent risk*
+*🗞 Superhuman AI · 2026-12-15 23:10 KST — ["Uber’s employees built 30,000+ apps that have saved thousands of weeks of work. Jason Varbedian explains how."](newsletters/2026-12-15_newsletter_superhuman_ai.md#ubers-employees-built-30000-apps-that-have-saved-thousands-of-weeks-of)*
+
+Uber published how its internal Vibe platform works: it brokers agent connections to databases, files and Slack, handling auth, permissions and data security centrally, and holds destructive actions behind a human confirmation. That is the same guardrail design question you hit wiring Hermes into anything that can write.
+
+- [Uber engineering blog](https://www.uber.com/us/en/blog/ai-vibe-coding/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1704. DeepSeek's open-weights V4.1-Flash jumps to 56 on the Intelligence Index**
+*🧠 Open / efficient / local models*
+*🗞 [The Code · 2026-12-15 23:07 KST](newsletters/2026-12-15_newsletter_the_code.md)*
+
+DeepSeek shipped V4.1-Flash-1214 with open weights, moving from 32 to 56 on Artificial Analysis's index while API pricing stayed at $0.15 per million input tokens. Open weights give you something to quantize against 48GB of VRAM, with the cheap API as fallback when the box is busy.
+
+- [V4.1-Flash-1214](https://archive.codenewsletter.ai/2132452693746864478)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1703. Claude Code's /eval-builder turns your old PRs into a code-review benchmark**
+*⚙️ LLM tooling & SDKs*
+*🗞 [The Code · 2026-12-15 23:07 KST](newsletters/2026-12-15_newsletter_the_code.md)*
+
+Anthropic shipped /eval-builder, a Claude Code command that replays /code-review against past PRs that shipped real bugs, showing what it caught and what it missed. That replay check is the piece missing before letting any agent review unattended, including Hermes patching its own repos.
+
+- [eval-builder docs](https://code.claude.com/docs/en/eval-builder)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1702. llm.asm boots a 9B model from a 16GB USB stick with no operating system**
+*🧠 Open / efficient / local models*
+*🗞 The Code · 2026-12-15 23:07 KST — ["**W****hat’s trending on socials and headlines**"](newsletters/2026-12-15_newsletter_the_code.md#whats-trending-on-socials-and-headlines)*
+
+An engineer's small assembly program loads a 9B model straight off a 16GB USB stick, no OS, and runs it on a gaming GPU at about 105 tokens per second. It is a minimal reference for how little scaffolding inference actually needs, which is worth comparing against the stack sitting between your two 4090s and Ollama.
+
+- [llm.asm repo](https://github.com/alesha-pro/llm.asm)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1701. Indicator's OSINT tools-of-the-year workshop is public on YouTube**
+*📡 Also worth knowing*
+*🗞 [Indicator · 2026-12-15 21:01 KST](newsletters/2026-12-15_newsletter_indicator.md) — "Video"*
+
+A recorded workshop demo of free tools released or updated over the past year for investigating websites, archiving content, and using AI in research. The slides and transcript are members-only, but the video and a companion write-up are public, so you can skim the tool list and test anything that runs locally before wiring it into Hermes.
+
+- [Workshop video](https://youtu.be/i0bxmrFAOWw)
+- [Companion post](https://indicator.media/p/osint-tools-2026)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1700. Exa's MCP server gives any agent a research/search tool**
 *🏗️ Agent plumbing & production stacks*

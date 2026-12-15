@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>👀 OpenAI just built Jarvis for your Mac — The Code</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="👀 OpenAI just built Jarvis for your Mac — The Code" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Code</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>👀 OpenAI just built Jarvis for your Mac</h1>
+<p class="meta">2026-12-15 · received 2026-12-15 23:07 +0900
+ · <a href="https://codenewsletter.ai/p/chatgpt-can-now-drive-your-mac" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>👀 OpenAI just built Jarvis for your Mac</h1>
+<p><a href="https://ref.wisprflow.ai/thecode-dec15?tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/80c78d54-31f6-42ae-a8c1-06c8161181f6/Group_Wispr.jpg?t=1797276898" /></a></p>
+<hr />
+<p><strong>Welcome back.</strong> You don't need to be “Tony Stark” to talk your computer through your work anymore. OpenAI just shipped a Mac agent that clicks through your apps while you speak. Meanwhile, DeepSeek dropped a budget open-weights model that rivals Claude Sonnet 5.5 at a fraction of the cost.</p>
+<p><strong>Also:</strong> A SpaceXSI engineer’s prompt that audits your repo, why this OpenAI engineer skips using one-shot prompts, and a USB stick that boots an AI model with no operating system.</p>
+<hr />
+<h3><strong>Today’s Brief</strong></h3>
+<ul>
+<li>
+<p>GitHub engineer on who decides what counts as a bug (insight)</p>
+</li>
+<li>
+<p>OpenCode CEO on agents removing SaaS moats (social)</p>
+</li>
+<li>
+<p>How to use Google's new AI agent (tutorial)</p>
+</li>
+<li>
+<p>OpenAI's GPT-6.3 Astra prompting guide (cookbook)</p>
+</li>
+</ul>
+<hr />
+<h5><strong>TODAY IN PROGRAMMING</strong></h5>
+<p><a href="https://archive.codenewsletter.ai/2132557293476823050"><img alt="Click here to watch OpenAI’s new product in action." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/09d4b940-2248-4bf0-aaba-0ae7e01d7694/Thumbnail__87_.jpg?t=1797336407" /></a>
+<em>Click here to watch OpenAI’s new product in action.</em></p>
+<hr />
+<p><strong>OpenAI drops a Mac agent that works while you talk:</strong> The ChatGPT maker just shipped <a href="https://openai.com/index/meet-skydive/"><strong>Skydive</strong></a>, a tool that watches your screen and controls your apps via voice or text. OpenAI claims it responds up to 26x faster than its earlier computer-use tool, knocking out benchmark tasks in about two minutes instead of 11. Devs are already putting it through its paces: one <a href="https://archive.codenewsletter.ai/2132554507712434652"><strong>compared</strong></a> the experience to being Tony Stark with Jarvis, while senior engineer Theo pushed <a href="https://archive.codenewsletter.ai/2132623593595171088"><strong>it to its limits</strong></a> to see what it can actually handle.</p>
+<p><strong>DeepSeek drops a budget model that outscores Claude Sonnet 5.5:</strong> The Chinese AI lab just shipped <a href="https://archive.codenewsletter.ai/2132452693746864478">V4.1-Flash-1214</a>, an open-weights update that jumped from 32 to 56 on Artificial Analysis's Intelligence Index. That puts it one point <a href="https://archive.codenewsletter.ai/2132517041496051793">above Sonnet 5.5</a> and one below GPT-6.2 Sol. Your API calls and pricing stay the same, starting at $0.15 per million input tokens.</p>
+<p><strong>Anthropic lets you grade Claude's code reviews on bugs:</strong> The AI lab just dropped <a href="https://archive.codenewsletter.ai/2132635379463537078">/eval-builder</a>, a Claude Code command that turns your past PRs into a custom benchmark. It runs /code-review against old PRs that actually shipped a bug, showing you what Claude caught and what it missed so your team can test its accuracy before rolling it out. Plus, Claude can now build <a href="https://claude.com/changelog/home-screen-widgets-from-claude">Home Screen widgets</a> on iOS and Android. See how to build your <a href="https://code.claude.com/docs/en/eval-builder">own code review evals.</a></p>
+<hr />
+<h5><strong>PRESENTED BY WISPR</strong></h5>
+<h2><a href="https://ref.wisprflow.ai/thecode-dec15?tcad=1"><strong>Fewer errors than Google's and OpenAI's speech-to-text models</strong></a></h2>
+<p><a href="https://ref.wisprflow.ai/thecode-dec15?tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a4792ccc-f3fe-4b85-b062-5fe4ae324998/v8__1__V1__2_.jpg?t=1797276977" /></a></p>
+<hr />
+<p>Wispr Flow's new speech-to-text model, <a href="https://ref.wisprflow.ai/thecode-dec15?tcad=1"><strong>Canto-2</strong></a>, made fewer errors than every other model tested on real-world English dictation, including Google Gemini 3.1 Pro and OpenAI GPT Transcribe.</p>
+<p>So you can talk through the bug, the file names and the edge cases and <a href="https://ref.wisprflow.ai/thecode-dec15?tcad=1"><strong>get clean text</strong></a> in Cursor, Windsurf or VS Code. camelCase, snake_case and acronyms come through intact. 4x faster than typing, on Mac, Windows, iPhone and Android.</p>
+<p><a href="https://ref.wisprflow.ai/thecode-dec15?tcad=1"><strong>Try Wispr Flow</strong></a></p>
+<hr />
+<h5><strong>INSIGHT</strong></h5>
+<h2><strong>GitHub staff engineer says no human or AI, can write bug-free code. Here's who decides what counts as a bug:</strong></h2>
+<p><img alt="Source: The Code, Superhuman" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7a759b9b-a2cf-402f-8143-74f4c1bd4f31/superhumanteam_The_scale._An_old_balance_scale_holds_a_crowd__fc4d26c9-4336-444e-9a3f-432b442e0d2e_3.png?t=1797321755" />
+<em><em>Source: The Code, Superhuman</em></em></p>
+<hr />
+<p><strong>The futile reply.</strong> Picture a familiar standoff: a user reports that an app doesn't work the way they expected, and the developer replies that it's working as designed. According to GitHub staff software engineer Sean Goedecke, almost no one walks away from that exchange agreeing. Instead, the user just assumes the developer isn't going to fix the bug.</p>
+<p><strong>Every bug needs a judge.</strong> In a <a href="https://www.seangoedecke.com/software-bugs-are-socially-constructed/"><strong>new essay</strong></a>, Goedecke argues that speed is a hard fact about a program, while a bug is a gap between the program and what people expect. The useful question is whose expectations count. Perfect agreement among humans never happens, so even superintelligent AI can't ship code with zero bugs.</p>
+<p><strong>The judge changes with size:</strong></p>
+<ul>
+<li>
+<p><strong>Solo projects:</strong> The developer decides. A bug is anything the app does that its builder didn't want. On expert tools like Linux, skilled users decide, so a beginner's botched install counts as user error.</p>
+</li>
+<li>
+<p><strong>Growing projects:</strong> Users decide. Any behavior they expect and don't get is a bug, which is why "works as designed" fails. Users also disagree, and Goedecke says picking which groups to please amounts to building a successful company.</p>
+</li>
+<li>
+<p><strong>Big companies:</strong> Managers decide, and they rank some users above others. A giant enterprise customer's complaint usually beats non-paying users who like the feature.</p>
+</li>
+</ul>
+<p><strong>Some bugs need no judge.</strong> Security holes are the one bug everyone agrees on. If you'd rather have an agent catch them for you, <a href="https://www.greptile.com/security-check">this tool</a> reviews every PR and flags the vulnerabilities it finds.</p>
+<hr />
+<h5><strong>PRESENTED BY QA TECH</strong></h5>
+<h2><a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send2&amp;tcad=1"><strong>Stop shipping bugs.</strong></a></h2>
+<p><a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send2&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/8c675813-380c-4150-983e-d9ad7d36c378/image2.jpg?t=1797275617" /></a></p>
+<hr />
+<p>Your agent wrote the code and the test cases, so of course they pass.</p>
+<p><a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send2&amp;tcad=1">QA.tech</a> tests every PR in your running app, the way a user would:</p>
+<ul>
+<li>
+<p>catches the bugs a diff can't show</p>
+</li>
+<li>
+<p>proves them with video and logs</p>
+</li>
+<li>
+<p>hands them to your coding agent, so nobody clicks through the app</p>
+</li>
+</ul>
+<p>The Code readers get 2 weeks' worth of testing on us until Dec 31.</p>
+<p><a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send2&amp;tcad=1"><strong>Start verifying your PRs today →</strong></a></p>
+<hr />
+<h5><strong>IN THE KNOW</strong></h5>
+<p><a id="whats-trending-on-socials-and-headlines"></a></p>
+<h2><strong>W</strong><strong>hat’s trending on socials and headlines</strong></h2>
+<p><a href="https://archive.codenewsletter.ai/2132038724481585643"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a6c9eb60-fb88-41c3-99e0-e0deddb308a9/Brown_and_White_Simple_Wedding_Minimalist_Elegant_Wedding_Presentation__4_.jpg?t=1797330019" /></a></p>
+<hr />
+<ul>
+<li>
+<p><strong>SDLC Reboot:</strong> A SpaceXSI engineer wants you to run your repo like a commercial kitchen. His <a href="https://archive.codenewsletter.ai/2132605256504955043">prompt audits</a> your repo so agents can check their own work and ship without you reviewing every attempt (6.7K bookmarks).</p>
+</li>
+<li>
+<p><strong>Slow Build:</strong> Skip the one-shot, even when it works, says an OpenAI engineer. Instead, his <a href="https://archive.codenewsletter.ai/2132202069406994826">playbook</a> uses a spec interview, HTML mockups, and small builds (22K bookmarks).</p>
+</li>
+<li>
+<p><strong>Flash Drive Brain:</strong> A 16 GB USB stick boots a 9B AI model with no operating system. One engineer's <a href="https://github.com/alesha-pro/llm.asm">tiny assembly program</a> runs it <a href="https://archive.codenewsletter.ai/2132171529647526190">on a gaming GPU </a>at 105 tokens per second (1.6M views).</p>
+</li>
+<li>
+<p><strong>SaaS Autopsy:</strong> OpenCode's founder says SaaS only survived because engineers were expensive. He <a href="https://archive.codenewsletter.ai/2132217606216294724"><em>argues</em></a> companies skipped building real moats while high engineering costs kept rivals out (42K views).</p>
+</li>
+<li>
+<p><strong>Eye Spy:</strong> Your eyes might be the newest way to leak a password. A clip <a href="https://archive.codenewsletter.ai/2132540568379220366">tests GPT-6.3 Astra</a> on screen reflections in someone's eye, and its best guess scores 5% confidence (7.2K likes).</p>
+</li>
+</ul>
+<hr />
+<h2><strong>Engineering podcasts you should watch</strong></h2>
+<ul>
+<li>
+<p><a href="https://www.youtube.com/watch?v=asPA1ke_c8c"><strong>How to stop using AI to build dumb things faster</strong></a><strong>:</strong> The author of User Story Mapping explains why most vibe-coded apps are "dancing bearware," and shares the two traits he looks for in great product teams.</p>
+</li>
+<li>
+<p><a href="https://www.youtube.com/watch?v=qHrXR1KYVjg"><strong>How HashiCorp's co-founder builds software with AI today</strong></a><strong>:</strong> He shares his current AI workflow and prompts, what level of engineer today's models match, and which skills still matter.</p>
+</li>
+</ul>
+<p><strong>P.S.</strong> We'd love to know which stories you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h5><strong>TOP &amp; TRENDING RESOURCES</strong></h5>
+<p><a href="https://www.youtube.com/watch?v=ne98MuoA4T4"><img alt="Click here to watch the tutorial." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a9b16ef8-94eb-4a30-bfdc-632d0f913fd4/Thumbnail__88_.jpg?t=1797338024" /></a>
+<em>Click here to watch the tutorial.</em></p>
+<hr />
+<h3><strong>Top Tutorial</strong></h3>
+<p><a href="https://www.youtube.com/watch?v=ne98MuoA4T4">How to use Google's new always-on Gemini agent:</a> Google's Gemini app now has an always-on agent that keeps everything in one long thread, from your phone to your desktop. An early tester shows how to start it from the new Agent tab and get it to handle several jobs at once.</p>
+<hr />
+<h3><strong>Top Tool</strong></h3>
+<p><a href="https://warmly.webly.site/">Warmly:</a> This tool turns your iPhone into a hand warmer by maxing out its CPU and GPU.</p>
+<hr />
+<h3><strong>Trending Cookbook</strong></h3>
+<p><a href="https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra"><strong>OpenAI’s guide on how to prompt GPT-6.3 Astra:</strong> </a><strong> </strong>This guide walks you through how to trim your old prompts, gives you copy-paste lines for long-running tasks, and lists what changed from 6.2.</p>
+<hr />
+<p><strong>P.S.</strong> We'd love to know which resources you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h5><strong>IN CASE YOU MISSED IT</strong></h5>
+<h3><strong>Our most-clicked story from Friday</strong></h3>
+<p>OpenAI's <a href="https://archive.codenewsletter.ai/2131466959531442389"><strong>GPT-6.3 Astra</strong></a> nearly matches Claude Fable 5.2 at a quarter of the cost, and it's now live across ChatGPT Work, Codex, and the API.</p>
+<hr />
+<h3><strong>Whenever you're ready to dive deeper</strong></h3>
+<p>If you enjoyed this newsletter, you should definitely check out our IT and cybersecurity newsletters. Subscribe using the links below:</p>
+<ul>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/d2a465f5-6c1f-44f8-8380-5acad96cdaa7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Fthecode-cybersecurity.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The Code Cybersecurity</strong></a></p>
+</li>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/c8e380c2-717a-4ce2-8531-bf4e67c35ad7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Ftheitcode.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The IT Code</strong></a></p>
+</li>
+</ul>
+<p>We put together 20+ hands-on guides covering coding agents, agentic engineering, and leadership frameworks to help you level up your career. You can <a href="https://codenewsletter.ai/guides">get them here</a>.</p>
+<hr />
+<p><strong>Advertise with us:</strong> Join companies like Google, IBM, and Datadog. Showcase your product to our 400K+ engineers and 150K+ followers on socials. <a href="https://www.passionfroot.me/the-code?"><strong>Get in touch.</strong></a></p>
+<hr />
+<p>You can also reply directly to this email if you have suggestions, feedback, or questions.</p>
+<p>Until next time — The Code team</p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>

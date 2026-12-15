@@ -1,8 +1,182 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
-  "sweep": "2025-09-08 → 2026-12-14",
+  "updated": "2026-12-16",
+  "sweep": "2025-09-08 → 2026-12-16",
   "entries": [
+    {
+      "uid": "74ddf53876af443cc382638b185f236f54dfb7309dc1f66b66cabf92746fe9dd",
+      "id": 1707,
+      "title": "Anthropic used Claude to run and analyse half a million customer interviews",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Benedict Evans",
+          "date": "2026-12-16",
+          "time": "00:12",
+          "headline": "Data",
+          "href": "newsletters/2026-12-16_newsletter_benedict_evans.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Anthropic ran roughly half a million customer interviews through Claude, generating and coding the responses at a scale no research team could staff. Hermes could copy that loop against a local model on the 4090s: batch-generate questions, collect answers, then have the model tag and cluster them, with nothing leaving the box."
+      ],
+      "links": []
+    },
+    {
+      "uid": "29ac34a2f10078232caa5c2a92ad546d049127e80828853c91607e7f05eac30b",
+      "id": 1706,
+      "title": "Thariq Shihipar writes a spec and lets the agent interview him instead of prompting",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-15",
+          "time": "23:10",
+          "headline": "**What’s trending on socials and headlines this week**",
+          "href": "newsletters/2026-12-15_newsletter_superhuman_ai.md",
+          "anchor": "whats-trending-on-socials-and-headlines-this-week"
+        }
+      ],
+      "prose": [
+        "The former Anthropic lead skips prompt-writing: he drafts a detailed spec, then has the model interview him about the gaps before it builds. Worth testing on a Hermes task where a one-line instruction has been coming back wrong."
+      ],
+      "links": [
+        {
+          "label": "5-step strategy",
+          "url": "https://archive.superhuman.ai/2132202069406994826"
+        }
+      ]
+    },
+    {
+      "uid": "dd97f00d178a06769e7cb9360f7064aba3b60c308447017eb022a428a9da67c8",
+      "id": 1705,
+      "title": "Uber's Vibe shows how to give agents scoped data access with approval gates",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-15",
+          "time": "23:10",
+          "headline": "Uber’s employees built 30,000+ apps that have saved thousands of weeks of work. Jason Varbedian explains how.",
+          "href": "newsletters/2026-12-15_newsletter_superhuman_ai.md",
+          "anchor": "ubers-employees-built-30000-apps-that-have-saved-thousands-of-weeks-of"
+        }
+      ],
+      "prose": [
+        "Uber published how its internal Vibe platform works: it brokers agent connections to databases, files and Slack, handling auth, permissions and data security centrally, and holds destructive actions behind a human confirmation. That is the same guardrail design question you hit wiring Hermes into anything that can write."
+      ],
+      "links": [
+        {
+          "label": "Uber engineering blog",
+          "url": "https://www.uber.com/us/en/blog/ai-vibe-coding/"
+        }
+      ]
+    },
+    {
+      "uid": "c8e2eef2aff1ebaac68c474e4fb4b5e0a08a552db301135078f8f6e78b29b0f5",
+      "id": 1704,
+      "title": "DeepSeek's open-weights V4.1-Flash jumps to 56 on the Intelligence Index",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-15",
+          "time": "23:07",
+          "headline": "",
+          "href": "newsletters/2026-12-15_newsletter_the_code.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "DeepSeek shipped V4.1-Flash-1214 with open weights, moving from 32 to 56 on Artificial Analysis's index while API pricing stayed at $0.15 per million input tokens. Open weights give you something to quantize against 48GB of VRAM, with the cheap API as fallback when the box is busy."
+      ],
+      "links": [
+        {
+          "label": "V4.1-Flash-1214",
+          "url": "https://archive.codenewsletter.ai/2132452693746864478"
+        }
+      ]
+    },
+    {
+      "uid": "22287ac53d3a6c277b9b7faddad16bac0d05ed5b17052010689720fb8d0b3b08",
+      "id": 1703,
+      "title": "Claude Code's /eval-builder turns your old PRs into a code-review benchmark",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-15",
+          "time": "23:07",
+          "headline": "",
+          "href": "newsletters/2026-12-15_newsletter_the_code.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Anthropic shipped /eval-builder, a Claude Code command that replays /code-review against past PRs that shipped real bugs, showing what it caught and what it missed. That replay check is the piece missing before letting any agent review unattended, including Hermes patching its own repos."
+      ],
+      "links": [
+        {
+          "label": "eval-builder docs",
+          "url": "https://code.claude.com/docs/en/eval-builder"
+        }
+      ]
+    },
+    {
+      "uid": "a05582e00ae54b7b34dd8534f9c81c72c029551cb3725c7c4c5c14d2096cba45",
+      "id": 1702,
+      "title": "llm.asm boots a 9B model from a 16GB USB stick with no operating system",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-15",
+          "time": "23:07",
+          "headline": "**W****hat’s trending on socials and headlines**",
+          "href": "newsletters/2026-12-15_newsletter_the_code.md",
+          "anchor": "whats-trending-on-socials-and-headlines"
+        }
+      ],
+      "prose": [
+        "An engineer's small assembly program loads a 9B model straight off a 16GB USB stick, no OS, and runs it on a gaming GPU at about 105 tokens per second. It is a minimal reference for how little scaffolding inference actually needs, which is worth comparing against the stack sitting between your two 4090s and Ollama."
+      ],
+      "links": [
+        {
+          "label": "llm.asm repo",
+          "url": "https://github.com/alesha-pro/llm.asm"
+        }
+      ]
+    },
+    {
+      "uid": "693af41c62f9b12c550f63310b8caa3ef7c7b27a82e743d95da66b68fe12b8e7",
+      "id": 1701,
+      "title": "Indicator's OSINT tools-of-the-year workshop is public on YouTube",
+      "theme": "📡 Also worth knowing",
+      "sources": [
+        {
+          "pub": "Indicator",
+          "date": "2026-12-15",
+          "time": "21:01",
+          "headline": "Video",
+          "href": "newsletters/2026-12-15_newsletter_indicator.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "A recorded workshop demo of free tools released or updated over the past year for investigating websites, archiving content, and using AI in research. The slides and transcript are members-only, but the video and a companion write-up are public, so you can skim the tool list and test anything that runs locally before wiring it into Hermes."
+      ],
+      "links": [
+        {
+          "label": "Workshop video",
+          "url": "https://youtu.be/i0bxmrFAOWw"
+        },
+        {
+          "label": "Companion post",
+          "url": "https://indicator.media/p/osint-tools-2026"
+        }
+      ]
+    },
     {
       "uid": "7d0a8860b41e7fd7d9ab37810222975efc2285d0fe4012826c215260a372381c",
       "id": 1700,
