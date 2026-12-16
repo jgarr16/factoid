@@ -1,11 +1,157 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-16"
-updated: "2026-12-16"
-sources: "Benedict Evans, Superhuman AI, The Code, Indicator, Product Hunt Weekly, The Batch, DeepLearning.AI, Future Tools, The Frontier, The Product Compass, OpenRouter Team, Compound With AI, Lonely Octopus, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-17"
+updated: "2026-12-17"
+sources: "Future Tools, Superhuman AI, The Code, Indicator, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Batch, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1718. DeepSeek V4.1-Flash adds a computer-use agent and parallel tool calls**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [Future Tools · 2026-12-17 02:01 KST](newsletters/2026-12-17_newsletter_future_tools.md)*
+
+DeepSeek released V4.1-Flash-1214 with a computer-use agent and faster parallel tool calls in its API. Parallel tool calls shorten the round-trips in agent loops like Hermes', and it is worth checking whether weights follow so the two 4090s can serve it instead of a remote endpoint.
+
+- [DeepSeek release notes](https://api-docs.deepseek.com/news/news261214/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1717. Tether's Vision Si2 reads images and documents offline on a phone**
+*🧠 Open / efficient / local models*
+*🗞 [Future Tools · 2026-12-17 02:01 KST](newsletters/2026-12-17_newsletter_future_tools.md)*
+
+Tether shipped Vision Si2, a vision model small enough to look at images and read documents on a phone with no Wi-Fi, doing the work locally. That makes it a candidate for offline OCR and document intake on your own hardware, with nothing leaving the box — worth benchmarking on the 4090s before wiring it into a Hermes step.
+
+- [Video walkthrough](https://www.youtube.com/watch?v=arDChGn9LJI)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1716. GPT-6.3 Astra infers typing and handwriting from ordinary video**
+*🤖 AI security & agent risk*
+*🗞 Superhuman AI · 2026-12-16 23:10 KST — ["Turn off your Zoom camera. GPT-Astra can violate privacy in ways no one was prepared for."](newsletters/2026-12-16_newsletter_superhuman_ai.md#turn-off-your-zoom-camera-gpt-astra-can-violate-privacy-in-ways-no-one)*
+
+Astra processes audio and video frames jointly, and demos show it recovering typed text from keystroke sounds and shredded documents from footage. If you ever feed screen recordings or call video into a model, treat incidental audio and off-screen surfaces as readable — keep the camera off and scrub streams first.
+
+- [Keystroke-reading demo thread](https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1715. Claude's iOS app builds custom Home Screen widgets from a prompt**
+*🍎 Apple & Mac*
+*🗞 Superhuman AI · 2026-12-16 23:10 KST — ["**How to build a live meeting-prep widget for your iPhone with Claude**"](newsletters/2026-12-16_newsletter_superhuman_ai.md#how-to-build-a-live-meeting-prep-widget-for-your-iphone-with-claude)*
+
+Claude's iOS app can now generate custom Home Screen widgets from a chat prompt, pulling from a connected calendar or work app and refreshing on its own. The pattern — a small auto-refreshing read-out over a live data source — is the same one a Hermes status panel would need, so it is worth an hour on the phone.
+
+- [Video demo](https://www.youtube.com/watch?v=Vyf_xvsn4Os)
+- [Claude download](https://claude.com/download)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1714. A senior engineer's harness workflow keeps coding agents running for hours**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-16 23:05 KST — ["**Top Tutorial**"](newsletters/2026-12-16_newsletter_the_code.md#top-tutorial)*
+
+A senior engineer walks through three harness workflows he uses to take coding agents from rough concept to shipped app, with runs measured in hours rather than single prompts. Worth watching as a structural reference if you want Hermes jobs that persist across long tasks without constant babysitting.
+
+- [Tutorial video](https://www.youtube.com/watch?v=2jHPFlC1Gkc)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1713. Karpathy's autoresearch keeps agent changes that move a target metric**
+*⚡ Productivity & agent follow-through*
+*🗞 The Code · 2026-12-16 23:05 KST — ["**Cognition's cofounder expects agents to maintain whole codebases in 2027. Here's how you can prepare:**"](newsletters/2026-12-16_newsletter_the_code.md#cognitions-cofounder-expects-agents-to-maintain-whole-codebases-in-202)*
+
+Karpathy's autoresearch is an open-source loop that keeps an agent's edits when a target number improves and reverts them when it doesn't. It's the free equivalent of Devin Outcomes, and a clean pattern to bolt onto Hermes so unattended edits get gated by a metric rather than a human read-through.
+
+- [autoresearch repo](https://github.com/karpathy/autoresearch)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1712. Sakana Code ships an Apache 2.0 coding agent with a per-task model router**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-16 23:05 KST — ["**Today’s Brief**"](newsletters/2026-12-16_newsletter_the_code.md#todays-brief)*
+
+Sakana released Sakana Code, an open-source coding agent that runs on macOS and Linux, alongside Fugu Max v2, a router that sends each task to the best-fit model. Both are installable locally, so you can test the claimed $0.56-per-task versus $6.15 comparison on your own repos rather than taking the benchmark at face value.
+
+- [Sakana Code](https://sakana.ai/code/)
+- [Fugu Max v2](https://sakana.ai/fugu/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1711. Nvidia's Nemotron 3.5 Decision is an open 8B model for agent routing calls**
+*🧠 Open / efficient / local models*
+*🗞 The Code · 2026-12-16 23:05 KST — ["**Today’s Brief**"](newsletters/2026-12-16_newsletter_the_code.md#todays-brief)*
+
+Nvidia shipped Nemotron 3.5 Decision, an open 8B model that returns yes/no, multiple-choice, or rubric scores without generating text, built for the routing and tool-selection calls agents make constantly. At 8B it fits on one 4090 under Ollama, so Hermes could replace slow generative routing with a fast local judge instead of a hosted API.
+
+- [Nvidia announcement](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1710. Chatbot Catcher scrapes consumer chatbot answers via Playwright for audits**
+*🤖 AI security & agent risk*
+*🗞 [Indicator · 2026-12-16 23:04 KST](newsletters/2026-12-16_newsletter_indicator.md)*
+
+An open-source Python/Playwright script that drives logged-in ChatGPT, Claude and Gemini in real Chrome, saving full answers, every cited link, the model slug and a screenshot on a timed schedule. The technique is the useful part: browser automation against web-only tools where no API exists, which is exactly the fallback Hermes needs. Expect brittleness — UI changes break it, and it wants a dedicated always-on machine and throwaway accounts.
+
+- [Chatbot Catcher (GitHub)](https://github.com/Mantza/research/tree/main/Chatbot%20Catcher)
+- [Disaster News Auditor code](https://github.com/Mantza/research/tree/main/disaster-news-auditor)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1709. Interview-first prompting turns a vague app idea into one build-ready spec**
+*⚡ Productivity & agent follow-through*
+*🗞 [Lonely Octopus · 2026-12-16 10:01 KST](newsletters/2026-12-16_newsletter_lonely_octopus.md)*
+
+Rather than describing an app and iterating, have the model interview you one question at a time, then compress your answers into a single product-requirements prompt you paste into a builder. It ports directly to local models and to Hermes: a short scoping dialogue before any code generation, plus one change per round and a saved version at each working state.
+
+- [Vibe coding fundamentals (video)](https://www.youtube.com/watch?v=iLCDSY2XX7E)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1708. Serena gives coding agents project-aware code context over MCP**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Frontier · 2026-12-16 07:33 KST — ["Say hello to your next project. You launch this week."](newsletters/2026-12-16_newsletter_the_frontier.md#say-hello-to-your-next-project-you-launch-this-week)*
+
+Serena is an open-source MCP server that hands coding agents real codebase context; a Product Hunt thread recommends it alongside Claude.md-style project docs. Hermes already speaks MCP, so it's a direct way to give a 4090-hosted agent repository awareness without shipping code to a hosted IDE.
+
+- [Product Hunt forum thread](https://www.producthunt.com/p/meridian-16/how-often-do-you-re-explain-the-same-context-to-claude-or-chatgpt-when-drafting?utm_campaign=59402_2026-12-15&utm_medium=newsletter&utm_source=Frontier&utm_term=editorial)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1707. Anthropic used Claude to run and analyse half a million customer interviews**
 *⚡ Productivity & agent follow-through*
