@@ -1,11 +1,102 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-17"
-updated: "2026-12-17"
-sources: "Future Tools, Superhuman AI, The Code, Indicator, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Batch, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+updated: "2026-12-18"
+sources: "Superhuman AI, The Code, Future Tools, Indicator, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Batch, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1725. LangChain lays out a playbook for long-running persistent agents**
+*🏗️ Agent plumbing & production stacks*
+*🗞 Superhuman AI · 2026-12-17 23:11 KST — ["AI labs lean into education"](newsletters/2026-12-17_newsletter_superhuman_ai.md#ai-labs-lean-into-education)*
+
+LangChain published its strategies for agents that hold state and pursue larger goals across many steps instead of single turns. That is the live design question for Hermes jobs that run unattended — where to checkpoint state and when to hand control back to a human.
+
+- [Building persistent agents](https://www.langchain.com/blog/building-persistent-agents)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1724. Anthropic publishes how its engineers turn rough ideas into working agents**
+*🏗️ Agent plumbing & production stacks*
+*🗞 Superhuman AI · 2026-12-17 23:11 KST — ["AI labs lean into education"](newsletters/2026-12-17_newsletter_superhuman_ai.md#ai-labs-lean-into-education)*
+
+Anthropic wrote up its internal process for going from a vague idea to a deployed agent, including scoping and evaluation steps. Worth reading against Hermes: the eval and guardrail sections are exactly what home-built agent loops skip until something breaks unattended.
+
+- [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1723. Meta ships a cookbook of agent-ready prompts for its Muse image and video models**
+*⚙️ LLM tooling & SDKs*
+*🗞 Superhuman AI · 2026-12-17 23:11 KST — ["The biggest AI news and breakthroughs this week"](newsletters/2026-12-17_newsletter_superhuman_ai.md#the-biggest-ai-news-and-breakthroughs-this-week)*
+
+Meta published a GitHub cookbook with detailed prompting briefs for Muse Image and Video 2, written to be handed to an agent rather than composed by hand. The pattern — versioned prompt files with documented expected outputs — transfers to your own Ollama pipelines even if you never call Meta's models.
+
+- [Meta model cookbook (GitHub)](https://github.com/meta-models/meta-model-cookbook/tree/main/09_muse_image_video#using-an-agent)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1722. Tear replays thousands of action sequences to pin down flaky bugs**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-17 23:08 KST — ["**Top Repo**"](newsletters/2026-12-17_newsletter_the_code.md#top-repo)*
+
+The repo runs thousands of action sequences against a live app, shrinks any failure into a minimal reproducible sequence with a replay token, and lets your coding agent write the tests from it. Self-hosted, so it can sit in your own pipeline when you need to prove a UI automation is actually stable.
+
+- [Tear repo](https://github.com/anomalyco/tear)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1721. opendrs scores each pull request so only risky changes reach a reviewer**
+*🤖 AI security & agent risk*
+*🗞 The Code · 2026-12-17 23:08 KST — ["**Executives have 3 questions about AI that your team can't answer yet. Here's what you should know:**"](newsletters/2026-12-17_newsletter_the_code.md#executives-have-3-questions-about-ai-that-your-team-cant-answer-yet-he)*
+
+An open-source repo that assigns every pull request a risk score — the concrete rule for deciding which changes can skip human review. Useful if you let Hermes open PRs against your own tooling: the score is a cheap gate before anything merges unattended.
+
+- [opendrs repo](https://github.com/error-path/opendrs)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1720. raven-1 grades every agent run at a fraction of frontier cost**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [The Code · 2026-12-17 23:08 KST](newsletters/2026-12-17_newsletter_the_code.md)*
+
+LangChain's raven-1 is an evaluator model for agent trajectories, claiming 90% of Opus 5.5's accuracy at 450x lower cost, which makes grading every run affordable instead of spot-checking. For Hermes that means a cheap second pass over each finished task to catch silent failures before they reach you.
+
+- [LangChain blog](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1719. Loyal shrinks a 27B model to 6GB by storing weights as three values**
+*🧠 Open / efficient / local models*
+*🗞 [The Code · 2026-12-17 23:08 KST](newsletters/2026-12-17_newsletter_the_code.md)*
+
+Loyal, a startup building a private on-device assistant, published open weights for a 27B model compressed from 54GB to 6GB, and it answers questions locally on an Apple Watch. That footprint leaves your two 4090s enormous headroom, so it is worth pulling into Ollama and timing against whatever 27B you run now.
+
+- [Loyal 6GB](https://loyal.ai/6gb)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1718. DeepSeek V4.1-Flash adds a computer-use agent and parallel tool calls**
 *🏗️ Agent plumbing & production stacks*
