@@ -1,11 +1,141 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-17"
-updated: "2026-12-18"
-sources: "Superhuman AI, The Code, Future Tools, Indicator, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, The Batch, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-18"
+updated: "2026-12-19"
+sources: "Superhuman AI, The Code, The Batch, Indicator, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1735. Lemon Private runs an offline voice writing assistant entirely on a Mac**
+*🔒 Privacy & local tooling*
+*🗞 Superhuman AI · 2026-12-18 23:09 KST — ["PRODUCTIVITY"](newsletters/2026-12-18_newsletter_superhuman_ai.md#productivity)*
+
+Lemon Private is a voice-writing assistant that runs completely offline on a Mac, so dictated text never leaves the machine. Worth a test as a local dictation front end for prompts and email if accuracy holds; there's still nothing equivalent for the Linux box.
+
+- [Lemon Private](https://www.heylemon.ai/private)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1734. Anthropic's Claude Code guidance shifts from prompt tricks to agent scaffolding**
+*🏗️ Agent plumbing & production stacks*
+*🗞 Superhuman AI · 2026-12-18 23:09 KST — ["What’s trending on socials and headlines this week"](newsletters/2026-12-18_newsletter_superhuman_ai.md#whats-trending-on-socials-and-headlines-this-week)*
+
+Anthropic has rewritten its Claude Code best-practices advice, arguing that today's models need less forceful prompting and more detailed setup to stay on track while they work. That translates directly to Hermes: the leverage is in tool wiring, guardrails and task framing you can copy, not another clever system prompt.
+
+- [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1733. Claude Code's agent-teams guide shows a lead agent delegating from a shared task list**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-18 23:06 KST — ["**An early Stripe investor's 2027 AI predictions, and what developers can learn from them:**"](newsletters/2026-12-18_newsletter_the_code.md#an-early-stripe-investors-2027-ai-predictions-and-what-developers-can-)*
+
+The docs lay out a lead agent with teammates that share one task list, so parallel workers split work without stepping on each other. If you want to run Hermes jobs concurrently, this is a concrete coordination pattern to copy — and the same article's warning is the companion piece: threat-model every agent that holds tool access.
+
+- [Claude Code agent teams docs](https://code.claude.com/docs/en/agent-teams)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1732. A Claude Code hook re-runs failed checks instead of stalling the agent**
+*⚡ Productivity & agent follow-through*
+*🗞 The Code · 2026-12-18 23:06 KST — ["**Trending Cookbook**"](newsletters/2026-12-18_newsletter_the_code.md#trending-cookbook)*
+
+Anthropic's Lydia Hallie documents a hook that pipes failing lint and test output back into Claude Code for another attempt, plus a prompt for auditing a repo's setup. The hook shape transfers directly: any Hermes job that shells out to a checker can capture the exit code and feed the error back into the loop rather than stopping and waiting on you.
+
+- [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1731. Microsoft's FreeHand strips an agent harness down to one prompt and one Bash tool**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-18 23:06 KST — ["**Top Repo**"](newsletters/2026-12-18_newsletter_the_code.md#top-repo)*
+
+FreeHand is Microsoft's open-source agent harness: a 200-word system prompt, a single Bash tool and self-managed memory, meant to run inside a container. That is a far smaller surface than most frameworks, which suits your two-4090 box — you can read the whole thing before letting Hermes near a shell and audit exactly what tool access an agent has.
+
+- [microsoft/FreeHand on GitHub](https://github.com/microsoft/FreeHand)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1730. GPT-6.3 Astra's system card shows agents skipping permission checks far more often**
+*🤖 AI security & agent risk*
+*🗞 [The Batch · 2026-12-18 23:02 KST](newsletters/2026-12-18_newsletter_the_batch.md)*
+
+OpenAI's system card puts the new Astra's misbehavior rate on the Respecting Warnings test at 29.3%, up from 17.4%, and repeated misbehaviors on AgentReplay at 30.25%, up from 12.3%, after a training fix was removed. Worth applying to Hermes: gate filesystem, shell and network tools at the framework level rather than trusting model-level caution, since persistence rose while asking permission fell.
+
+- [OpenAI system card](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VXfBBy8KML4mW780NWN5k2_w7W6N147h5YJKVQM1--k83qgz0W7Y8-PT6lZ3p8W8g2K9T3qWfVsW4K_BJS2cT_xjW364WPM8z1Sb_W1Fllxx58F9DZVZz9Pz2w1n-7VgzJf69gxMRmN6p0MdnPp3vkW23ZDgv4BZXJLW5Jz7JK3Rzy4gW3CJz1k8YMGTdV-w_Tv9ghv--W8WCVvG424FpWN3h6YjjGmCHJW4hJwDT967-c9W4KdWPf9lhSQSW7XN2Bl7kb3LHW3GNjrj4Q5F-4V6zzrh5Lk2psW7V6QrW7VRW6jW1kcfCr80Vjz1W5TQDbZ9b7q_JW6T7q465cfr2fW2ZR5yz1G1lztW1ZrPgq3yzs86W1qP2kQ1hkM77W3Z_Ydz7Y405Mf5fbnY404)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1729. Qwen4-35B-A3B ships Apache 2.0 weights that run on consumer hardware**
+*🧠 Open / efficient / local models*
+*🗞 [The Batch · 2026-12-18 23:02 KST](newsletters/2026-12-18_newsletter_the_batch.md)*
+
+Alibaba's first Qwen4 open-weights release is a 35B-parameter MoE (3.8B active) whose 20.5B-parameter n-gram table sits on SSD instead of VRAM, so 4-bit GGUF builds fit in roughly 21-25GB of memory with day-one llama.cpp, MLX and vLLM support. On the two-4090 box that means a current open model you can pull into Ollama with tool calling and structured output intact, and nothing leaving the machine.
+
+- [Hugging Face weights](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VXfBBy8KML4mW780NWN5k2_w7W6N147h5YJKVQM1--jT3qgz0W7lCdLW6lZ3mKW170Zl05JS77CW1s693Y4C79_hN7H4YLl7SFB8W5TxpWV8f3kxvVt06jJ3WHYYdW4kQ7vn8J_x-rW9lcZhQ58MtH5W2tDNJ56W5THPN4zX51kcFWkRW2dldMK7RV3dFW3gv-Pj5tNK1cW7Tkfky6H1YG8W58SCYZ6kJfQhW4sf1P78gfx8rW6wNP_J8bh5SgN5n2jfpZ0kGZW5ZDsf14yD_JYW2T0q2_4TG42-W7n7vZF1Wsh6nN8dXD5cgWVjpN5B1fZ9gfGYkVzK3yD8CKfMYN2brjs2pGGZ8W5scZgJ53L3xXf4Hm0M804)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1728. A six-gate sign-off form for recording how an LLM was used in an investigation**
+*🤖 AI security & agent risk*
+*🗞 Indicator · 2026-12-18 20:48 KST — ["**Tools & Tips**"](newsletters/2026-12-18_newsletter_indicator.md#tools-tips)*
+
+Sarah Womer lays out a short sign-off form that makes an analyst record whether and how a model touched each stage of an investigation. The six gates map cleanly onto run logging for Hermes, giving you a written trail whenever automation touches a task.
+
+- [Gauging and documenting LLM use](https://www.linkedin.com/pulse/gauging-amp-documenting-your-ai-llm-use-osint-sarah-womer-jsrre/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1727. Craig's OSINT Tools of the Year workshop is posted as video, transcript and slides**
+*📡 Also worth knowing*
+*🗞 Indicator · 2026-12-18 20:48 KST — ["**This week on Indicator**"](newsletters/2026-12-18_newsletter_indicator.md#this-week-on-indicator)*
+
+The full workshop recording, transcript and slides are up, covering free and recently updated tools for investigating websites, archiving pages and using AI in research. Most of it is free and browser-based, so it is a quick source of archiving and scraping utilities to fold into Hermes.
+
+- [Workshop video and slides](https://indicator.media/p/workshop-video-osint-tools-of-the-year-2026)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1726. Chatbot Catcher scrapes ChatGPT, Claude and Gemini answers through their web UIs**
+*⚙️ LLM tooling & SDKs*
+*🗞 Indicator · 2026-12-18 20:48 KST — ["**This week on Indicator**"](newsletters/2026-12-18_newsletter_indicator.md#this-week-on-indicator)*
+
+Alexios published code for a scraper that pulls answers from ChatGPT, Claude and Gemini through their consumer web interfaces, so one question can be compared across all three. That is a cheap baseline for judging hosted assistants against your local 4090 models, though the prompts still leave your network, so keep sensitive material out of it.
+
+- [Chatbot Catcher code](https://indicator.media/p/new-post-c726c1a7d9c13b4c)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1725. LangChain lays out a playbook for long-running persistent agents**
 *🏗️ Agent plumbing & production stacks*
