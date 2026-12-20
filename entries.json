@@ -1,8 +1,83 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
-  "sweep": "2025-09-08 → 2026-12-18",
+  "updated": "2026-12-21",
+  "sweep": "2025-09-08 → 2026-12-21",
   "entries": [
+    {
+      "uid": "0c82162284f66715a9217b44c310193b6867ae21808460dfa9c4bf1962d0e774",
+      "id": 1738,
+      "title": "Muse Realtime Voice ships 200+ preset voices across 70+ languages",
+      "theme": "🗣️ Voice · TTS & STT",
+      "sources": [
+        {
+          "pub": "Product Hunt Weekly",
+          "date": "2026-12-21",
+          "time": "03:29",
+          "headline": "",
+          "href": "newsletters/2026-12-21_newsletter_product_hunt_weekly.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Meta's realtime voice offering for people building voice agents, with more than 200 preset voices trained in over 70 languages. Useful as a quality benchmark against your local Piper/Whisper stack, but it is hosted, so keep anything sensitive on the 4090s."
+      ],
+      "links": [
+        {
+          "label": "Muse Realtime Voice launch",
+          "url": "https://www.producthunt.com/products/meta-ai/launches/muse-realtime-voice?utm_campaign=59633_2026-12-20&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=editorial"
+        }
+      ]
+    },
+    {
+      "uid": "08755a7362854feef7281b6dad8e71faba943d4446f8519b2eb4e3e6dc7f1fde",
+      "id": 1737,
+      "title": "Ateve sells agent-oriented web search at a fraction of Exa's price",
+      "theme": "💸 Token & infra economics",
+      "sources": [
+        {
+          "pub": "Product Hunt Weekly",
+          "date": "2026-12-21",
+          "time": "03:29",
+          "headline": "",
+          "href": "newsletters/2026-12-21_newsletter_product_hunt_weekly.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "A search API built for AI agents, positioned purely on cost against Exa. Worth pricing against whatever Hermes calls today for retrieval, though routing agent queries through a third party cuts against your privacy stance — a local SearXNG instance remains the fallback."
+      ],
+      "links": [
+        {
+          "label": "Ateve on Product Hunt",
+          "url": "https://www.producthunt.com/posts/ateve?utm_campaign=59633_2026-12-20&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=featured"
+        }
+      ]
+    },
+    {
+      "uid": "4a4a7f7b1a5aec6fce591fa0504da998e4985034302dc0b4cef1b72f29b75ad7",
+      "id": 1736,
+      "title": "SocialInbox redraws Threads and X feeds as a Gmail-style inbox",
+      "theme": "🔒 Privacy & local tooling",
+      "sources": [
+        {
+          "pub": "Product Hunt Weekly",
+          "date": "2026-12-21",
+          "time": "03:29",
+          "headline": "",
+          "href": "newsletters/2026-12-21_newsletter_product_hunt_weekly.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "An open-source browser extension that renders Threads and X posts as email threads and attachments, reading only what the browser already loaded and sending nothing anywhere. If you want to skim social feeds on the Linux workstation without a live feed glowing on screen, this keeps everything client-side, with nothing to run on the 4090s."
+      ],
+      "links": [
+        {
+          "label": "SocialInbox on Product Hunt",
+          "url": "https://www.producthunt.com/posts/socialinbox?utm_campaign=59633_2026-12-20&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=editorial"
+        }
+      ]
+    },
     {
       "uid": "81597e8724917e917e9ab432b95353a38e6b0c4359d6d115f6d1195b57266ccf",
       "id": 1735,

@@ -1,11 +1,50 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-18"
-updated: "2026-12-19"
-sources: "Superhuman AI, The Code, The Batch, Indicator, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, Product Hunt Weekly, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-21"
+updated: "2026-12-21"
+sources: "Product Hunt Weekly, Superhuman AI, The Code, The Batch, Indicator, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1738. Muse Realtime Voice ships 200+ preset voices across 70+ languages**
+*🗣️ Voice · TTS & STT*
+*🗞 [Product Hunt Weekly · 2026-12-21 03:29 KST](newsletters/2026-12-21_newsletter_product_hunt_weekly.md)*
+
+Meta's realtime voice offering for people building voice agents, with more than 200 preset voices trained in over 70 languages. Useful as a quality benchmark against your local Piper/Whisper stack, but it is hosted, so keep anything sensitive on the 4090s.
+
+- [Muse Realtime Voice launch](https://www.producthunt.com/products/meta-ai/launches/muse-realtime-voice?utm_campaign=59633_2026-12-20&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=editorial)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1737. Ateve sells agent-oriented web search at a fraction of Exa's price**
+*💸 Token & infra economics*
+*🗞 [Product Hunt Weekly · 2026-12-21 03:29 KST](newsletters/2026-12-21_newsletter_product_hunt_weekly.md)*
+
+A search API built for AI agents, positioned purely on cost against Exa. Worth pricing against whatever Hermes calls today for retrieval, though routing agent queries through a third party cuts against your privacy stance — a local SearXNG instance remains the fallback.
+
+- [Ateve on Product Hunt](https://www.producthunt.com/posts/ateve?utm_campaign=59633_2026-12-20&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=featured)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1736. SocialInbox redraws Threads and X feeds as a Gmail-style inbox**
+*🔒 Privacy & local tooling*
+*🗞 [Product Hunt Weekly · 2026-12-21 03:29 KST](newsletters/2026-12-21_newsletter_product_hunt_weekly.md)*
+
+An open-source browser extension that renders Threads and X posts as email threads and attachments, reading only what the browser already loaded and sending nothing anywhere. If you want to skim social feeds on the Linux workstation without a live feed glowing on screen, this keeps everything client-side, with nothing to run on the 4090s.
+
+- [SocialInbox on Product Hunt](https://www.producthunt.com/posts/socialinbox?utm_campaign=59633_2026-12-20&utm_medium=newsletter&utm_source=Weekly+Digest&utm_term=editorial)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1735. Lemon Private runs an offline voice writing assistant entirely on a Mac**
 *🔒 Privacy & local tooling*
