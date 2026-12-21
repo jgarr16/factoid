@@ -1,11 +1,101 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-21"
-updated: "2026-12-21"
-sources: "Product Hunt Weekly, Superhuman AI, The Code, The Batch, Indicator, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+updated: "2026-12-22"
+sources: "The Code, Superhuman AI, Indicator, Product Hunt Weekly, The Batch, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1745. Tutorial rebuilds bloated agent skills as one workflow file plus a check script**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-21 23:11 KST — ["**Top Tutorial**"](newsletters/2026-12-21_newsletter_the_code.md#top-tutorial)*
+
+The tutorial walks through collapsing a pile of agent skills into a single workflow file and one check script, plus a quick test for whether a skill actually improves output. The test is the part worth copying into Hermes: measure each skill instead of accumulating them.
+
+- [Tutorial video](https://www.youtube.com/watch?v=xFBAekrNIPs)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1744. Prompt rules for an always-on agent that stays silent unless it has news**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-21 23:11 KST — ["**Trending Cookbook**"](newsletters/2026-12-21_newsletter_the_code.md#trending-cookbook)*
+
+A LangChain engineer shared the prompt rules behind an assistant that wakes hourly but only speaks when something actually changed. That is the pattern Hermes needs for scheduled runs: an hourly wake plus silence-by-default keeps automation useful instead of noisy.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1743. Snyk's CTO documents four rules for running coding agents on real PRs**
+*🤖 AI security & agent risk*
+*🗞 The Code · 2026-12-21 23:11 KST — ["**A security company’s CTO put AI agents on over half their PRs. Here are 4 lessons for doing it safely:**"](newsletters/2026-12-21_newsletter_the_code.md#a-security-companys-cto-put-ai-agents-on-over-half-their-prs-here-are-)*
+
+Snyk merges AI-written PRs at scale — 56% by October — with agents in credential-free sandboxes, and published the failure data and four operating rules behind it. The numbers matter for CI design: AI PRs failed dependency checks 2.7% versus 1.7%, and review capacity, not generation speed, became the bottleneck.
+
+- [Snyk engineering post](https://snyk.io/blog/building-snyk-software-factory-ai-agents/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1742. Gemini Helium runs parallel coding agents at $1.50 per million input tokens**
+*💸 Token & infra economics*
+*🗞 [The Code · 2026-12-21 23:11 KST](newsletters/2026-12-21_newsletter_the_code.md)*
+
+Google shipped Gemini Helium, a low-cost model built to absorb many small parallel tasks while a larger model plans the work, and opened Antigravity's cloud /swarm agents to all developers. That sets a hosted price floor for fan-out jobs in Hermes, while anything sensitive stays on the local box.
+
+- [Gemini Helium docs](https://aistudio.google.com/docs/whats-new-gemini-helium)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1741. Meta's Muse Realtime Voice offers 200+ preset voices for streaming speech**
+*🗣️ Voice · TTS & STT*
+*🗞 Superhuman AI · 2026-12-21 23:08 KST — ["PRODUCTIVITY"](newsletters/2026-12-21_newsletter_superhuman_ai.md#productivity)*
+
+Meta Research published a real-time voice model with a library of 200+ preset voices. Worth benchmarking on the two-4090 box against whatever TTS you run now — preset voices cut the voice-cloning setup step if you just need Hermes to speak in a consistent, non-default timbre.
+
+- [Muse Realtime Voice](https://research.meta.ai/blog/muse-realtime-voice)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1740. Hue tests AI agents in simulated Gmail and Slack before they touch real accounts**
+*🏗️ Agent plumbing & production stacks*
+*🗞 Superhuman AI · 2026-12-21 23:08 KST — ["PRODUCTIVITY"](newsletters/2026-12-21_newsletter_superhuman_ai.md#productivity)*
+
+Hue is a service that runs your agent against simulated Gmail, Slack and similar apps so you can watch it act without live credentials. For Hermes, that means dry-running multi-step automations — mail triage, reply drafting — before pointing them at a real inbox, and keeping the blast radius small when a tool call goes wrong.
+
+- [Hue](https://hue.run/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1739. Caulfield's free 25 Goldens and Facts Machine prompts turn an LLM into a fact-checker**
+*🏗️ Agent plumbing & production stacks*
+*🗞 [Indicator · 2026-12-21 22:02 KST](newsletters/2026-12-21_newsletter_indicator.md)*
+
+Mike Caulfield published the prompt sets behind his agentic fact-checker: 25 Goldens retrieves the three most similar past examples, then the agent researches, argues in Toulmin form, and rechecks itself in waves, at roughly $1.40 per first pass. It is a few-shot pattern you can rebuild on the 4090s through Ollama, keeping claim text off hosted APIs.
+
+- [25 Goldens Prompt](https://checkplease.neocities.org/25-goldens-prompt/index.html)
+- [Facts Machine](https://checkplease.neocities.org/facts-machine/index.html)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1738. Muse Realtime Voice ships 200+ preset voices across 70+ languages**
 *🗣️ Voice · TTS & STT*

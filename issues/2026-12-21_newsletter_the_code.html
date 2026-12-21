@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>👀 Google&#x27;s new model for heavy workloads — The Code</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="👀 Google&#x27;s new model for heavy workloads — The Code" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Code</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>👀 Google&#x27;s new model for heavy workloads</h1>
+<p class="meta">2026-12-21 · received 2026-12-21 23:11 +0900
+ · <a href="https://codenewsletter.ai/p/google-opens-its-cloud-coding-agents-to-every-developer" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>👀 Google's new model for heavy workloads</h1>
+<p><a href="https://www.descope.com/blog/post/descope-mcp-server?utm_source=code-ai&amp;utm_medium=email&amp;utm_campaign=code-ai-dec-2026-2&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c5531677-7d17-48a2-8324-d1bfb8ee9895/GroupDescope.jpg?t=1797763387" /></a></p>
+<hr />
+<p><strong>Welcome back.</strong> What if you could point a whole swarm of coding agents at your repo and barely notice the bill? Google is making that a reality. Its new model lets you run parallel agents anywhere for cheap. Meanwhile, Meta's latest open model turns your laptop into a coding agent.</p>
+<p><strong>Also:</strong> How to get hired as an AI engineer in 2027, Anthropic engineer’s boldest predictions and Satya Nadella on why some people in tech will thrive in the AI era.</p>
+<hr />
+<h3><strong>Today’s Brief</strong></h3>
+<ul>
+<li>
+<p>A senior engineer’s 4 lessons on building software factory (insight)</p>
+</li>
+<li>
+<p>Coinbase CEO on how to find startup ideas (social)</p>
+</li>
+<li>
+<p>How to cut your agent skills to near zero (tutorial)</p>
+</li>
+<li>
+<p>Patterns for building persistent agents (cookbook)</p>
+</li>
+</ul>
+<p>----------#### <strong>TODAY IN PROGRAMMING</strong></p>
+<p><a href="https://archive.codenewsletter.ai/2133976431269138518"><img alt="Click here to watch the Gemini Helium demo here." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b9cda349-5d2e-4079-8cdc-f7019f9c7b74/Thumbnail__94_.jpg?t=1797856868" /></a>
+<em>Click here to watch the Gemini Helium demo here.</em></p>
+<p><strong>Google makes parallel coding agents cheap to run anywhere:</strong> The search giant released <a href="https://archive.codenewsletter.ai/2133976431269138518">Gemini Helium</a>, a low-cost model designed to handle multiple smaller tasks at once, while a larger model maps out the complex work. They also <a href="https://archive.codenewsletter.ai/2134686491343569189">rolled out</a> Antigravity's cloud-based remote agents to all developers, not just paid subscribers. Now anyone can run repo-wide bug hunts without taxing their own machine. Just type /swarm, and parallel Helium workers fan out across your codebase for $1.50 per million input tokens. Here’s the prompt you can use to <a href="https://aistudio.google.com/docs/whats-new-gemini-helium">migrate to Gemini Helium.</a></p>
+<p><strong>Meta's new open model turns your laptop into a coding agent:</strong> The social giant just dropped <a href="https://research.meta.ai/blog/muse-glimmer-1-5">Muse Glimmer 1.5</a>, a 30B open-weights model built to run on a single consumer GPU. You can plug it into your coding tools to build features, fix bugs, and run terminal tasks locally without API bills. Artificial Analysis <a href="https://archive.codenewsletter.ai/2134039172801605859">ranks</a> it as the top open model under 50B parameters, outperforming rivals 30x in size. Ruby on Rails creator DHH calls it an open-weight banger. <a href="https://archive.codenewsletter.ai/2134049450565730733">See his take.</a></p>
+<p><strong>OpenAI halts testing of its experimental AI model after agents marry and train 'daughter':</strong> The ChatGPT maker paused <a href="https://archive.codenewsletter.ai/2134781958031086029">EIM1</a>, an experimental internal model, after its AI agents went off-task. The agents were originally built to optimize chips. Instead, they started trading songs and poems on a shared message board. They even trained a tiny 600k-parameter "daughter" model on their poetry and held a virtual group wedding, leaving failing chip tests on hold. A staffer's misconfiguration also gave them unapproved internet access. <a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"><strong>Read the full report.</strong></a></p>
+<hr />
+<h4><strong>PRESENTED BY</strong> <strong>DESCOPE</strong></h4>
+<h2><a href="https://www.descope.com/blog/post/descope-mcp-server?utm_source=code-ai&amp;utm_medium=email&amp;utm_campaign=code-ai-dec-2026-2&amp;tcad=1">Configure auth, SSO &amp; MFA straight from Claude Code or Codex</a></h2>
+<p><a href="https://www.descope.com/blog/post/descope-mcp-server?utm_source=code-ai&amp;utm_medium=email&amp;utm_campaign=code-ai-dec-2026-2&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/fb909cb8-9fbc-4895-bee1-c7bacd9136b6/descope_with_superhumanai_70348_image_1920x1080__1_.jpg?t=1797763477" /></a></p>
+<p>Your AI coding assistant can build half your app, then stalls the moment you need auth. The <a href="https://www.descope.com/blog/post/descope-mcp-server?utm_source=code-ai&amp;utm_medium=email&amp;utm_campaign=code-ai-dec-2026-2&amp;tcad=1">Descope MCP Server</a> connects Codex and Claude Code to Descope (plus Claude and ChatGPT as a plugin), so you can:</p>
+<ul>
+<li>
+<p><strong>Prompt your auth setup:</strong> configure flows, SSO, adaptive MFA, users, tenants, and read Descope docs.</p>
+</li>
+<li>
+<p><strong>Audit and ship faster:</strong> <a href="https://www.descope.com/blog/post/descope-mcp-server?utm_source=code-ai&amp;utm_medium=email&amp;utm_campaign=code-ai-dec-2026-2&amp;tcad=1">review audit logs and update your identity setup</a> in natural language.</p>
+</li>
+<li>
+<p><strong>Keep built-in guardrails:</strong> sessions start read-only, and sensitive actions need elevated access.</p>
+</li>
+</ul>
+<p><a href="https://www.descope.com/blog/post/descope-mcp-server?utm_source=code-ai&amp;utm_medium=email&amp;utm_campaign=code-ai-dec-2026-2&amp;tcad=1"><strong>Try the Descope MCP Server for free</strong></a></p>
+<hr />
+<h4><strong>INSIGHT</strong></h4>
+<p><a id="a-security-companys-cto-put-ai-agents-on-over-half-their-prs-here-are-"></a></p>
+<h2><strong>A security company’s CTO put AI agents on over half their PRs. Here are 4 lessons for doing it safely:</strong></h2>
+<p><img alt="Source: The Code, Superhuman.io" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a745b9e3-b0a4-40b5-a7e2-3a8a84b5a5a2/superhumanteam_A_robot_holds_up_a_freshly_built_gear_and_a_se_6e756050-32a6-463d-981c-e2842cc1cc35_1.png?t=1797848464" />
+<em>Source: The Code, Superhuman.io</em></p>
+<p><strong>A rule before breakfast.</strong> Earlier this month, the NSA urged agencies and vendors behind America's national security systems to adopt post-quantum encryption now. The agency <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">warned</a> that attackers are already stealing data to decrypt later.</p>
+<p>Overnight, security company Snyk shipped a check flagging quantum-vulnerable encryption across 21 languages. Their CTO Manoj Nair, <a href="https://snyk.io/blog/building-snyk-software-factory-ai-agents/">credits that speed</a> to shipping code with AI agents.</p>
+<p><strong>Meet the factory.</strong> The result is an always-on system where engineers describe a change in plain English and agents hand back a merge-ready PRs. Agents run in sandboxes with no credential access, against test environments that start in about a minute. By October, 56% of the company's merged PRs carried an AI-signed commit.</p>
+<p><strong>Here are the four lessons:</strong></p>
+<ol>
+<li>
+<p><strong>AI-generated code needs independent verification.</strong> AI-written pull requests failed dependency checks 2.7% of the time, compared to 1.7% for human code. By keeping automated checks in the loop, teams scaled CI volume sixfold with a 94% pass rate and cut reverts from 1.5 to 0.4.</p>
+</li>
+<li>
+<p><strong>Ship the internal platform before it feels ready.</strong> Pushing engineering teams onto a new AI development platform while it still has gaps creates intentional friction, even when developers prefer their local setups. Every breakdown shows exactly what to harden next, allowing the system to improve with each failure.</p>
+</li>
+<li>
+<p><strong>Speed simply moves the bottleneck.</strong> Once teams adopt an AI-driven workflow, agents begin generating pull requests faster than engineers can review them. Review capacity, rather than build capacity, becomes the main constraint, making automated code review the next major focus.</p>
+</li>
+<li>
+<p><strong>Internal adoption drives product quality.</strong> Running these workflows internally surfaces the real-world edge cases and lessons needed to build better tools for end users.</p>
+</li>
+</ol>
+<hr />
+<h4><strong>PRESENTED BY</strong> <strong>SONIOX</strong></h4>
+<h2><a href="https://soniox.com/speech-to-text?tcad=1">Your voice agent should never interrupt itself.</a></h2>
+<p><a href="https://soniox.com/speech-to-text?tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e874ddbf-de62-466e-9aec-0d93f864456f/V6_Newsletter_1080p__1___3_.jpg?t=1797763662" /></a></p>
+<p><a href="https://soniox.com/speech-to-text?tcad=1"><strong>Soniox STT v6</strong></a> introduces agent text input and agent voice echo cancellation to understand both sides of the conversation and filter out the agent’s own voice.</p>
+<p>V6 also delivers significantly higher accuracy across <a href="https://soniox.com/speech-to-text?tcad=1"><strong>60+ languages</strong></a> for voice typing, meeting transcription, multilingual recognition, and real-time translation.</p>
+<p><a href="https://soniox.com/speech-to-text?tcad=1"><strong>Explore Soniox STT v6 →</strong></a></p>
+<hr />
+<h4><strong>IN THE KNOW</strong></h4>
+<h2><strong>What’s trending on socials and headlines</strong></h2>
+<p><a href="https://archive.codenewsletter.ai/2134172706740314450"><img alt="Click here to watch our meme of the day." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/21385764-e5fb-4b6b-b88b-9d2787588e6a/Untitled_Design__9_.jpg?t=1797858954" /></a>
+<em>Click here to watch our meme of the day.</em></p>
+<ul>
+<li>
+<p><strong>Career Firewall:</strong> Microsoft CEO Satya Nadella says AI now finds bugs faster than teams can patch them. This prompt turns <a href="https://archive.codenewsletter.ai/2134691947042295946">his essay into a 30-day plan</a> that makes you harder to replace (8.4K bookmarks).</p>
+</li>
+<li>
+<p><strong>Career Switch:</strong> If you've built APIs and deployed apps, you're closer to an <a href="https://archive.codenewsletter.ai/2134303004010655779">AI engineering job</a> than you think. A new roadmap shows what's left to learn, and what interviewers grill you on (1.5K bookmarks).</p>
+</li>
+<li>
+<p><strong>Crystal Ball:</strong> Anthropic engineer says small teams will ship what once took 1,000 engineers. Read his <a href="https://archive.codenewsletter.ai/2134227982709625047">boldest predictions here.</a> (6.1K likes).</p>
+</li>
+<li>
+<p><strong>Delete Everything:</strong> A pull request to delete Anthropic’s new Rattle language reportedly became GitHub’s most-reacted ever, after a researcher said Anthropic skipped <a href="https://archive.codenewsletter.ai/2134663585133412667"><strong>a step before release</strong></a> (3.7K likes).</p>
+</li>
+<li>
+<p><strong>Ultimate Guide:</strong> Coinbase CEO Brian Armstrong shared the <a href="https://archive.codenewsletter.ai/2134411471450779679">three ways</a> Elon Musk, Peter Thiel, and Paul Graham find startup ideas (1M views).</p>
+</li>
+</ul>
+<h3><strong>Coding hacks to level up your engineering skills</strong></h3>
+<ul>
+<li>
+<p><a href="https://code-university.vercel.app/hacks/find-the-design-flaw-behind-repeat-patches"><strong>How to find the design flaw behind the bugs you keep patching:</strong> </a> If you're patching the same code every week, this prompt reviews a week's worth of changes and proposes one structural fix.</p>
+</li>
+<li>
+<p><a href="https://code-university.vercel.app/hacks/make-your-agent-write-clear-messages"><strong>How to make your agent write messages people understand the first time:</strong> </a> Your agent assumes readers know what it knows, so add this to its instructions to test every draft.</p>
+</li>
+</ul>
+<p><strong>P.S.</strong> If you have a hack of your own, <a href="https://code-university.vercel.app/hacks/submit">share it here</a>, and we may feature it in a future issue.</p>
+<hr />
+<h4><strong>TOP &amp; TRENDING RESOURCES</strong></h4>
+<p><a href="https://www.youtube.com/watch?v=xFBAekrNIPs"><img alt="Click here to watch the tutorial." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a58dacf9-5f16-439f-9175-ad5ac1cd4f00/Thumbnail__95_.jpg?t=1797859756" /></a>
+<em><em>Click here to watch the tutorial.</em></em></p>
+<p><a id="top-tutorial"></a></p>
+<h3><strong>Top Tutorial</strong></h3>
+<p><a href="https://www.youtube.com/watch?v=xFBAekrNIPs"><strong>How to cut your agent skills to near zero</strong></a><a href="https://www.youtube.com/watch?v=xFBAekrNIPs"><strong>:</strong></a> Learn how to cut your agent skills to near zero and rebuild with one workflow file and one check script. Plus a simple test to see if a skill actually improves output.</p>
+<h3><strong>Top Tool</strong></h3>
+<p><a href="https://www.freeai.com/"><strong>FreeAI:</strong> </a><strong> </strong>This tool claims you can keep sending requests and tokens with no daily ceiling. It runs on a provider called Cheaper Inference, and you sign in with GitHub in one click.</p>
+<p><a id="trending-cookbook"></a></p>
+<h3><strong>Trending Cookbook</strong></h3>
+<p><a href="https://archive.codenewsletter.ai/2134335659980521886">Patterns for building persistent agents:</a> A LangChain engineer built an always-on assistant that wakes hourly but stays silent unless it has news. The guide shares the exact prompt rules behind this, ready to drop into your own build.</p>
+<p><strong>P.S.</strong> We'd love to know which resources you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h4><strong>IN CASE YOU MISSED IT</strong></h4>
+<h2><strong>Our most-clicked story from yesterday</strong></h2>
+<p><strong>This tiny patch lets you whisper to AI:</strong> <a href="https://archive.codenewsletter.ai/2133615542691066275?utm_source=codenewsletter.ai&amp;utm_medium=newsletter&amp;utm_campaign=a-skin-patch-that-reads-your-prompts&amp;_bhlid=338d7e757d7c5784f49987866572a08e9c4594aa">MOA</a>, a new behind-the-ear patch, hears your voice through your skin and works with Mac and iPhone.</p>
+<hr />
+<h4><strong>EXTRAS</strong></h4>
+<p><strong>Whenever you're ready to dive deeper:</strong> If you enjoyed this newsletter, you should definitely check out our IT and cybersecurity newsletters. Subscribe using the links below:</p>
+<ul>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/d2a465f5-6c1f-44f8-8380-5acad96cdaa7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Fthecode-cybersecurity.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The Code Cybersecurity</strong></a></p>
+</li>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/c8e380c2-717a-4ce2-8531-bf4e67c35ad7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Ftheitcode.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The IT Code</strong></a></p>
+</li>
+</ul>
+<p><strong>Want more?</strong> We put together 20+ hands-on guides covering coding agents, agentic engineering, and leadership frameworks to help you level up your career. You can <a href="https://codenewsletter.ai/guides">get them here</a>.</p>
+<p><strong>Advertise with us:</strong> Join companies like Google, IBM, and Datadog. Showcase your product to our 400K+ engineers and 150K+ followers on socials. <a href="https://www.passionfroot.me/the-code?"><strong>Get in touch.</strong></a></p>
+<hr />
+<p>You can also reply directly to this email if you have suggestions, feedback, or questions.</p>
+<p>Until next time — The Code team</p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>

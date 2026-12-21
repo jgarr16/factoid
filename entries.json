@@ -1,8 +1,182 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sweep": "2025-09-08 → 2026-12-21",
   "entries": [
+    {
+      "uid": "0c5344ec89ad4ed7518a69b663a56832ea9d5cca260fdfb4f615734849a26a80",
+      "id": 1745,
+      "title": "Tutorial rebuilds bloated agent skills as one workflow file plus a check script",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-21",
+          "time": "23:11",
+          "headline": "**Top Tutorial**",
+          "href": "newsletters/2026-12-21_newsletter_the_code.md",
+          "anchor": "top-tutorial"
+        }
+      ],
+      "prose": [
+        "The tutorial walks through collapsing a pile of agent skills into a single workflow file and one check script, plus a quick test for whether a skill actually improves output. The test is the part worth copying into Hermes: measure each skill instead of accumulating them."
+      ],
+      "links": [
+        {
+          "label": "Tutorial video",
+          "url": "https://www.youtube.com/watch?v=xFBAekrNIPs"
+        }
+      ]
+    },
+    {
+      "uid": "0135c51f8b4e47b45f83e4b97dbacd6d43bdacedaa8978485f3f5ead8105a8dc",
+      "id": 1744,
+      "title": "Prompt rules for an always-on agent that stays silent unless it has news",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-21",
+          "time": "23:11",
+          "headline": "**Trending Cookbook**",
+          "href": "newsletters/2026-12-21_newsletter_the_code.md",
+          "anchor": "trending-cookbook"
+        }
+      ],
+      "prose": [
+        "A LangChain engineer shared the prompt rules behind an assistant that wakes hourly but only speaks when something actually changed. That is the pattern Hermes needs for scheduled runs: an hourly wake plus silence-by-default keeps automation useful instead of noisy."
+      ],
+      "links": []
+    },
+    {
+      "uid": "92c0fa96072e130342cb80df1b7f9f563698a5ad4eb31e7b7cc304e483d489d1",
+      "id": 1743,
+      "title": "Snyk's CTO documents four rules for running coding agents on real PRs",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-21",
+          "time": "23:11",
+          "headline": "**A security company’s CTO put AI agents on over half their PRs. Here are 4 lessons for doing it safely:**",
+          "href": "newsletters/2026-12-21_newsletter_the_code.md",
+          "anchor": "a-security-companys-cto-put-ai-agents-on-over-half-their-prs-here-are-"
+        }
+      ],
+      "prose": [
+        "Snyk merges AI-written PRs at scale — 56% by October — with agents in credential-free sandboxes, and published the failure data and four operating rules behind it. The numbers matter for CI design: AI PRs failed dependency checks 2.7% versus 1.7%, and review capacity, not generation speed, became the bottleneck."
+      ],
+      "links": [
+        {
+          "label": "Snyk engineering post",
+          "url": "https://snyk.io/blog/building-snyk-software-factory-ai-agents/"
+        }
+      ]
+    },
+    {
+      "uid": "a7df09b40f55a7940faf3db0b6a8b18681560af17b55da25d5df57d20d524326",
+      "id": 1742,
+      "title": "Gemini Helium runs parallel coding agents at $1.50 per million input tokens",
+      "theme": "💸 Token & infra economics",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-21",
+          "time": "23:11",
+          "headline": "",
+          "href": "newsletters/2026-12-21_newsletter_the_code.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Google shipped Gemini Helium, a low-cost model built to absorb many small parallel tasks while a larger model plans the work, and opened Antigravity's cloud /swarm agents to all developers. That sets a hosted price floor for fan-out jobs in Hermes, while anything sensitive stays on the local box."
+      ],
+      "links": [
+        {
+          "label": "Gemini Helium docs",
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-helium"
+        }
+      ]
+    },
+    {
+      "uid": "3e463fb0c918020443c97c73047fd6058501de609572e2b3d6bc5bc69219d1e0",
+      "id": 1741,
+      "title": "Meta's Muse Realtime Voice offers 200+ preset voices for streaming speech",
+      "theme": "🗣️ Voice · TTS & STT",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-21",
+          "time": "23:08",
+          "headline": "PRODUCTIVITY",
+          "href": "newsletters/2026-12-21_newsletter_superhuman_ai.md",
+          "anchor": "productivity"
+        }
+      ],
+      "prose": [
+        "Meta Research published a real-time voice model with a library of 200+ preset voices. Worth benchmarking on the two-4090 box against whatever TTS you run now — preset voices cut the voice-cloning setup step if you just need Hermes to speak in a consistent, non-default timbre."
+      ],
+      "links": [
+        {
+          "label": "Muse Realtime Voice",
+          "url": "https://research.meta.ai/blog/muse-realtime-voice"
+        }
+      ]
+    },
+    {
+      "uid": "82767764a613a084d86977b2c9865d75a3b21801fc6620076f6f41d78d68a3c5",
+      "id": 1740,
+      "title": "Hue tests AI agents in simulated Gmail and Slack before they touch real accounts",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-21",
+          "time": "23:08",
+          "headline": "PRODUCTIVITY",
+          "href": "newsletters/2026-12-21_newsletter_superhuman_ai.md",
+          "anchor": "productivity"
+        }
+      ],
+      "prose": [
+        "Hue is a service that runs your agent against simulated Gmail, Slack and similar apps so you can watch it act without live credentials. For Hermes, that means dry-running multi-step automations — mail triage, reply drafting — before pointing them at a real inbox, and keeping the blast radius small when a tool call goes wrong."
+      ],
+      "links": [
+        {
+          "label": "Hue",
+          "url": "https://hue.run/"
+        }
+      ]
+    },
+    {
+      "uid": "f5cf0e4821ba876b2c63d893c93255379eb14926657b785ffbce9608a195b44c",
+      "id": 1739,
+      "title": "Caulfield's free 25 Goldens and Facts Machine prompts turn an LLM into a fact-checker",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "Indicator",
+          "date": "2026-12-21",
+          "time": "22:02",
+          "headline": "",
+          "href": "newsletters/2026-12-21_newsletter_indicator.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Mike Caulfield published the prompt sets behind his agentic fact-checker: 25 Goldens retrieves the three most similar past examples, then the agent researches, argues in Toulmin form, and rechecks itself in waves, at roughly $1.40 per first pass. It is a few-shot pattern you can rebuild on the 4090s through Ollama, keeping claim text off hosted APIs."
+      ],
+      "links": [
+        {
+          "label": "25 Goldens Prompt",
+          "url": "https://checkplease.neocities.org/25-goldens-prompt/index.html"
+        },
+        {
+          "label": "Facts Machine",
+          "url": "https://checkplease.neocities.org/facts-machine/index.html"
+        }
+      ]
+    },
     {
       "uid": "0c82162284f66715a9217b44c310193b6867ae21808460dfa9c4bf1962d0e774",
       "id": 1738,
