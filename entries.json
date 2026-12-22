@@ -1,8 +1,232 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
-  "sweep": "2025-09-08 → 2026-12-21",
+  "updated": "2026-12-23",
+  "sweep": "2025-09-08 → 2026-12-23",
   "entries": [
+    {
+      "uid": "787b996577b680be62a910398a4d3f2fa75fd758e0bfffe15fb48a0587d6f58e",
+      "id": 1754,
+      "title": "Leave auto-compact at 400K and steer it with a focus instruction instead",
+      "theme": "💸 Token & infra economics",
+      "sources": [
+        {
+          "pub": "The Product Compass",
+          "date": "2026-12-23",
+          "time": "02:14",
+          "headline": "2.2 Leave auto-compact alone",
+          "href": "newsletters/2026-12-23_newsletter_the_product_compass.md",
+          "anchor": "22-leave-auto-compact-alone"
+        }
+      ],
+      "prose": [
+        "Anthropic moved the compaction default to 400K and now writes more detailed summaries, so the advice is to stop tuning the threshold and instead say what to keep: status and plan, not full history. Cache reads and writes were over 80% of his last 200M tokens. Useful framing for long Hermes runs where context, not cost, is the binding constraint."
+      ],
+      "links": []
+    },
+    {
+      "uid": "f8c349c879724aca8c4c7cbf24fb0de9fa4f842438bbc4c4d41d35dda6943f5c",
+      "id": 1753,
+      "title": "Free MIT agent skills add delegation and independent review to Claude Code",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Product Compass",
+          "date": "2026-12-23",
+          "time": "02:14",
+          "headline": "2.4 Don’t rely only on Anthropic models",
+          "href": "newsletters/2026-12-23_newsletter_the_product_compass.md",
+          "anchor": "24-dont-rely-only-on-anthropic-models"
+        }
+      ],
+      "prose": [
+        "An MIT-licensed collection of Claude Code skills — delegation to other agents, independent review, and a /doctor prompt-audit that strips instructions the new model no longer needs. Install once per user and every project inherits it. The audit-and-review patterns are the adoptable part for Hermes: prune stale rules, and have a session that never saw the work do the checking."
+      ],
+      "links": [
+        {
+          "label": "Product Engineering skills (MIT)",
+          "url": "https://substack.com/redirect/93af306c-83c9-40d9-8d66-65d4fabb7f4c?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4"
+        }
+      ]
+    },
+    {
+      "uid": "3c8e847f2d0e7484043b5d248cc51ea0edbcbca0e546ab7ff3ff3857033d7fca",
+      "id": 1752,
+      "title": "Anthropic will no longer allow its models to be used for LLM research",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "Benedict Evans",
+          "date": "2026-12-23",
+          "time": "00:03",
+          "headline": "Regulatory capture as a strategy",
+          "href": "newsletters/2026-12-23_newsletter_benedict_evans.md",
+          "anchor": "regulatory-capture-as-a-strategy"
+        }
+      ],
+      "prose": [
+        "In a long interview Amodei said the company now forbids customers from using Claude for LLM research on safety grounds, and that he personally drafts state AI legislation. Whatever the merits, it is a terms-of-service constraint on any model-comparison or fine-tuning work done through the API, and one more argument for keeping anything research-shaped on the local Ollama box."
+      ],
+      "links": [
+        {
+          "label": "Interview",
+          "url": "https://us.list-manage.com/1AaQ1uQr7TH?e=92ea87bb2d&c2id=66c4158e27629ab4767e100cdfb7f205"
+        },
+        {
+          "label": "Research ban",
+          "url": "https://us.list-manage.com/AWyO7JduHiF?e=92ea87bb2d&c2id=66c4158e27629ab4767e100cdfb7f205"
+        }
+      ]
+    },
+    {
+      "uid": "8ed20687dca94060f938b834b56aedda84124ca23c293a9409a94d9ed8e3b2a3",
+      "id": 1751,
+      "title": "OpenAI warns AI-driven exploit discovery is getting structurally worse",
+      "theme": "🤖 AI security & agent risk",
+      "sources": [
+        {
+          "pub": "Benedict Evans",
+          "date": "2026-12-23",
+          "time": "00:03",
+          "headline": "Everything is hacked",
+          "href": "newsletters/2026-12-23_newsletter_benedict_evans.md",
+          "anchor": "everything-is-hacked"
+        }
+      ],
+      "prose": [
+        "OpenAI published a post arguing AI now finds obscure vulnerabilities that were never practical to exploit and re-iterates against every configuration of a target in real time, so the problem compounds rather than plateaus. That is exactly where Hermes sits: agents holding API keys and tool scopes, plus self-hosted sites pulling third-party scripts. Worth auditing agent permissions and pinning integrations."
+      ],
+      "links": [
+        {
+          "label": "OpenAI post",
+          "url": "https://us.list-manage.com/8pTavdJztRR?e=92ea87bb2d&c2id=66c4158e27629ab4767e100cdfb7f205"
+        }
+      ]
+    },
+    {
+      "uid": "835692de4c7b04e28986f273b4cea6ffdc666f0f7cb11690f4db067cdf3313b2",
+      "id": 1750,
+      "title": "Instinct runs a job search as an agent against a tracker you own",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-22",
+          "time": "23:10",
+          "headline": "How to hunt jobs, tailor resumes, and prepare applications with Instinct",
+          "href": "newsletters/2026-12-22_newsletter_superhuman_ai.md",
+          "anchor": "how-to-hunt-jobs-tailor-resumes-and-prepare-applications-with-instinct"
+        }
+      ],
+      "prose": [
+        "Instinct is a hosted workspace that connects Gmail, Drive, Calendar and LinkedIn, scores roles against your resume, tailors applications and logs each one to a Google Sheet. The reusable idea is the loop, not the product: a structured tracker as agent memory, browser access for the messy parts, and human review whose corrections become standing rules. Copy that shape into Hermes rather than handing a vendor your mail credentials."
+      ],
+      "links": [
+        {
+          "label": "Instinct workspace",
+          "url": "https://instinct.com/"
+        }
+      ]
+    },
+    {
+      "uid": "74f7ae7a7548a694817f78cb665f24cbbf4b026ecc088c2531395f89a76acd29",
+      "id": 1749,
+      "title": "A prompt template that finds workflow bottlenecks before you build",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-22",
+          "time": "23:10",
+          "headline": "Analyze a workflow for bottlenecks",
+          "href": "newsletters/2026-12-22_newsletter_superhuman_ai.md",
+          "anchor": "analyze-a-workflow-for-bottlenecks"
+        }
+      ],
+      "prose": [
+        "Prompt Station's entry is an operations-consultant prompt that takes a workflow description and returns the biggest bottlenecks, delays and handoff failures. You can paste it into a local model alongside your Hermes pipeline notes, so the process detail never leaves the workstation. The full version sits in their prompt archive."
+      ],
+      "links": [
+        {
+          "label": "Full prompt",
+          "url": "https://promptsarchive.superhuman.ai/p/analyze-a-workflow-for-bottlenecks"
+        }
+      ]
+    },
+    {
+      "uid": "ecb8029f5c281d7174188a9c9cb5c11c63f9953c7648c430f20324afa50dceb0",
+      "id": 1748,
+      "title": "Claude Code now lets each subagent run at its own effort level",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-22",
+          "time": "23:05",
+          "headline": "**Coding hacks to level up your engineering skills**",
+          "href": "newsletters/2026-12-22_newsletter_the_code.md",
+          "anchor": "coding-hacks-to-level-up-your-engineering-skills"
+        }
+      ],
+      "prose": [
+        "A one-line setting assigns a separate thinking-effort level per subagent instead of one level for the whole task. The pattern ports directly to Hermes: send planning and review to your larger local model, and execution or test runs to a small fast one, rather than paying full reasoning cost on every step."
+      ],
+      "links": [
+        {
+          "label": "Hack write-up",
+          "url": "https://code-university.vercel.app/hacks/set-effort-per-subagent-in-claude-code"
+        }
+      ]
+    },
+    {
+      "uid": "2968b96a326e709a6b497146b069fc2a1f4dc9241536244f8517948a8ee9c24f",
+      "id": 1747,
+      "title": "Adding triage and spec-review stages stops coding agents from guessing",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-22",
+          "time": "23:05",
+          "headline": "**Top Tutorial**",
+          "href": "newsletters/2026-12-22_newsletter_the_code.md",
+          "anchor": "top-tutorial"
+        }
+      ],
+      "prose": [
+        "This walkthrough puts a triage step and a written-spec step, with a human review gate, in front of a coding agent so ambiguity surfaces before any code exists. That is the failure mode in your Hermes jobs that start from a vague prompt: a page of spec you skim beats debugging the agent's assumptions."
+      ],
+      "links": [
+        {
+          "label": "Tutorial",
+          "url": "https://www.youtube.com/watch?v=fIU3hu16UXY"
+        }
+      ]
+    },
+    {
+      "uid": "0f803bcb31f7eb52ee772cc9ba7e2b37dd4d2e7d0c9bb4ec1e1fc2e5eb87a15c",
+      "id": 1746,
+      "title": "NOCA is NVIDIA's open-source framework for computer-use agents",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-22",
+          "time": "23:05",
+          "headline": "**Top Tool**",
+          "href": "newsletters/2026-12-22_newsletter_the_code.md",
+          "anchor": "top-tool"
+        }
+      ],
+      "prose": [
+        "NOCA is NVIDIA's open-source answer to hosted computer-operating agents, model-agnostic and able to run on a separate machine from the one it drives. That separation fits your rack: point it at a local Ollama model on the 4090 box and let the agent drive a different host, with nothing leaving your network."
+      ],
+      "links": [
+        {
+          "label": "NOCA docs",
+          "url": "https://docs.nvidia.com/noca/docs/overview"
+        }
+      ]
+    },
     {
       "uid": "0c5344ec89ad4ed7518a69b663a56832ea9d5cca260fdfb4f615734849a26a80",
       "id": 1745,

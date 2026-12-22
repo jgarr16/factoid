@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+<title>🚀 Anthropic drops Claude Opus 5.6 — The Code</title>
+
+<link rel="canonical" href="https://factoid.garrigai.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Factoid" />
+<meta property="og:title" content="🚀 Anthropic drops Claude Opus 5.6 — The Code" />
+<meta property="og:url" content="https://factoid.garrigai.com/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<link rel="icon" href="../images/favicon.ico" sizes="any" />
+<link rel="icon" href="../images/favicon-48.png" type="image/png" sizes="48x48" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:image" content="https://factoid.garrigai.com/images/factoid_og_image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Factoid — memorable ideas, excerpts and takeaways" />
+<link rel="stylesheet" href="../assets/style.css" />
+<script>
+  (function () { try {
+    var v = parseFloat(localStorage.getItem("factoidFontScale"), 10);
+    if (!isNaN(v)) { v = Math.round(Math.min(1.85, Math.max(0.85, v)) * 100) / 100;
+      document.documentElement.style.setProperty("--font-scale", String(v)); }
+  } catch (e) {} })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>The Code</h1>
+<a class="back" href="../index.html">← tidbits</a></header>
+<div class="issue-head">
+<h1>🚀 Anthropic drops Claude Opus 5.6</h1>
+<p class="meta">2026-12-22 · received 2026-12-22 23:05 +0900
+ · <a href="https://codenewsletter.ai/p/anthropic-s-new-model-outranks-openai-s-latest-gpt-6-3-astra" target="_blank" rel="noopener">original ↗</a></p>
+</div><div class="issue-body"><h1>🚀 Anthropic drops Claude Opus 5.6</h1>
+<p><a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send3&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c324beab-90ac-4a4e-b60b-ac0207f42fe1/Group_AQ_TECH.jpg?t=1797872172" /></a></p>
+<hr />
+<p><strong>Welcome back.</strong> It was a big day for AI labs dropping new models. Anthropic just released one that outranks OpenAI's GPT-6.3 Astra at half the price per token. Meanwhile, OpenAI unveiled a restricted model that can rewrite software to make existing AI chips run more efficiently.</p>
+<p><strong>Also:</strong> A Cognition engineer's 7-step plan to land a forward-deployed role, Anthropic doubling usage limits for the holidays, and a Gemini bug that exposed your chat titles to strangers.</p>
+<hr />
+<h3><strong>Today’s Brief</strong></h3>
+<ul>
+<li>
+<p>How to work when AI makes building faster than planning (insight)</p>
+</li>
+<li>
+<p>A tech CEO explains why small open models could beat Skydive (social)</p>
+</li>
+<li>
+<p>Spec-driven development for software factories (tutorial)</p>
+</li>
+<li>
+<p>Anthropic's guide to getting more out of Opus 5.6 (cookbook)</p>
+</li>
+</ul>
+<p>----------#### <strong>TODAY IN PROGRAMMING</strong></p>
+<p><a href="https://archive.codenewsletter.ai/2135097185549070631"><img alt="Click here to watch the Claude demo here." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/12a261bf-ced2-4046-98ae-690f10166e42/Brown_and_White_Simple_Wedding_Minimalist_Elegant_Wedding_Presentation__15___1_.jpg?t=1797926081" /></a>
+<em><em>Click here to watch the Claude demo here.</em></em></p>
+<p><strong>Anthropic’s new model now outranks OpenAI's latest GPT-6.3 Astra:</strong> The AI lab just shipped <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Sonnet 5.6</a> at the same price as their predecessors. The new Opus model reads sources more closely and checks its work more often, making it more factually accurate. It also has a better grasp of images and 3D space, which levels up its front-end work, simulations, and 3D models. That boost pushed it to the <a href="https://archive.codenewsletter.ai/2135099265554997386">top spot</a> on Artificial Analysis's Intelligence Index, ahead of GPT-6.3 Astra in fourth. Here's a developer's <a href="https://archive.codenewsletter.ai/2135099444387520717"><strong>first take</strong></a> on the new models.</p>
+<p><strong>OpenAI unveils a restricted model that gets 30% more work from the same GPUs:</strong> The ChatGPT maker just unveiled <a href="https://archive.codenewsletter.ai/2135014448427565210">GPT-Ada</a> through Voyager, a new program that gives select companies and researchers access to its most advanced systems. GPT-Ada handles everything from chip design to game development, but its standout skill is rewriting GPU kernels, the low-level code that runs AI on chips. On the same day, the company also released <a href="https://archive.codenewsletter.ai/2135114759423078503">GPT-6.2 Cyber</a>, a reasoning model limited to approved security researchers. Read <a href="https://archive.codenewsletter.ai/2135036598995616054">the pushback</a> from the community.</p>
+<p><strong>Moonshot AI drops its first “flash” class Kimi model for coding agents:</strong> The AI lab just dropped <a href="https://archive.codenewsletter.ai/2135195945151471724">K3.2 Flash</a>, a smaller, faster, and cheaper version of its Kimi models. It's designed to work as a team of subagents under a bigger model. The bigger model plans the task and reviews the code. Meanwhile, several Flash agents explore your codebase, write changes, and run tests in parallel. You can use it in Kimi Code today. API access and open weights arrive in the coming weeks. <a href="https://www.kimi.ai/blog/kimi-k3-2-flash#:~:text=Agentic%20Coding%3A%20K3.1%20Pro%20as%20Orchestrator%20and%20K3.2%20Flash%20as%20Executors">See the workflow.</a></p>
+<hr />
+<h4><strong>PRESENTED BY</strong> <strong>QA.TECH</strong></h4>
+<h2><a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send3&amp;tcad=1">AI testing that ends manual regression</a></h2>
+<p><a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send3&amp;tcad=1"><img alt="" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/89a32efc-876e-453c-8b4a-450fc848bca4/image__5_.jpg?t=1797871958" /></a></p>
+<p>Don't wait for QA again. Agents explore your app, write E2E tests, and run regression on web, mobile, and API. With <a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send3&amp;tcad=1">QA.tech</a> you:</p>
+<ul>
+<li>
+<p>Run full regression with no scripts to fix</p>
+</li>
+<li>
+<p>Verify every change like a real user</p>
+</li>
+<li>
+<p>Pass bugs straight to your coding agent</p>
+</li>
+</ul>
+<p>The Code readers: use code <strong>THECODE</strong> by Dec 31 for 25 extra credits.</p>
+<p><a href="https://qa.tech/get/the-code?utm_source=thecode&amp;utm_medium=newsletter&amp;utm_campaign=thecode26q4payg&amp;utm_content=send3&amp;tcad=1"><strong>Test your app today →</strong></a></p>
+<hr />
+<h4><strong>INSIGHT</strong></h4>
+<h2><strong>AI is making software faster to build than to plan. Here's how engineers can adapt:</strong></h2>
+<p><img alt="Source: The Code, Superhuman" src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/569d29c4-ca20-412d-ba6d-dcd2106124e3/superhumanteam_A_human_with_so_many_ideas_and_strategies_--ar_57c0b28a-0ad0-4b29-9c3e-8090c640d51c_0.png?t=1797927015" />
+<em>Source: The Code, Superhuman</em></p>
+<p>For about a year now, Claude has written 100% of Claude Code’s code, <a href="https://www.youtube.com/watch?v=Ghu6Od2nCuA">says</a> its creator, Boris Cherny. In a new <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">essay</a>, Cherny calls this shift the “software singularity,” the point where building software takes less time than deciding what to build. His team has already dropped six-month roadmaps because it was finishing them in as little as a month.</p>
+<p><strong>What engineers can learn from the Claude Code team:</strong></p>
+<ul>
+<li>
+<p><strong>Write clearer specs.</strong> Most of the work is now deciding what to build. Before you hand a task to AI, define the problem, the system design, and how you’ll verify the output.</p>
+</li>
+<li>
+<p><strong>Turn bugs into automated tests.</strong> In March, a Claude Code <a href="https://www.anthropic.com/engineering/april-23-postmortem">bug</a> passed every human review and automated test, then left Claude forgetful for two weeks. Every time a bug reaches production, add a regression test that catches it next time.</p>
+</li>
+<li>
+<p><strong>Look beyond coding speed.</strong> The team’s speedup also came from faster permission prompts, <a href="https://claude.dev/blog/solving-code-review-at-anthropic/">code review</a>, merging, and security review. Check where your last few PRs spent the most time waiting, and fix that bottleneck first.</p>
+</li>
+<li>
+<p><strong>Plan in shorter cycles.</strong> Set a goal, agree on an approach, and build a working version. Then use what you learn to decide what to build next.</p>
+</li>
+<li>
+<p><strong>Expect to own more.</strong> One or two engineers now run products that used to take dozens. Most of the remaining delays come from other teams and company processes, so clear those handoffs early.</p>
+</li>
+</ul>
+<hr />
+<h4><strong>IN THE KNOW</strong></h4>
+<h2><strong>What’s trending on socials and headlines</strong></h2>
+<p><img alt="Meme of the day." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/feb3dc41-4cd5-46b3-b6ec-4df59fd48f7d/Screenshot_2026-12-22_at_4.37.42_PM__1_.jpg?t=1797937711" />
+<em><em>Meme of the day.</em></em></p>
+<ul>
+<li>
+<p><strong>Implementation Boom:</strong> Forward-deployed engineers help businesses put AI to work, and there aren't nearly enough of them to meet demand. A Cognition engineer's <a href="https://archive.codenewsletter.ai/2135083051617321399">7-step plan </a>shows how your implementation skills can land you a role (2.2K bookmarks).</p>
+</li>
+<li>
+<p><strong>Holiday Gift:</strong> Through January 3, you get double the Claude usage on Pro, Max, Ultra, Team, and seat-based Enterprise plans. The <a href="https://archive.codenewsletter.ai/2135099285721289000">boost applies automatically</a> if your paid account or organization was created before December 21 (3.6M views).</p>
+</li>
+<li>
+<p><strong>Bug Bounty:</strong> A researcher watched strangers' Gemini chat titles live without logging in. <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">Google paid him $31,337</a> for reporting it, and his write-up shows what the access check missed.</p>
+</li>
+<li>
+<p><strong>Laptop Agents:</strong> An Ohio State professor says Inkling 2 Mini, hosted on a MacBook, beat OpenAI's Skydive at complex knowledge work. His method reaches <a href="https://archive.codenewsletter.ai/2135058002109751521">Opus-level success</a> at negligible cost (3.7K likes).</p>
+</li>
+<li>
+<p><strong>Hidden Lever:</strong> Google engineers say Gemini 4 Neon fixed three times as many bugs without a model upgrade. Their <a href="https://www.youtube.com/watch?v=osjUnYNjDwE">2027 predictions</a> break down what to tweak in your own agent setup (14.7K views).</p>
+</li>
+</ul>
+<p><a id="coding-hacks-to-level-up-your-engineering-skills"></a></p>
+<h3><strong>Coding hacks to level up your engineering skills</strong></h3>
+<ul>
+<li>
+<p><a href="https://code-university.vercel.app/hacks/set-effort-per-subagent-in-claude-code"><strong>How to make Claude Code think less on easy tasks and harder on tough ones:</strong> </a> Every task runs at a single effort level. You can give each subagent its own in just one line.</p>
+</li>
+<li>
+<p><a href="https://code-university.vercel.app/hacks/get-bolder-redesign-ideas-from-claude"><strong>How to get bolder redesign ideas for your app from Claude:</strong> </a> Ask Claude to improve a design and you'll only get small tweaks, but this prompt pushes it to imagine the award-winning version.</p>
+</li>
+</ul>
+<p><strong>P.S.</strong> If you have a hack of your own, <a href="https://code-university.vercel.app/hacks/submit">share it here</a>, and we may feature it in a future issue.</p>
+<hr />
+<h4><strong>TOP &amp; TRENDING RESOURCES</strong></h4>
+<p><a href="https://www.youtube.com/watch?v=fIU3hu16UXY"><img alt="Click here to watch the tutorial." src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/84cc1efc-06d4-4872-9aa5-5823923960a4/Brown_and_White_Simple_Wedding_Minimalist_Elegant_Wedding_Presentation__16___1_.jpg?t=1797938639" /></a>
+<em><em>Click here to watch the tutorial.</em></em></p>
+<p><a id="top-tutorial"></a></p>
+<h3><strong>Top Tutorial</strong></h3>
+<p><a href="https://www.youtube.com/watch?v=fIU3hu16UXY"><strong>Spec-driven development for software factories:</strong> </a> Give a coding agent a vague task, and it'll just guess what you want. In this tutorial, you'll learn how to add triage and spec stages with a human review step so you can catch ambiguity early.</p>
+<p><a id="top-tool"></a></p>
+<h3><strong>Top Tool</strong></h3>
+<p><a href="https://docs.nvidia.com/noca/docs/overview"><strong>NOCA (by Nvidia)</strong></a><a href="https://docs.nvidia.com/noca/docs/overview">:</a> This tool is NVIDIA's open-source answer to OpenAI's Skydive, a tool that lets AI agents operate computers for you. With NOCA, you pick the AI model behind it, and it can run on a separate computer instead of your own.</p>
+<h3><strong>Trending Cookbook</strong></h3>
+<p><a href="https://claude.dev/blog/getting-the-most-out-of-opus-5-6/">How to get the most out of Opus 5.6:</a> Anthropic ran Claude Opus 5.6 and Opus 5.5 on the same prompts to highlight what changed. Their guide breaks down the results and explains when Claude Fable 5.2 is a better pick.</p>
+<p><strong>P.S.</strong> We'd love to know which resources you found most useful and what you'd like to see more of. Just hit reply and let us know!</p>
+<hr />
+<h4><strong>IN CASE YOU MISSED IT</strong></h4>
+<h2><strong>Our most-clicked story from yesterday</strong></h2>
+<p>Google dropped <a href="https://archive.codenewsletter.ai/2133976431269138518"><strong>Gemini Helium</strong></a>, a low-cost model built to run parallel coding agents for smaller tasks. Type /swarm to launch repo-wide bug hunts for $1.50 per million input tokens.</p>
+<hr />
+<h4><strong>EXTRAS</strong></h4>
+<p><strong>Whenever you're ready to dive deeper:</strong> If you enjoyed this newsletter, you should definitely check out our IT and cybersecurity newsletters. Subscribe using the links below:</p>
+<ul>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/d2a465f5-6c1f-44f8-8380-5acad96cdaa7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Fthecode-cybersecurity.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The Code Cybersecurity</strong></a></p>
+</li>
+<li>
+<p><a href="https://magic.beehiiv.com/v1/c8e380c2-717a-4ce2-8531-bf4e67c35ad7?email=superhumanai@garrigai.com&amp;redirect_to=https%3A%2F%2Ftheitcode.beehiiv.com%2Fconfirmation&amp;utm_source=thecode&amp;utm_medium=newsletter"><strong>The IT Code</strong></a></p>
+</li>
+</ul>
+<p><strong>Want more?</strong> We put together 20+ hands-on guides covering coding agents, agentic engineering, and leadership frameworks to help you level up your career. You can <a href="https://codenewsletter.ai/guides">get them here</a>.</p>
+<p><strong>Advertise with us:</strong> Join companies like Google, IBM, and Datadog. Showcase your product to our 400K+ engineers and 150K+ followers on socials. <a href="https://www.passionfroot.me/the-code?"><strong>Get in touch.</strong></a></p>
+<hr />
+<p>You can also reply directly to this email if you have suggestions, feedback, or questions.</p>
+<p>Until next time — The Code team</p></div><footer class="site">Archived copy of a newsletter issue.<br><a href="../index.html">← back to the tidbits log</a></footer>
+</div>
+</body>
+</html>

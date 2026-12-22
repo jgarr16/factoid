@@ -1,11 +1,127 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-21"
-updated: "2026-12-22"
-sources: "The Code, Superhuman AI, Indicator, Product Hunt Weekly, The Batch, Future Tools, Lonely Octopus, The Frontier, Benedict Evans, DeepLearning.AI, The Product Compass, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-23"
+updated: "2026-12-23"
+sources: "The Product Compass, Benedict Evans, Superhuman AI, The Code, Indicator, Product Hunt Weekly, The Batch, Future Tools, Lonely Octopus, The Frontier, DeepLearning.AI, OpenRouter Team, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1754. Leave auto-compact at 400K and steer it with a focus instruction instead**
+*💸 Token & infra economics*
+*🗞 The Product Compass · 2026-12-23 02:14 KST — ["2.2 Leave auto-compact alone"](newsletters/2026-12-23_newsletter_the_product_compass.md#22-leave-auto-compact-alone)*
+
+Anthropic moved the compaction default to 400K and now writes more detailed summaries, so the advice is to stop tuning the threshold and instead say what to keep: status and plan, not full history. Cache reads and writes were over 80% of his last 200M tokens. Useful framing for long Hermes runs where context, not cost, is the binding constraint.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1753. Free MIT agent skills add delegation and independent review to Claude Code**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Product Compass · 2026-12-23 02:14 KST — ["2.4 Don’t rely only on Anthropic models"](newsletters/2026-12-23_newsletter_the_product_compass.md#24-dont-rely-only-on-anthropic-models)*
+
+An MIT-licensed collection of Claude Code skills — delegation to other agents, independent review, and a /doctor prompt-audit that strips instructions the new model no longer needs. Install once per user and every project inherits it. The audit-and-review patterns are the adoptable part for Hermes: prune stale rules, and have a session that never saw the work do the checking.
+
+- [Product Engineering skills (MIT)](https://substack.com/redirect/93af306c-83c9-40d9-8d66-65d4fabb7f4c?j=eyJ1IjoiNnk1aW1rIn0.ToYsNlgSU4zN2XTXMb0kMM4M8D0ga4W_43Y3Ipz12e4)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1752. Anthropic will no longer allow its models to be used for LLM research**
+*🧠 Open / efficient / local models*
+*🗞 Benedict Evans · 2026-12-23 00:03 KST — ["Regulatory capture as a strategy"](newsletters/2026-12-23_newsletter_benedict_evans.md#regulatory-capture-as-a-strategy)*
+
+In a long interview Amodei said the company now forbids customers from using Claude for LLM research on safety grounds, and that he personally drafts state AI legislation. Whatever the merits, it is a terms-of-service constraint on any model-comparison or fine-tuning work done through the API, and one more argument for keeping anything research-shaped on the local Ollama box.
+
+- [Interview](https://us.list-manage.com/1AaQ1uQr7TH?e=92ea87bb2d&c2id=66c4158e27629ab4767e100cdfb7f205)
+- [Research ban](https://us.list-manage.com/AWyO7JduHiF?e=92ea87bb2d&c2id=66c4158e27629ab4767e100cdfb7f205)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1751. OpenAI warns AI-driven exploit discovery is getting structurally worse**
+*🤖 AI security & agent risk*
+*🗞 Benedict Evans · 2026-12-23 00:03 KST — ["Everything is hacked"](newsletters/2026-12-23_newsletter_benedict_evans.md#everything-is-hacked)*
+
+OpenAI published a post arguing AI now finds obscure vulnerabilities that were never practical to exploit and re-iterates against every configuration of a target in real time, so the problem compounds rather than plateaus. That is exactly where Hermes sits: agents holding API keys and tool scopes, plus self-hosted sites pulling third-party scripts. Worth auditing agent permissions and pinning integrations.
+
+- [OpenAI post](https://us.list-manage.com/8pTavdJztRR?e=92ea87bb2d&c2id=66c4158e27629ab4767e100cdfb7f205)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1750. Instinct runs a job search as an agent against a tracker you own**
+*🏗️ Agent plumbing & production stacks*
+*🗞 Superhuman AI · 2026-12-22 23:10 KST — ["How to hunt jobs, tailor resumes, and prepare applications with Instinct"](newsletters/2026-12-22_newsletter_superhuman_ai.md#how-to-hunt-jobs-tailor-resumes-and-prepare-applications-with-instinct)*
+
+Instinct is a hosted workspace that connects Gmail, Drive, Calendar and LinkedIn, scores roles against your resume, tailors applications and logs each one to a Google Sheet. The reusable idea is the loop, not the product: a structured tracker as agent memory, browser access for the messy parts, and human review whose corrections become standing rules. Copy that shape into Hermes rather than handing a vendor your mail credentials.
+
+- [Instinct workspace](https://instinct.com/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1749. A prompt template that finds workflow bottlenecks before you build**
+*⚡ Productivity & agent follow-through*
+*🗞 Superhuman AI · 2026-12-22 23:10 KST — ["Analyze a workflow for bottlenecks"](newsletters/2026-12-22_newsletter_superhuman_ai.md#analyze-a-workflow-for-bottlenecks)*
+
+Prompt Station's entry is an operations-consultant prompt that takes a workflow description and returns the biggest bottlenecks, delays and handoff failures. You can paste it into a local model alongside your Hermes pipeline notes, so the process detail never leaves the workstation. The full version sits in their prompt archive.
+
+- [Full prompt](https://promptsarchive.superhuman.ai/p/analyze-a-workflow-for-bottlenecks)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1748. Claude Code now lets each subagent run at its own effort level**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-22 23:05 KST — ["**Coding hacks to level up your engineering skills**"](newsletters/2026-12-22_newsletter_the_code.md#coding-hacks-to-level-up-your-engineering-skills)*
+
+A one-line setting assigns a separate thinking-effort level per subagent instead of one level for the whole task. The pattern ports directly to Hermes: send planning and review to your larger local model, and execution or test runs to a small fast one, rather than paying full reasoning cost on every step.
+
+- [Hack write-up](https://code-university.vercel.app/hacks/set-effort-per-subagent-in-claude-code)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1747. Adding triage and spec-review stages stops coding agents from guessing**
+*⚡ Productivity & agent follow-through*
+*🗞 The Code · 2026-12-22 23:05 KST — ["**Top Tutorial**"](newsletters/2026-12-22_newsletter_the_code.md#top-tutorial)*
+
+This walkthrough puts a triage step and a written-spec step, with a human review gate, in front of a coding agent so ambiguity surfaces before any code exists. That is the failure mode in your Hermes jobs that start from a vague prompt: a page of spec you skim beats debugging the agent's assumptions.
+
+- [Tutorial](https://www.youtube.com/watch?v=fIU3hu16UXY)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1746. NOCA is NVIDIA's open-source framework for computer-use agents**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-22 23:05 KST — ["**Top Tool**"](newsletters/2026-12-22_newsletter_the_code.md#top-tool)*
+
+NOCA is NVIDIA's open-source answer to hosted computer-operating agents, model-agnostic and able to run on a separate machine from the one it drives. That separation fits your rack: point it at a local Ollama model on the 4090 box and let the agent drive a different host, with nothing leaving your network.
+
+- [NOCA docs](https://docs.nvidia.com/noca/docs/overview)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1745. Tutorial rebuilds bloated agent skills as one workflow file plus a check script**
 *⚙️ LLM tooling & SDKs*
