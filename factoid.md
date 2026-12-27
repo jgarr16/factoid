@@ -1,11 +1,24 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-24"
-updated: "2026-12-24"
-sources: "Future Tools, Superhuman AI, The Code, OpenRouter Team, The Frontier, The Product Compass, Benedict Evans, Indicator, Product Hunt Weekly, The Batch, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-28"
+updated: "2026-12-28"
+sources: "Product Hunt Weekly, Future Tools, Superhuman AI, The Code, OpenRouter Team, The Frontier, The Product Compass, Benedict Evans, Indicator, The Batch, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1767. Kilo Code's usage report shows open-weight models took 71.5% of coding tokens**
+*💸 Token & infra economics*
+*🗞 [Product Hunt Weekly · 2026-12-28 03:37 KST](newsletters/2026-12-28_newsletter_product_hunt_weekly.md)*
+
+Kilo Code analysed 50 weeks of its own 161T-token coding traffic: open-weight models grew from 26.8% of tokens to 71.5%, and coding and review work went to different leaders. Two models with identical 75.3% completion rates differed 43.5x in price. Good evidence for routing Hermes tasks to different local Ollama models by role instead of picking one winner.
+
+- [State of AI Coding 2026](https://kilo.ai/state-ai-coding-2026?ref=producthunt&utm_source=producthunt)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1766. Claude's desktop app adds system-wide dictation and live translation**
 *🗣️ Voice · TTS & STT*

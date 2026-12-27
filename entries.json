@@ -1,8 +1,33 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
-  "sweep": "2025-09-08 → 2026-12-24",
+  "updated": "2026-12-28",
+  "sweep": "2025-09-08 → 2026-12-28",
   "entries": [
+    {
+      "uid": "e81f5d6d9b4d572dfecd7ea079fec541fc1bed719e39360a0bb5d4bd3fd828cc",
+      "id": 1767,
+      "title": "Kilo Code's usage report shows open-weight models took 71.5% of coding tokens",
+      "theme": "💸 Token & infra economics",
+      "sources": [
+        {
+          "pub": "Product Hunt Weekly",
+          "date": "2026-12-28",
+          "time": "03:37",
+          "headline": "",
+          "href": "newsletters/2026-12-28_newsletter_product_hunt_weekly.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Kilo Code analysed 50 weeks of its own 161T-token coding traffic: open-weight models grew from 26.8% of tokens to 71.5%, and coding and review work went to different leaders. Two models with identical 75.3% completion rates differed 43.5x in price. Good evidence for routing Hermes tasks to different local Ollama models by role instead of picking one winner."
+      ],
+      "links": [
+        {
+          "label": "State of AI Coding 2026",
+          "url": "https://kilo.ai/state-ai-coding-2026?ref=producthunt&utm_source=producthunt"
+        }
+      ]
+    },
     {
       "uid": "79cc9583f7ab9ee5145a3248fe873614f70c19ecdd2d759c722e3b6e8a4b9770",
       "id": 1766,
