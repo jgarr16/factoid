@@ -1,8 +1,128 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "sweep": "2025-09-08 → 2026-12-28",
   "entries": [
+    {
+      "uid": "76bfd09652eadf5b8885b5d67562200e1de6e2d87e977e07465f97734a84a016",
+      "id": 1772,
+      "title": "Theo Browne's 10 agent prompts ship fixes as risk-ranked pull requests",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-28",
+          "time": "23:05",
+          "headline": "**What’s trending on socials and headlines**",
+          "href": "newsletters/2026-12-28_newsletter_the_code.md",
+          "anchor": "whats-trending-on-socials-and-headlines"
+        }
+      ],
+      "prose": [
+        "A set of prompts that turn an agent loose on cleanup work — flaky tests, slow CI, cloud spend — and have it return small PRs ordered by risk. A clean pattern to copy into Hermes: bounded task, ranked output, reviewable diffs rather than one sprawling unreviewable change."
+      ],
+      "links": [
+        {
+          "label": "10 agent prompts",
+          "url": "https://archive.codenewsletter.ai/2136193752117252340"
+        }
+      ]
+    },
+    {
+      "uid": "1a15994c9d268750e16819309a1abcdce6724c4f0a46764fe059000b07ec47b5",
+      "id": 1771,
+      "title": "Blood is an open-source systems language with testing built into the toolchain",
+      "theme": "⚙️ LLM tooling & SDKs",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-28",
+          "time": "23:05",
+          "headline": "**Top Tutorial**",
+          "href": "newsletters/2026-12-28_newsletter_the_code.md",
+          "anchor": "top-tutorial"
+        }
+      ],
+      "prose": [
+        "From the creators of OpenCode, a systems language whose toolchain folds testing in and is pitched at code written by agents. Worth pointing your local Ollama models at it to see whether generated code compiles and passes on the first attempt, with nothing leaving the workstation."
+      ],
+      "links": [
+        {
+          "label": "Tutorial video",
+          "url": "https://www.youtube.com/watch?v=9_YSbXYJOJ4"
+        }
+      ]
+    },
+    {
+      "uid": "7237f633841b1d86c58232ffb03d68e4bad9a3152602b74ae55d090829949f16",
+      "id": 1770,
+      "title": "Anthropic engineer's 12 Claude Code tips cover handing over whole problems",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-28",
+          "time": "23:05",
+          "headline": "**Trending Cookbook**",
+          "href": "newsletters/2026-12-28_newsletter_the_code.md",
+          "anchor": "trending-cookbook"
+        }
+      ],
+      "prose": [
+        "Twelve tips on delegating an entire problem to Claude Code rather than one bug at a time, written by someone who works on the tool. It bears directly on how you scope Hermes jobs: a few well-framed tasks with a verification step beat a long queue of narrow prompts against your 4090 box."
+      ],
+      "links": [
+        {
+          "label": "12 Claude Code tips",
+          "url": "https://archive.codenewsletter.ai/2136723307953262903"
+        }
+      ]
+    },
+    {
+      "uid": "582585f6bb693e229f4510e681a1f4f9c9330b33904fed0ed6210cb959ad0473",
+      "id": 1769,
+      "title": "An OpenAI engineer's prompt makes coding agents log every design decision",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-28",
+          "time": "23:05",
+          "headline": "**What’s trending on socials and headlines**",
+          "href": "newsletters/2026-12-28_newsletter_the_code.md",
+          "anchor": "whats-trending-on-socials-and-headlines"
+        }
+      ],
+      "prose": [
+        "A reusable prompt that forces a coding agent to record each design choice it makes, plus the options it skipped, so nothing lands in your codebase unreviewed. Hermes runs unattended for long stretches, and a written decision log gives you something concrete to diff against before you merge, instead of trusting the model's own summary."
+      ],
+      "links": [
+        {
+          "label": "The prompt",
+          "url": "https://archive.codenewsletter.ai/2136923689232855137"
+        }
+      ]
+    },
+    {
+      "uid": "e825b4578420c16bc5f05204fc06612c46501345dbc1b3cea87ab295abcc1e58",
+      "id": 1768,
+      "title": "Open decision models give local agents cheap routing and classification",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "The Batch",
+          "date": "2026-12-28",
+          "time": "23:02",
+          "headline": "",
+          "href": "newsletters/2026-12-28_newsletter_the_batch.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "A new class of small, non-reasoning “decision models” handles fast, constrained classification and routing, and open versions appeared within days of TypeSafe AI’s Jev launch. That gives your two-4090 Ollama box a cheap way to route Hermes tool calls or screen prompt-injection attempts locally, without spending a frontier model on every decision."
+      ],
+      "links": []
+    },
     {
       "uid": "e81f5d6d9b4d572dfecd7ea079fec541fc1bed719e39360a0bb5d4bd3fd828cc",
       "id": 1767,

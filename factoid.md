@@ -1,11 +1,74 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-28"
-updated: "2026-12-28"
-sources: "Product Hunt Weekly, Future Tools, Superhuman AI, The Code, OpenRouter Team, The Frontier, The Product Compass, Benedict Evans, Indicator, The Batch, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+updated: "2026-12-29"
+sources: "The Code, The Batch, Product Hunt Weekly, Future Tools, Superhuman AI, OpenRouter Team, The Frontier, The Product Compass, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1772. Theo Browne's 10 agent prompts ship fixes as risk-ranked pull requests**
+*⚡ Productivity & agent follow-through*
+*🗞 The Code · 2026-12-28 23:05 KST — ["**What’s trending on socials and headlines**"](newsletters/2026-12-28_newsletter_the_code.md#whats-trending-on-socials-and-headlines)*
+
+A set of prompts that turn an agent loose on cleanup work — flaky tests, slow CI, cloud spend — and have it return small PRs ordered by risk. A clean pattern to copy into Hermes: bounded task, ranked output, reviewable diffs rather than one sprawling unreviewable change.
+
+- [10 agent prompts](https://archive.codenewsletter.ai/2136193752117252340)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1771. Blood is an open-source systems language with testing built into the toolchain**
+*⚙️ LLM tooling & SDKs*
+*🗞 The Code · 2026-12-28 23:05 KST — ["**Top Tutorial**"](newsletters/2026-12-28_newsletter_the_code.md#top-tutorial)*
+
+From the creators of OpenCode, a systems language whose toolchain folds testing in and is pitched at code written by agents. Worth pointing your local Ollama models at it to see whether generated code compiles and passes on the first attempt, with nothing leaving the workstation.
+
+- [Tutorial video](https://www.youtube.com/watch?v=9_YSbXYJOJ4)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1770. Anthropic engineer's 12 Claude Code tips cover handing over whole problems**
+*⚡ Productivity & agent follow-through*
+*🗞 The Code · 2026-12-28 23:05 KST — ["**Trending Cookbook**"](newsletters/2026-12-28_newsletter_the_code.md#trending-cookbook)*
+
+Twelve tips on delegating an entire problem to Claude Code rather than one bug at a time, written by someone who works on the tool. It bears directly on how you scope Hermes jobs: a few well-framed tasks with a verification step beat a long queue of narrow prompts against your 4090 box.
+
+- [12 Claude Code tips](https://archive.codenewsletter.ai/2136723307953262903)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1769. An OpenAI engineer's prompt makes coding agents log every design decision**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-28 23:05 KST — ["**What’s trending on socials and headlines**"](newsletters/2026-12-28_newsletter_the_code.md#whats-trending-on-socials-and-headlines)*
+
+A reusable prompt that forces a coding agent to record each design choice it makes, plus the options it skipped, so nothing lands in your codebase unreviewed. Hermes runs unattended for long stretches, and a written decision log gives you something concrete to diff against before you merge, instead of trusting the model's own summary.
+
+- [The prompt](https://archive.codenewsletter.ai/2136923689232855137)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1768. Open decision models give local agents cheap routing and classification**
+*🧠 Open / efficient / local models*
+*🗞 [The Batch · 2026-12-28 23:02 KST](newsletters/2026-12-28_newsletter_the_batch.md)*
+
+A new class of small, non-reasoning “decision models” handles fast, constrained classification and routing, and open versions appeared within days of TypeSafe AI’s Jev launch. That gives your two-4090 Ollama box a cheap way to route Hermes tool calls or screen prompt-injection attempts locally, without spending a frontier model on every decision.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1767. Kilo Code's usage report shows open-weight models took 71.5% of coding tokens**
 *💸 Token & infra economics*
