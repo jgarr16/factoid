@@ -1,11 +1,22 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-28"
-updated: "2026-12-29"
-sources: "The Code, The Batch, Product Hunt Weekly, Future Tools, Superhuman AI, OpenRouter Team, The Frontier, The Product Compass, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-29"
+updated: "2026-12-30"
+sources: "Superhuman AI, The Code, The Batch, Product Hunt Weekly, Future Tools, OpenRouter Team, The Frontier, The Product Compass, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1773. A PLAN.md/AGENTS.md workflow that makes Codex iterate until tests pass**
+*🏗️ Agent plumbing & production stacks*
+*🗞 Superhuman AI · 2026-12-29 23:10 KST — ["How to build a playable browser game with GPT-6.3 Astra"](newsletters/2026-12-29_newsletter_superhuman_ai.md#how-to-build-a-playable-browser-game-with-gpt-63-astra)*
+
+The tutorial enables persistent mode and /plan, saves a PLAN.md of milestones plus an AGENTS.md of stack rules and test requirements, then has Playwright drive the build until the game actually plays. That spec-file-plus-rules-file pair is cheap to copy into Hermes: the agent gets a durable plan and a self-check loop instead of one-shot output. Everything stays in local files you can read and edit.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1772. Theo Browne's 10 agent prompts ship fixes as risk-ranked pull requests**
 *⚡ Productivity & agent follow-through*

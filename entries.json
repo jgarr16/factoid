@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
-  "sweep": "2025-09-08 → 2026-12-28",
+  "updated": "2026-12-30",
+  "sweep": "2025-09-08 → 2026-12-29",
   "entries": [
+    {
+      "uid": "d92aad10fd178ac510aaaac3bfca2855fb6ad8f349958eeb64d8fcfde73ce5f0",
+      "id": 1773,
+      "title": "A PLAN.md/AGENTS.md workflow that makes Codex iterate until tests pass",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-29",
+          "time": "23:10",
+          "headline": "How to build a playable browser game with GPT-6.3 Astra",
+          "href": "newsletters/2026-12-29_newsletter_superhuman_ai.md",
+          "anchor": "how-to-build-a-playable-browser-game-with-gpt-63-astra"
+        }
+      ],
+      "prose": [
+        "The tutorial enables persistent mode and /plan, saves a PLAN.md of milestones plus an AGENTS.md of stack rules and test requirements, then has Playwright drive the build until the game actually plays. That spec-file-plus-rules-file pair is cheap to copy into Hermes: the agent gets a durable plan and a self-check loop instead of one-shot output. Everything stays in local files you can read and edit."
+      ],
+      "links": []
+    },
     {
       "uid": "76bfd09652eadf5b8885b5d67562200e1de6e2d87e977e07465f97734a84a016",
       "id": 1772,
