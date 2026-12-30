@@ -1,11 +1,89 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-29"
-updated: "2026-12-30"
-sources: "Superhuman AI, The Code, The Batch, Product Hunt Weekly, Future Tools, OpenRouter Team, The Frontier, The Product Compass, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2026-12-31"
+updated: "2026-12-31"
+sources: "Future Tools, The Code, The Frontier, Superhuman AI, The Batch, Product Hunt Weekly, OpenRouter Team, The Product Compass, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1779. Selects edits video from plain-language instructions and exports to Resolve**
+*⚡ Productivity & agent follow-through*
+*🗞 Future Tools · 2026-12-31 02:05 KST — ["**Edit Your Videos by Just Telling AI What to Do**"](newsletters/2026-12-31_newsletter_future_tools.md#edit-your-videos-by-just-telling-ai-what-to-do)*
+
+A freemium editor that builds a first cut, captions and highlight clips from typed or spoken directions, then hands an editable project to Premiere, Final Cut, or DaVinci Resolve. Only worth a trial if you already cut video, but the Resolve export means it can sit alongside an existing pipeline rather than replace it.
+
+- [Selects](https://tryselects.com/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1778. Ankon AI turns a topic or PDF into a narrated whiteboard video**
+*⚡ Productivity & agent follow-through*
+*🗞 Future Tools · 2026-12-31 02:05 KST — ["**Turn Any Topic Into a Whiteboard Explainer**"](newsletters/2026-12-31_newsletter_future_tools.md#turn-any-topic-into-a-whiteboard-explainer)*
+
+A hosted service that generates a scripted, narrated whiteboard explainer from a topic, PDF, or reference image, and exposes a REST API plus an MCP server so a script can trigger renders. The MCP hook is the part Hermes could drive, but it is closed and cloud-side, so keep internal documents off it.
+
+- [Ankon AI](https://ankonai.com/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1777. A cookbook for trimming bloated test suites so agent PRs can be trusted**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Code · 2026-12-30 23:07 KST — ["**Trending Cookbook**"](newsletters/2026-12-30_newsletter_the_code.md#trending-cookbook)*
+
+The guide covers cutting noisy tests, speeding up linters and automating QA so agent-written changes can be verified quickly. Slow checks are the main reason Hermes output needs a human read-through before it lands, so tightening that loop is a concrete reliability gain. It is tool-agnostic and runs fine against a local model.
+
+- [Cookbook](https://archive.codenewsletter.ai/2138010573598032078)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1776. A walkthrough of the five building blocks for running AI agents locally**
+*🔒 Privacy & local tooling*
+*🗞 The Code · 2026-12-30 23:07 KST — ["**Top Tutorial**"](newsletters/2026-12-30_newsletter_the_code.md#top-tutorial)*
+
+A video tutorial goes past the chat window into the plumbing — model server, tools, memory, orchestration — with four worked uses. It maps closely onto what you already run on the two 4090s, so it works best as a checklist for gaps in your Ollama and Hermes setup. Nothing leaves the box, which is the point.
+
+- [Tutorial (YouTube)](https://www.youtube.com/watch?v=kb2Z0mZryNI)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1775. Microsoft's FreeHand harness halves agent task cost with tuned tools and rules**
+*💸 Token & infra economics*
+*🗞 The Code · 2026-12-30 23:07 KST — ["**What 2026 did to the software engineer's job**"](newsletters/2026-12-30_newsletter_the_code.md#what-2026-did-to-the-software-engineers-job)*
+
+FreeHand is Microsoft's open agent harness — the tools, prompts and stop conditions wrapped around a model — and it reportedly cut per-task cost from $7.34 to $3.73 while raising scores. That is exactly the layer you hand-build for Hermes, so the design is worth copying to keep retries and context from eating your 4090 throughput.
+
+- [FreeHand docs](https://microsoft.github.io/FreeHand/)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1774. Raycast Agents runs Claude Code and Codex from one Mac launcher**
+*🛠️ Mac utilities worth a look*
+*🗞 The Frontier · 2026-12-30 07:32 KST — ["The week in products"](newsletters/2026-12-30_newsletter_the_frontier.md#the-week-in-products)*
+
+Raycast now hosts Claude Code and Codex sessions side by side in a single Mac window rather than separate terminals. The useful part is the pattern: one front-end switching between agent runtimes, which is roughly what Hermes already does for local models. It leans on cloud CLIs, so it is a workflow reference rather than something that touches your 4090s.
+
+- [Raycast Agents on Product Hunt](https://www.producthunt.com/posts/raycast-agents-2)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1773. A PLAN.md/AGENTS.md workflow that makes Codex iterate until tests pass**
 *🏗️ Agent plumbing & production stacks*

@@ -1,8 +1,158 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
-  "sweep": "2025-09-08 → 2026-12-29",
+  "updated": "2026-12-31",
+  "sweep": "2025-09-08 → 2026-12-31",
   "entries": [
+    {
+      "uid": "72d3037efd716a9b6a2d19f3a704d009eb1d2b9edf91dce12e4e5802a1d931cf",
+      "id": 1779,
+      "title": "Selects edits video from plain-language instructions and exports to Resolve",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Future Tools",
+          "date": "2026-12-31",
+          "time": "02:05",
+          "headline": "**Edit Your Videos by Just Telling AI What to Do**",
+          "href": "newsletters/2026-12-31_newsletter_future_tools.md",
+          "anchor": "edit-your-videos-by-just-telling-ai-what-to-do"
+        }
+      ],
+      "prose": [
+        "A freemium editor that builds a first cut, captions and highlight clips from typed or spoken directions, then hands an editable project to Premiere, Final Cut, or DaVinci Resolve. Only worth a trial if you already cut video, but the Resolve export means it can sit alongside an existing pipeline rather than replace it."
+      ],
+      "links": [
+        {
+          "label": "Selects",
+          "url": "https://tryselects.com/"
+        }
+      ]
+    },
+    {
+      "uid": "864b115c9d7ff922fa6677de74fdf8cbee08995760a2f8b04f01a2de05b1fcca",
+      "id": 1778,
+      "title": "Ankon AI turns a topic or PDF into a narrated whiteboard video",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Future Tools",
+          "date": "2026-12-31",
+          "time": "02:05",
+          "headline": "**Turn Any Topic Into a Whiteboard Explainer**",
+          "href": "newsletters/2026-12-31_newsletter_future_tools.md",
+          "anchor": "turn-any-topic-into-a-whiteboard-explainer"
+        }
+      ],
+      "prose": [
+        "A hosted service that generates a scripted, narrated whiteboard explainer from a topic, PDF, or reference image, and exposes a REST API plus an MCP server so a script can trigger renders. The MCP hook is the part Hermes could drive, but it is closed and cloud-side, so keep internal documents off it."
+      ],
+      "links": [
+        {
+          "label": "Ankon AI",
+          "url": "https://ankonai.com/"
+        }
+      ]
+    },
+    {
+      "uid": "7024e4b5df36ab17aec658384ebac2e4b9ff2afd1e547452475db901de1727a9",
+      "id": 1777,
+      "title": "A cookbook for trimming bloated test suites so agent PRs can be trusted",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-30",
+          "time": "23:07",
+          "headline": "**Trending Cookbook**",
+          "href": "newsletters/2026-12-30_newsletter_the_code.md",
+          "anchor": "trending-cookbook"
+        }
+      ],
+      "prose": [
+        "The guide covers cutting noisy tests, speeding up linters and automating QA so agent-written changes can be verified quickly. Slow checks are the main reason Hermes output needs a human read-through before it lands, so tightening that loop is a concrete reliability gain. It is tool-agnostic and runs fine against a local model."
+      ],
+      "links": [
+        {
+          "label": "Cookbook",
+          "url": "https://archive.codenewsletter.ai/2138010573598032078"
+        }
+      ]
+    },
+    {
+      "uid": "a56fca68270395cbc1703ad2a5750c3f2e2f859877c4d0e2e2aded370e7425cc",
+      "id": 1776,
+      "title": "A walkthrough of the five building blocks for running AI agents locally",
+      "theme": "🔒 Privacy & local tooling",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-30",
+          "time": "23:07",
+          "headline": "**Top Tutorial**",
+          "href": "newsletters/2026-12-30_newsletter_the_code.md",
+          "anchor": "top-tutorial"
+        }
+      ],
+      "prose": [
+        "A video tutorial goes past the chat window into the plumbing — model server, tools, memory, orchestration — with four worked uses. It maps closely onto what you already run on the two 4090s, so it works best as a checklist for gaps in your Ollama and Hermes setup. Nothing leaves the box, which is the point."
+      ],
+      "links": [
+        {
+          "label": "Tutorial (YouTube)",
+          "url": "https://www.youtube.com/watch?v=kb2Z0mZryNI"
+        }
+      ]
+    },
+    {
+      "uid": "5d71b066ecf3e8a3b7a0838cd6121b2dd539c6ed76ce1fb957e24552da2c3f9c",
+      "id": 1775,
+      "title": "Microsoft's FreeHand harness halves agent task cost with tuned tools and rules",
+      "theme": "💸 Token & infra economics",
+      "sources": [
+        {
+          "pub": "The Code",
+          "date": "2026-12-30",
+          "time": "23:07",
+          "headline": "**What 2026 did to the software engineer's job**",
+          "href": "newsletters/2026-12-30_newsletter_the_code.md",
+          "anchor": "what-2026-did-to-the-software-engineers-job"
+        }
+      ],
+      "prose": [
+        "FreeHand is Microsoft's open agent harness — the tools, prompts and stop conditions wrapped around a model — and it reportedly cut per-task cost from $7.34 to $3.73 while raising scores. That is exactly the layer you hand-build for Hermes, so the design is worth copying to keep retries and context from eating your 4090 throughput."
+      ],
+      "links": [
+        {
+          "label": "FreeHand docs",
+          "url": "https://microsoft.github.io/FreeHand/"
+        }
+      ]
+    },
+    {
+      "uid": "7be5754fcb6ed24e368a9175e8cfa696b44e82606f7f03c11bee1098d1089e72",
+      "id": 1774,
+      "title": "Raycast Agents runs Claude Code and Codex from one Mac launcher",
+      "theme": "🛠️ Mac utilities worth a look",
+      "sources": [
+        {
+          "pub": "The Frontier",
+          "date": "2026-12-30",
+          "time": "07:32",
+          "headline": "The week in products",
+          "href": "newsletters/2026-12-30_newsletter_the_frontier.md",
+          "anchor": "the-week-in-products"
+        }
+      ],
+      "prose": [
+        "Raycast now hosts Claude Code and Codex sessions side by side in a single Mac window rather than separate terminals. The useful part is the pattern: one front-end switching between agent runtimes, which is roughly what Hermes already does for local models. It leans on cloud CLIs, so it is a workflow reference rather than something that touches your 4090s."
+      ],
+      "links": [
+        {
+          "label": "Raycast Agents on Product Hunt",
+          "url": "https://www.producthunt.com/posts/raycast-agents-2"
+        }
+      ]
+    },
     {
       "uid": "d92aad10fd178ac510aaaac3bfca2855fb6ad8f349958eeb64d8fcfde73ce5f0",
       "id": 1773,
