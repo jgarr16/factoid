@@ -1,8 +1,98 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sweep": "2025-09-08 → 2026-12-31",
   "entries": [
+    {
+      "uid": "a5c1cc7fa04c368ae187b522f1dcf6d326fc0f8fe1e1038c9daa7c0db0b59fff",
+      "id": 1783,
+      "title": "Set Claude to high for scoped work and reserve x-high for whole-repo passes",
+      "theme": "💸 Token & infra economics",
+      "sources": [
+        {
+          "pub": "The Product Compass",
+          "date": "2026-12-31",
+          "time": "23:25",
+          "headline": "**3. X-High: The Best Effort Level for Extra Complex Work**",
+          "href": "newsletters/2026-12-31_newsletter_the_product_compass.md",
+          "anchor": "3-x-high-the-best-effort-level-for-extra-complex-work"
+        }
+      ],
+      "prose": [
+        "Across 1,000+ runs on four models, x-high cost roughly 40% more than high with no clear quality gain on scoped builds and reviews; it only paid off on repo-wide bug hunts. Medium is the level to skip outright. Handy for deciding how hard Hermes pushes hosted models before falling back to the local 4090s."
+      ],
+      "links": []
+    },
+    {
+      "uid": "7822ef720d7d94e0427492f506613e98190e5807d00565129b08e2221f848294",
+      "id": 1782,
+      "title": "Pair two different models on the first review pass to catch 80% of serious bugs",
+      "theme": "🏗️ Agent plumbing & production stacks",
+      "sources": [
+        {
+          "pub": "The Product Compass",
+          "date": "2026-12-31",
+          "time": "23:25",
+          "headline": "**4. How to Run Multiple Models Together**",
+          "href": "newsletters/2026-12-31_newsletter_the_product_compass.md",
+          "anchor": "4-how-to-run-multiple-models-together"
+        }
+      ],
+      "prose": [
+        "A tested workflow: one model defines and builds the scope, then the first review runs as a fresh session with a second, different model alongside it. Running the same model twice plateaued at 60-72% of serious bugs; two different models together hit 80%. Hermes can encode this as separate build and review passes rather than one long session."
+      ],
+      "links": []
+    },
+    {
+      "uid": "29d36662a5161e9e2093106945cae69039c0999c120a7a02ce523f12470d0acf",
+      "id": 1781,
+      "title": "A project-scoped research assistant pattern worth porting to Hermes",
+      "theme": "⚡ Productivity & agent follow-through",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-31",
+          "time": "23:11",
+          "headline": "How to build a personal research assistant with Claude",
+          "href": "newsletters/2026-12-31_newsletter_superhuman_ai.md",
+          "anchor": "how-to-build-a-personal-research-assistant-with-claude"
+        }
+      ],
+      "prose": [
+        "The tutorial wires a persistent Claude Project to a fixed set of reference files plus standing instructions, then fires repeat research tasks against it with a Key Findings / Evidence / Implications / Open Questions output shape. The useful part is the pattern, not the vendor: the same standing-instruction-plus-schema setup drops onto Hermes with a local Ollama model, so recurring research runs stay on your own hardware."
+      ],
+      "links": [
+        {
+          "label": "Claude",
+          "url": "https://claude.ai/new"
+        }
+      ]
+    },
+    {
+      "uid": "815cb20aab90f1ea0f1408de721eee93b64bfb74d9d3a63da4ac537c7b9e8b87",
+      "id": 1780,
+      "title": "Qwen-Image-3.5 holds detail across hundreds of chained edits",
+      "theme": "🧠 Open / efficient / local models",
+      "sources": [
+        {
+          "pub": "Superhuman AI",
+          "date": "2026-12-31",
+          "time": "23:11",
+          "headline": "The most important news and developments in AI",
+          "href": "newsletters/2026-12-31_newsletter_superhuman_ai.md",
+          "anchor": "the-most-important-news-and-developments-in-ai"
+        }
+      ],
+      "prose": [
+        "Alibaba released Qwen-Image-3.5, an image generation and editing model that preserves unchanged details across hundreds of consecutive edits, blends up to 10 reference images, and outputs native transparent backgrounds. For your box that means a local image pipeline on the two 4090s instead of sending assets to a hosted API, which fits the privacy stance you already apply to text."
+      ],
+      "links": [
+        {
+          "label": "Qwen blog",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+        }
+      ]
+    },
     {
       "uid": "72d3037efd716a9b6a2d19f3a704d009eb1d2b9edf91dce12e4e5802a1d931cf",
       "id": 1779,

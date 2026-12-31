@@ -1,11 +1,59 @@
 ---
 title: "Interesting tidbits"
 sweep: "2025-09-08 → 2026-12-31"
-updated: "2026-12-31"
-sources: "Future Tools, The Code, The Frontier, Superhuman AI, The Batch, Product Hunt Weekly, OpenRouter Team, The Product Compass, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+updated: "2027-01-01"
+sources: "The Product Compass, Superhuman AI, Future Tools, The Code, The Frontier, The Batch, Product Hunt Weekly, OpenRouter Team, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1783. Set Claude to high for scoped work and reserve x-high for whole-repo passes**
+*💸 Token & infra economics*
+*🗞 The Product Compass · 2026-12-31 23:25 KST — ["**3. X-High: The Best Effort Level for Extra Complex Work**"](newsletters/2026-12-31_newsletter_the_product_compass.md#3-x-high-the-best-effort-level-for-extra-complex-work)*
+
+Across 1,000+ runs on four models, x-high cost roughly 40% more than high with no clear quality gain on scoped builds and reviews; it only paid off on repo-wide bug hunts. Medium is the level to skip outright. Handy for deciding how hard Hermes pushes hosted models before falling back to the local 4090s.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1782. Pair two different models on the first review pass to catch 80% of serious bugs**
+*🏗️ Agent plumbing & production stacks*
+*🗞 The Product Compass · 2026-12-31 23:25 KST — ["**4. How to Run Multiple Models Together**"](newsletters/2026-12-31_newsletter_the_product_compass.md#4-how-to-run-multiple-models-together)*
+
+A tested workflow: one model defines and builds the scope, then the first review runs as a fresh session with a second, different model alongside it. Running the same model twice plateaued at 60-72% of serious bugs; two different models together hit 80%. Hermes can encode this as separate build and review passes rather than one long session.
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1781. A project-scoped research assistant pattern worth porting to Hermes**
+*⚡ Productivity & agent follow-through*
+*🗞 Superhuman AI · 2026-12-31 23:11 KST — ["How to build a personal research assistant with Claude"](newsletters/2026-12-31_newsletter_superhuman_ai.md#how-to-build-a-personal-research-assistant-with-claude)*
+
+The tutorial wires a persistent Claude Project to a fixed set of reference files plus standing instructions, then fires repeat research tasks against it with a Key Findings / Evidence / Implications / Open Questions output shape. The useful part is the pattern, not the vendor: the same standing-instruction-plus-schema setup drops onto Hermes with a local Ollama model, so recurring research runs stay on your own hardware.
+
+- [Claude](https://claude.ai/new)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
+
+**1780. Qwen-Image-3.5 holds detail across hundreds of chained edits**
+*🧠 Open / efficient / local models*
+*🗞 Superhuman AI · 2026-12-31 23:11 KST — ["The most important news and developments in AI"](newsletters/2026-12-31_newsletter_superhuman_ai.md#the-most-important-news-and-developments-in-ai)*
+
+Alibaba released Qwen-Image-3.5, an image generation and editing model that preserves unchanged details across hundreds of consecutive edits, blends up to 10 reference images, and outputs native transparent backgrounds. For your box that means a local image pipeline on the two 4090s instead of sending assets to a hosted API, which fits the privacy stance you already apply to text.
+
+- [Qwen blog](https://qwen.ai/blog?id=qwen-image-3.5)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1779. Selects edits video from plain-language instructions and exports to Resolve**
 *⚡ Productivity & agent follow-through*
