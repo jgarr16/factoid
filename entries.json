@@ -1,8 +1,33 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
-  "sweep": "2025-09-08 → 2026-12-31",
+  "updated": "2027-01-02",
+  "sweep": "2025-09-08 → 2027-01-02",
   "entries": [
+    {
+      "uid": "2ef07bb3fda675c42621fa62326e85aa7d310a77e3cd7f79353a4eb6df908437",
+      "id": 1784,
+      "title": "Qwen-Audio-4 tops the TTS Arena and holds real-time conversation",
+      "theme": "🗣️ Voice · TTS & STT",
+      "sources": [
+        {
+          "pub": "Future Tools",
+          "date": "2027-01-02",
+          "time": "02:09",
+          "headline": "",
+          "href": "newsletters/2027-01-02_newsletter_future_tools.md",
+          "anchor": ""
+        }
+      ],
+      "prose": [
+        "Alibaba's new Qwen-Audio-4 voice models took the top of the TTS Arena and reportedly beat GPT-Live at real-time turn-taking. Models in that class are the piece worth testing against your Hermes speech loop on the 4090s, where latency and audio never leave the box."
+      ],
+      "links": [
+        {
+          "label": "Qwen-Audio-4 results",
+          "url": "https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk"
+        }
+      ]
+    },
     {
       "uid": "a5c1cc7fa04c368ae187b522f1dcf6d326fc0f8fe1e1038c9daa7c0db0b59fff",
       "id": 1783,

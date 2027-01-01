@@ -1,11 +1,24 @@
 ---
 title: "Interesting tidbits"
-sweep: "2025-09-08 → 2026-12-31"
-updated: "2027-01-01"
-sources: "The Product Compass, Superhuman AI, Future Tools, The Code, The Frontier, The Batch, Product Hunt Weekly, OpenRouter Team, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
+sweep: "2025-09-08 → 2027-01-02"
+updated: "2027-01-02"
+sources: "Future Tools, The Product Compass, Superhuman AI, The Code, The Frontier, The Batch, Product Hunt Weekly, OpenRouter Team, Benedict Evans, Indicator, Lonely Octopus, DeepLearning.AI, Compound With AI, The Economist, Superhuman AI · Sunday Special, Nate's Newsletter"
 ---
 
 # Interesting tidbits
+
+**1784. Qwen-Audio-4 tops the TTS Arena and holds real-time conversation**
+*🗣️ Voice · TTS & STT*
+*🗞 [Future Tools · 2027-01-02 02:09 KST](newsletters/2027-01-02_newsletter_future_tools.md)*
+
+Alibaba's new Qwen-Audio-4 voice models took the top of the TTS Arena and reportedly beat GPT-Live at real-time turn-taking. Models in that class are the piece worth testing against your Hermes speech loop on the 4090s, where latency and audio never leave the box.
+
+- [Qwen-Audio-4 results](https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk)
+
+- [ ] 📌 remind me
+- [ ] 🙈 hide me
+
+---
 
 **1783. Set Claude to high for scoped work and reserve x-high for whole-repo passes**
 *💸 Token & infra economics*
